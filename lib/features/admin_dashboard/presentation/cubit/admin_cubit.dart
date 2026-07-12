@@ -72,8 +72,14 @@ class AdminCubit extends Cubit<AdminState> {
             description: '',
             price: 0,
             imageUrl: '',
+            images: const [],
+            rating: 0.0,
+            reviewsCount: 0,
+            specs: const {},
             storeId: '',
             storeName: '',
+            isAvailable: false,
+            stockCount: 0,
           ),
         );
         for (final r in reviewsList) {
