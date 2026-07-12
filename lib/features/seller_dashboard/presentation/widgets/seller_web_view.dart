@@ -165,7 +165,7 @@ class _SellerWebViewState extends State<SellerWebView> {
                 ListTile(
                   leading: const Icon(Icons.arrow_back_rounded),
                   title: const Text('Return to Hub', style: TextStyle(fontSize: 13, fontWeight: FontWeight.bold)),
-                  onTap: () => context.pop(),
+                  onTap: () => context.go('/'),
                 ),
                 const SizedBox(height: 16),
               ],
@@ -209,110 +209,114 @@ class _SellerWebViewState extends State<SellerWebView> {
     final activeColor = isDark ? DesignSystem.darkPrimary : DesignSystem.lightAccent;
 
     return SingleChildScrollView(
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          Row(
-            mainAxisAlignment: MainAxisAlignment.spaceBetween,
-            children: [
-              Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Text('${widget.state.storeName} Analytics', style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 24)),
-                  Text(
-                    'Monitor store sales volumes, customer ratings, and inventory warning levels.',
-                    style: TextStyle(color: isDark ? DesignSystem.darkTextSecondary : DesignSystem.lightTextSecondary),
+      child: Padding(
+        padding: const EdgeInsets.only(right: 16.0),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Row(
+              mainAxisAlignment: MainAxisAlignment.spaceBetween,
+              children: [
+                Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text('${widget.state.storeName} Analytics', style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 24)),
+                    Text(
+                      'Monitor store sales volumes, customer ratings, and inventory warning levels.',
+                      style: TextStyle(color: isDark ? DesignSystem.darkTextSecondary : DesignSystem.lightTextSecondary),
+                    ),
+                  ],
+                ),
+                Row(
+                  children: [
+                    const Icon(Icons.location_on_outlined, size: 16, color: Colors.blueAccent),
+                    const SizedBox(width: 4),
+                    Text(widget.state.location, style: const TextStyle(fontWeight: FontWeight.bold)),
+                  ],
+                ),
+              ],
+            ),
+            const SizedBox(height: 24),
+  
+            // Scoped KPIs
+            GridView.count(
+              crossAxisCount: 4,
+              shrinkWrap: true,
+              physics: const NeverScrollableScrollPhysics(),
+              crossAxisSpacing: 16,
+              mainAxisSpacing: 16,
+              childAspectRatio: 1.3,
+              children: [
+                DashboardKpiCard(
+                  title: "Today's Revenue",
+                  value: '\$${widget.state.todayRevenue.toStringAsFixed(2)}',
+                  icon: Icons.monetization_on_outlined,
+                  color: DesignSystem.success,
+                  trend: '+22%',
+                ),
+                DashboardKpiCard(
+                  title: 'Total Sales Volume',
+                  value: '\$${widget.state.totalRevenue.toStringAsFixed(2)}',
+                  icon: Icons.calendar_month_outlined,
+                  color: activeColor,
+                  trend: '+15%',
+                ),
+                DashboardKpiCard(
+                  title: 'Store Rating',
+                  value: '${widget.state.rating} / 5.0',
+                  icon: Icons.star_rounded,
+                  color: Colors.amber,
+                  subtitle: '${widget.state.reviewsCount} verified reviews',
+                ),
+                DashboardKpiCard(
+                  title: 'Low Stock Alerts',
+                  value: '${widget.state.lowStockProductsCount}',
+                  icon: Icons.warning_amber_rounded,
+                  color: widget.state.lowStockProductsCount > 0 ? DesignSystem.error : DesignSystem.success,
+                  subtitle: 'Items < 3 units in stock',
+                ),
+              ],
+            ),
+            const SizedBox(height: 32),
+  
+            // Charts Row
+            Row(
+              children: [
+                Expanded(
+                  flex: 2,
+                  child: DashboardChart(
+                    title: 'Monthly Sales Revenue Graph',
+                    type: DashboardChartType.line,
+                    valuePrefix: '\$',
+                    primaryColor: activeColor,
+                    items: const [
+                      DashboardChartItem(label: 'Jan', value: 3400),
+                      DashboardChartItem(label: 'Feb', value: 4100),
+                      DashboardChartItem(label: 'Mar', value: 4800),
+                      DashboardChartItem(label: 'Apr', value: 3900),
+                      DashboardChartItem(label: 'May', value: 5200),
+                      DashboardChartItem(label: 'Jun', value: 6800),
+                    ],
                   ),
-                ],
-              ),
-              Row(
-                children: [
-                  const Icon(Icons.location_on_outlined, size: 16, color: Colors.blueAccent),
-                  const SizedBox(width: 4),
-                  Text(widget.state.location, style: const TextStyle(fontWeight: FontWeight.bold)),
-                ],
-              ),
-            ],
-          ),
-          const SizedBox(height: 24),
-
-          // Scoped KPIs
-          GridView.count(
-            crossAxisCount: 4,
-            shrinkWrap: true,
-            physics: const NeverScrollableScrollPhysics(),
-            crossAxisSpacing: 16,
-            mainAxisSpacing: 16,
-            childAspectRatio: 1.6,
-            children: [
-              DashboardKpiCard(
-                title: "Today's Revenue",
-                value: '\$${widget.state.todayRevenue.toStringAsFixed(2)}',
-                icon: Icons.monetization_on_outlined,
-                color: DesignSystem.success,
-                trend: '+22%',
-              ),
-              DashboardKpiCard(
-                title: 'Total Sales Volume',
-                value: '\$${widget.state.totalRevenue.toStringAsFixed(2)}',
-                icon: Icons.wallet_rounded,
-                color: activeColor,
-                trend: '+14.5%',
-              ),
-              DashboardKpiCard(
-                title: 'Store Rating Score',
-                value: '${widget.state.rating}',
-                icon: Icons.star_rounded,
-                color: Colors.amber,
-                subtitle: '${widget.state.reviewsCount} customer reviews',
-              ),
-              DashboardKpiCard(
-                title: 'Low Stock warnings',
-                value: '${widget.state.lowStockProductsCount}',
-                icon: Icons.warning_amber_rounded,
-                color: DesignSystem.error,
-                subtitle: 'Items count under 5 units',
-              ),
-            ],
-          ),
-          const SizedBox(height: 32),
-
-          Row(
-            children: [
-              Expanded(
-                flex: 2,
-                child: DashboardChart(
-                  title: 'Monthly Sales Revenue Graph',
-                  type: DashboardChartType.line,
-                  valuePrefix: '\$',
-                  primaryColor: activeColor,
-                  items: const [
-                    DashboardChartItem(label: 'Jan', value: 3400),
-                    DashboardChartItem(label: 'Feb', value: 4100),
-                    DashboardChartItem(label: 'Mar', value: 4800),
-                    DashboardChartItem(label: 'Apr', value: 3900),
-                    DashboardChartItem(label: 'May', value: 5200),
-                    DashboardChartItem(label: 'Jun', value: 6800),
-                  ],
                 ),
-              ),
-              const SizedBox(width: 20),
-              Expanded(
-                flex: 1,
-                child: DashboardChart(
-                  title: 'Order Status Splits',
-                  type: DashboardChartType.pie,
-                  primaryColor: activeColor,
-                  items: [
-                    DashboardChartItem(label: 'Delivered', value: 60, color: DesignSystem.success),
-                    DashboardChartItem(label: 'Dispatched', value: 25, color: activeColor),
-                    DashboardChartItem(label: 'Pending', value: 15, color: DesignSystem.warning),
-                  ],
+                const SizedBox(width: 20),
+                Expanded(
+                  flex: 1,
+                  child: DashboardChart(
+                    title: 'Order Status Splits',
+                    type: DashboardChartType.pie,
+                    primaryColor: activeColor,
+                    items: [
+                      DashboardChartItem(label: 'Delivered', value: 60, color: DesignSystem.success),
+                      DashboardChartItem(label: 'Dispatched', value: 25, color: activeColor),
+                      DashboardChartItem(label: 'Pending', value: 15, color: DesignSystem.warning),
+                    ],
+                  ),
                 ),
-              ),
-            ],
-          ),
-        ],
+              ],
+            ),
+          ],
+        ),
       ),
     );
   }

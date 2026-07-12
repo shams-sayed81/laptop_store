@@ -230,157 +230,175 @@ class _AdminWebViewState extends State<AdminWebView> {
     final accentColor = isDark ? DesignSystem.darkPrimary : DesignSystem.lightAccent;
 
     return SingleChildScrollView(
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          Row(
-            mainAxisAlignment: MainAxisAlignment.spaceBetween,
-            children: [
-              Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  const Text('Platform Statistics', style: TextStyle(fontWeight: FontWeight.bold, fontSize: 24)),
-                  Text(
-                    'Real-time overview of the VoltLuxe marketplace ecosystem.',
-                    style: TextStyle(color: isDark ? DesignSystem.darkTextSecondary : DesignSystem.lightTextSecondary),
+      child: Padding(
+        padding: const EdgeInsets.only(right: 16.0),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Row(
+              mainAxisAlignment: MainAxisAlignment.spaceBetween,
+              children: [
+                Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    const Text('Platform Statistics', style: TextStyle(fontWeight: FontWeight.bold, fontSize: 24)),
+                    Text(
+                      'Real-time overview of the VoltLuxe marketplace ecosystem.',
+                      style: TextStyle(color: isDark ? DesignSystem.darkTextSecondary : DesignSystem.lightTextSecondary),
+                    ),
+                  ],
+                ),
+                ElevatedButton.icon(
+                  onPressed: () => _showAnnouncementDialog(context, isDark),
+                  icon: const Icon(Icons.campaign_outlined),
+                  label: const Text('Send Broadcast Announcement'),
+                  style: ElevatedButton.styleFrom(
+                    backgroundColor: accentColor,
+                    foregroundColor: Colors.white,
+                    padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 16),
                   ),
-                ],
-              ),
-              ElevatedButton.icon(
-                onPressed: () => _showAnnouncementDialog(context, isDark),
-                icon: const Icon(Icons.campaign_rounded, size: 18),
-                label: const Text('Send Broadcast Announcement'),
-              ),
-            ],
-          ),
-          const SizedBox(height: 24),
-
-          // KPI Cards Grid (12 KPI Metrics responsive)
-          GridView.count(
-            crossAxisCount: MediaQuery.of(context).size.width > 1400 ? 4 : 3,
-            shrinkWrap: true,
-            physics: const NeverScrollableScrollPhysics(),
-            crossAxisSpacing: 16,
-            mainAxisSpacing: 16,
-            childAspectRatio: 1.6,
-            children: [
-              DashboardKpiCard(
-                title: 'Total Revenue',
-                value: '\$${widget.state.totalRevenue.toStringAsFixed(2)}',
-                icon: Icons.monetization_on_outlined,
-                color: DesignSystem.success,
-                trend: '+18.4%',
-              ),
-              DashboardKpiCard(
-                title: 'Monthly Revenue',
-                value: '\$${widget.state.monthlyRevenue.toStringAsFixed(2)}',
-                icon: Icons.calendar_month_outlined,
-                color: DesignSystem.success,
-                trend: '+12.5%',
-              ),
-              DashboardKpiCard(
-                title: 'Today\'s Sales',
-                value: '\$${widget.state.todaySales.toStringAsFixed(2)}',
-                icon: Icons.trending_up_rounded,
-                color: accentColor,
-                trend: '+8.1%',
-              ),
-              DashboardKpiCard(
-                title: 'Total Orders',
-                value: '${widget.state.totalOrdersCount}',
-                icon: Icons.shopping_cart_checkout_outlined,
-                color: accentColor,
-              ),
-              DashboardKpiCard(
-                title: 'Pending Orders',
-                value: '${widget.state.pendingOrdersCount}',
-                icon: Icons.hourglass_empty_rounded,
-                color: DesignSystem.warning,
-              ),
-              DashboardKpiCard(
-                title: 'Completed Orders',
-                value: '${widget.state.completedOrdersCount}',
-                icon: Icons.done_all_rounded,
-                color: DesignSystem.success,
-              ),
-              DashboardKpiCard(
-                title: 'Cancelled Orders',
-                value: '${widget.state.cancelledOrdersCount}',
-                icon: Icons.cancel_outlined,
-                color: DesignSystem.error,
-              ),
-              DashboardKpiCard(
-                title: 'Active Customers',
-                value: '${widget.state.activeCustomersCount}',
-                icon: Icons.people_outline_rounded,
-                color: Colors.blueAccent,
-              ),
-              DashboardKpiCard(
-                title: 'Active Sellers',
-                value: '${widget.state.activeSellersCount}',
-                icon: Icons.storefront_outlined,
-                color: Colors.purpleAccent,
-              ),
-              DashboardKpiCard(
-                title: 'Pending Seller Request',
-                value: '${widget.state.pendingSellersCount}',
-                icon: Icons.rate_review_outlined,
-                color: DesignSystem.warning,
-              ),
-              DashboardKpiCard(
-                title: 'Total Products Catalog',
-                value: '${widget.state.totalProductsCount}',
-                icon: Icons.computer_rounded,
-                color: Colors.teal,
-              ),
-              DashboardKpiCard(
-                title: 'Out of Stock Products',
-                value: '${widget.state.outOfStockProductsCount}',
-                icon: Icons.error_outline_rounded,
-                color: DesignSystem.error,
-              ),
-            ],
-          ),
-          const SizedBox(height: 32),
-
-          // Charts
-          Row(
-            children: [
-              Expanded(
-                flex: 2,
-                child: DashboardChart(
-                  title: 'Revenue Analytics Trend',
-                  type: DashboardChartType.line,
-                  valuePrefix: '\$',
-                  primaryColor: accentColor,
-                  items: const [
-                    DashboardChartItem(label: 'Jan', value: 12000),
-                    DashboardChartItem(label: 'Feb', value: 15400),
-                    DashboardChartItem(label: 'Mar', value: 18200),
-                    DashboardChartItem(label: 'Apr', value: 14500),
-                    DashboardChartItem(label: 'May', value: 22000),
-                    DashboardChartItem(label: 'Jun', value: 28900),
-                    DashboardChartItem(label: 'Jul', value: 31200),
-                  ],
                 ),
-              ),
-              const SizedBox(width: 20),
-              Expanded(
-                flex: 1,
-                child: DashboardChart(
-                  title: 'Top Laptops Sales Share',
-                  type: DashboardChartType.pie,
-                  primaryColor: accentColor,
-                  items: [
-                    DashboardChartItem(label: 'ROG Zephyrus', value: 45, color: accentColor),
-                    DashboardChartItem(label: 'MacBook Pro M3', value: 35, color: isDark ? DesignSystem.darkSecondary : DesignSystem.lightSecondary),
-                    DashboardChartItem(label: 'Dell XPS 15', value: 20, color: const Color(0xFFF59E0B)),
-                  ],
+              ],
+            ),
+            const SizedBox(height: 24),
+
+            // KPI Cards Grid (12 KPI Metrics responsive)
+            GridView.count(
+              crossAxisCount: MediaQuery.of(context).size.width > 1400 ? 4 : 3,
+              shrinkWrap: true,
+              physics: const NeverScrollableScrollPhysics(),
+              crossAxisSpacing: 16,
+              mainAxisSpacing: 16,
+              childAspectRatio: 1.3,
+              children: [
+                DashboardKpiCard(
+                  title: 'Total Revenue',
+                  value: '\$${widget.state.totalRevenue.toStringAsFixed(2)}',
+                  icon: Icons.monetization_on_outlined,
+                  color: DesignSystem.success,
+                  trend: '+18.4%',
                 ),
-              ),
-            ],
-          ),
-        ],
+                DashboardKpiCard(
+                  title: 'Monthly Revenue',
+                  value: '\$${widget.state.monthlyRevenue.toStringAsFixed(2)}',
+                  icon: Icons.calendar_today_outlined,
+                  color: DesignSystem.success,
+                  trend: '+12.1%',
+                ),
+                DashboardKpiCard(
+                  title: 'Today\'s Sales',
+                  value: '\$${widget.state.todaySales.toStringAsFixed(2)}',
+                  icon: Icons.trending_up_outlined,
+                  color: DesignSystem.success,
+                  trend: '+4.2%',
+                ),
+                DashboardKpiCard(
+                  title: 'Pending Orders',
+                  value: '${widget.state.pendingOrdersCount}',
+                  icon: Icons.hourglass_empty_outlined,
+                  color: const Color(0xFFF59E0B),
+                  subtitle: 'Awaiting fulfillment',
+                ),
+                DashboardKpiCard(
+                  title: 'Active Sellers',
+                  value: '${widget.state.activeSellersCount}',
+                  icon: Icons.storefront_outlined,
+                  color: accentColor,
+                  subtitle: 'Verified vendors',
+                ),
+                DashboardKpiCard(
+                  title: 'Pending Sellers',
+                  value: '${widget.state.pendingSellersCount}',
+                  icon: Icons.pending_actions_outlined,
+                  color: const Color(0xFFF59E0B),
+                  subtitle: 'Pending verification',
+                ),
+                DashboardKpiCard(
+                  title: 'Total Customers',
+                  value: '${widget.state.totalCustomersCount}',
+                  icon: Icons.people_outline_rounded,
+                  color: accentColor,
+                  subtitle: 'Registered buyers',
+                ),
+                DashboardKpiCard(
+                  title: 'Active Coupons',
+                  value: '${widget.state.activeCouponsCount}',
+                  icon: Icons.local_offer_outlined,
+                  color: const Color(0xFF8B5CF6),
+                  subtitle: 'Promo codes',
+                ),
+                DashboardKpiCard(
+                  title: 'Average Order Value',
+                  value: '\$${widget.state.avgOrderValue.toStringAsFixed(2)}',
+                  icon: Icons.shopping_bag_outlined,
+                  color: accentColor,
+                  subtitle: 'Basket mean value',
+                ),
+                DashboardKpiCard(
+                  title: 'Conversion Rate',
+                  value: '${widget.state.conversionRate.toStringAsFixed(1)}%',
+                  icon: Icons.analytics_outlined,
+                  color: const Color(0xFF8B5CF6),
+                  subtitle: 'Visitor checkouts',
+                ),
+                DashboardKpiCard(
+                  title: 'Support Tickets',
+                  value: '${widget.state.supportTicketsCount}',
+                  icon: Icons.support_agent_outlined,
+                  color: const Color(0xFFEF4444),
+                  subtitle: 'Unresolved issues',
+                ),
+                DashboardKpiCard(
+                  title: 'Return Rate',
+                  value: '${widget.state.returnRate.toStringAsFixed(1)}%',
+                  icon: Icons.assignment_return_outlined,
+                  color: const Color(0xFFEF4444),
+                  subtitle: 'Product returns',
+                ),
+              ],
+            ),
+            const SizedBox(height: 24),
+
+            // Charts Grid Section (Line + Pie)
+            Row(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Expanded(
+                  flex: 2,
+                  child: DashboardChart(
+                    title: 'Revenue Analytics Trend',
+                    type: DashboardChartType.line,
+                    primaryColor: accentColor,
+                    valuePrefix: '\$',
+                    items: [
+                      DashboardChartItem(label: 'Jan', value: 12000),
+                      DashboardChartItem(label: 'Feb', value: 19000),
+                      DashboardChartItem(label: 'Mar', value: 18200),
+                      DashboardChartItem(label: 'Apr', value: 14500),
+                      DashboardChartItem(label: 'May', value: 22000),
+                      DashboardChartItem(label: 'Jun', value: 28900),
+                      DashboardChartItem(label: 'Jul', value: 31200),
+                    ],
+                  ),
+                ),
+                const SizedBox(width: 20),
+                Expanded(
+                  flex: 1,
+                  child: DashboardChart(
+                    title: 'Top Laptops Sales Share',
+                    type: DashboardChartType.pie,
+                    primaryColor: accentColor,
+                    items: [
+                      DashboardChartItem(label: 'ROG Zephyrus', value: 45, color: accentColor),
+                      DashboardChartItem(label: 'MacBook Pro M3', value: 35, color: isDark ? DesignSystem.darkSecondary : DesignSystem.lightSecondary),
+                      DashboardChartItem(label: 'Dell XPS 15', value: 20, color: const Color(0xFFF59E0B)),
+                    ],
+                  ),
+                ),
+              ],
+            ),
+          ],
+        ),
       ),
     );
   }
