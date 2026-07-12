@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import '../../../../core/theme/design_system.dart';
-import '../../cubit/admin_cubit.dart';
-import '../../cubit/admin_state.dart';
+import 'package:laptop_store/core/theme/design_system.dart';
+import 'package:laptop_store/features/admin_dashboard/presentation/cubit/admin_cubit.dart';
+import 'package:laptop_store/features/admin_dashboard/presentation/cubit/admin_state.dart';
 
 class AdminOrdersPanel extends StatelessWidget {
   final AdminLoaded state;

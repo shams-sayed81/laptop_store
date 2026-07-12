@@ -132,6 +132,7 @@ class AppTheme {
         disabledColor: Colors.grey.shade200,
         selectedColor: DesignSystem.lightAccent.withOpacity(0.1),
         secondarySelectedColor: DesignSystem.lightAccent,
+        checkmarkColor: Colors.white,
         padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 10),
         shape: RoundedRectangleBorder(
           borderRadius: DesignSystem.borderXL,
@@ -145,7 +146,7 @@ class AppTheme {
         secondaryLabelStyle: GoogleFonts.outfit(
           fontSize: 13,
           fontWeight: FontWeight.w600,
-          color: DesignSystem.lightAccent,
+          color: Colors.white,
         ),
       ),
       dialogTheme: DialogThemeData(
@@ -322,6 +323,7 @@ class AppTheme {
         disabledColor: Colors.grey.shade900,
         selectedColor: DesignSystem.darkPrimary.withOpacity(0.15),
         secondarySelectedColor: DesignSystem.darkPrimary,
+        checkmarkColor: Colors.black,
         padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 10),
         shape: RoundedRectangleBorder(
           borderRadius: DesignSystem.borderXL,
@@ -335,7 +337,7 @@ class AppTheme {
         secondaryLabelStyle: GoogleFonts.outfit(
           fontSize: 13,
           fontWeight: FontWeight.w600,
-          color: DesignSystem.darkPrimary,
+          color: Colors.black,
         ),
       ),
       dialogTheme: DialogThemeData(

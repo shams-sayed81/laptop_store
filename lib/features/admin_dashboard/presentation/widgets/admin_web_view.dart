@@ -133,15 +133,7 @@ class _AdminWebViewState extends State<AdminWebView> {
                   ),
                 ),
 
-                Divider(height: 1, color: borderColor),
-                
-                // Back to Hub Profile Option
-                ListTile(
-                  leading: const Icon(Icons.arrow_back_rounded),
-                  title: const Text('Back to Storefront', style: TextStyle(fontSize: 13, fontWeight: FontWeight.bold)),
-                  onTap: () => context.go('/'),
-                ),
-                const SizedBox(height: 16),
+
               ],
             ),
           ),

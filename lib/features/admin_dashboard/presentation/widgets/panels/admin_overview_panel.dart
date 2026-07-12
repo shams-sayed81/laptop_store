@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import '../../../../core/theme/design_system.dart';
-import '../../../../core/widgets/dashboard_chart.dart';
-import '../../../../core/widgets/dashboard_kpi_card.dart';
-import '../../cubit/admin_cubit.dart';
-import '../../cubit/admin_state.dart';
+import 'package:laptop_store/core/theme/design_system.dart';
+import 'package:laptop_store/core/widgets/dashboard_chart.dart';
+import 'package:laptop_store/core/widgets/dashboard_kpi_card.dart';
+import 'package:laptop_store/features/admin_dashboard/presentation/cubit/admin_cubit.dart';
+import 'package:laptop_store/features/admin_dashboard/presentation/cubit/admin_state.dart';
 
 class AdminOverviewPanel extends StatefulWidget {
   final AdminLoaded state;
