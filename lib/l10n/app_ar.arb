@@ -1,12 +1,12 @@
 {
   "@@locale": "ar",
   "appTitle": "فولت لوكس",
-  "onboardingTitle1": "إلكترونيات مستقبلية",
-  "onboardingSubtitle1": "اكتشف أجهزة الكمبيوتر المحمولة من الجيل القادم من العلامات التجارية الرائدة والمتاجر المعتمدة.",
-  "onboardingTitle2": "مقارنة بين متاجر متعددة",
-  "onboardingSubtitle2": "قارن المواصفات والأسعار عبر متاجر متعددة للعثور على جهازك المثالي.",
+  "onboardingTitle1": "كتالوج معتمد متعدد المتاجر",
+  "onboardingSubtitle1": "تصفح أجهزة الكمبيوتر المحمولة المميزة من بائعين عالميين معتمدين وأبرز علامات الإلكترونيات التجارية في منصة واحدة.",
+  "onboardingTitle2": "مقارنات جنباً إلى جنب",
+  "onboardingSubtitle2": "قارن المعالجات وكروت الرسوميات والذاكرة وإعدادات الشاشة وخيارات الأسعار جنباً إلى جنب عبر متاجر متعددة.",
   "onboardingTitle3": "دفع آمن وسريع",
-  "onboardingSubtitle3": "جرب خدمة متميزة، ومعاملات آمنة، وتوصيل سريع لجميع أنحاء العالم.",
+  "onboardingSubtitle3": "استمتع بمعاملات ضمانية صفرية المخاطر وتتبع الشحن السريع وضمانات العلامات التجارية الرسمية.",
   "getStarted": "ابدأ الآن",
   "next": "التالي",
   "skip": "تخطي",
@@ -20,7 +20,7 @@
   "alreadyHaveAccount": "لديك حساب بالفعل؟ سجل دخولك",
   "forgotPassword": "هل نسيت كلمة المرور؟",
   "forgotPasswordTitle": "إعادة تعيين كلمة المرور",
-  "forgotPasswordSubtitle": "أدخل بريدك الإلكتروني لتلقي رابط إعادة تعيين كلمة المرور.",
+  "forgotPasswordSubtitle": "أدخل بريدك الإلكتروني لتلقي رمز إعادة تعيين كلمة المرور.",
   "resetPassword": "إعادة تعيين كلمة المرور",
   "home": "الرئيسية",
   "categories": "الفئات",
@@ -74,7 +74,605 @@
   "editProfile": "تعديل الملف الشخصي",
   "logout": "تسجيل الخروج",
   "emptyWishlist": "المفضلة فارغة",
-  "searchLaptops": "البحث عن أجهزة كمبيوتر",
+  "searchLaptops": "البحث عن أجهزة",
   "compareLaptops": "مقارنة الأجهزة",
-  "noLaptopsToCompare": "أضف أجهزة كمبيوتر للمقارنة جنباً إلى جنب"
+  "noLaptopsToCompare": "أضف أجهزة للمقارنة جنباً إلى جنب",
+  "welcomeUser": "مرحباً، {name}!",
+  "@welcomeUser": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "whatWouldYouLikeToBuy": "ماذا تريد أن تشتري اليوم؟",
+  "allLaptops": "جميع الأجهزة",
+  "shopByBrands": "تسوق حسب الماركة",
+  "recommendedLaptops": "الأجهزة الموصى بها",
+  "errorMsg": "خطأ: {message}",
+  "@errorMsg": {
+    "placeholders": {
+      "message": {
+        "type": "String"
+      }
+    }
+  },
+  "noLaptopsFound": "لم يتم العثور على أجهزة",
+  "noLaptopsFoundDesc": "لم نتمكن من العثور على أجهزة تطابق المواصفات أو معايير البحث.",
+  "filterLaptops": "تصفية الأجهزة",
+  "resetAll": "إعادة تعيين الكل",
+  "sortBy": "ترتيب حسب",
+  "priceLowToHigh": "السعر: من الأقل إلى الأعلى",
+  "priceHighToLow": "السعر: من الأعلى إلى الأقل",
+  "selectCategory": "اختر الفئة",
+  "selectBrand": "اختر الماركة",
+  "systemsListed": "{count} جهاز متاح",
+  "@systemsListed": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "products": "المنتجات",
+  "laptopsOnSale": "أجهزة بخصومات",
+  "noLaptopsFromStore": "لا توجد أجهزة مدرجة حالياً من هذا المتجر.",
+  "notifyMeWhenAvailable": "أشعرني عند التوفر",
+  "notifyMeDesc": "سنرسل لك بريداً إلكترونياً فور توفر \"{laptopName}\" في المخزون.",
+  "@notifyMeDesc": {
+    "placeholders": {
+      "laptopName": {
+        "type": "String"
+      }
+    }
+  },
+  "subscribedStockUpdates": "تم الاشتراك بنجاح في تحديثات المخزون على {email}!",
+  "@subscribedStockUpdates": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "subscribe": "اشتراك",
+  "overview": "نظرة عامة",
+  "featurePerformance": "⚡ أداء عالي: مزود بمعالج {processor} القوي.",
+  "@featurePerformance": {
+    "placeholders": {
+      "processor": {
+        "type": "String"
+      }
+    }
+  },
+  "featureDisplay": "🖼️ مرئيات غامرة: شاشة رائعة بتقنية {display}.",
+  "@featureDisplay": {
+    "placeholders": {
+      "display": {
+        "type": "String"
+      }
+    }
+  },
+  "featureSpeed": "🚀 سرعة خاطفة: مزود بـ {storage} تخزين و{memory} ذاكرة بدون تأخير.",
+  "@featureSpeed": {
+    "placeholders": {
+      "storage": {
+        "type": "String"
+      },
+      "memory": {
+        "type": "String"
+      }
+    }
+  },
+  "featureWeight": "🔋 متين ومدمج: رفيق السفر المثالي بوزن {weight} فقط.",
+  "@featureWeight": {
+    "placeholders": {
+      "weight": {
+        "type": "String"
+      }
+    }
+  },
+  "processorFallback": "المعالج",
+  "screenResolutionFallback": "دقة الشاشة",
+  "ssdFallback": "SSD عالي السرعة",
+  "memoryFallback": "ذاكرة",
+  "weightFallback": "1.9 كغ",
+  "keyFeatures": "المميزات الرئيسية",
+  "noWrittenReviewsYet": "لا توجد تقييمات مكتوبة بعد",
+  "beFirstToReview": "كن أول من يقيّم هذا الجهاز بعد الشراء.",
+  "writtenReviewsCount": "{count} تقييم مكتوب",
+  "@writtenReviewsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "userReviews": "تقييمات المستخدمين",
+  "recentFirst": "الأحدث أولاً",
+  "highestFirst": "الأعلى تقييماً أولاً",
+  "lowestFirst": "الأدنى تقييماً أولاً",
+  "verifiedPurchase": "شراء موثق",
+  "helpfulWithCount": "مفيد ({count})",
+  "@helpfulWithCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "relatedLaptops": "أجهزة ذات صلة",
+  "clearAll": "مسح الكل",
+  "compareLaptopsDesc": "اختر حتى 3 أجهزة من الكتالوج لمقارنة المواصفات الفنية جنباً إلى جنب.",
+  "browseLaptops": "تصفح الأجهزة",
+  "specProcessor": "المعالج",
+  "specMemory": "الذاكرة",
+  "specStorage": "التخزين",
+  "specGraphics": "الرسوميات",
+  "specDisplay": "الشاشة",
+  "specWeight": "الوزن",
+  "specOS": "نظام التشغيل",
+  "specWarranty": "الضمان",
+  "aiShoppingAssistant": "مساعد التسوق الذكي",
+  "chatInputPlaceholder": "اسأل عن الميزانية، الألعاب، المواصفات...",
+  "suggestionCoding": "أجهزة للبرمجة والتطوير",
+  "suggestionGaming": "أفضل أجهزة الألعاب",
+  "suggestionBudget": "أجهزة بأقل من 2000$",
+  "suggestionCompare": "قارن MacBook وRazer Blade",
+  "aiChatWelcome": "مرحباً! أنا مساعد تسوق VoltLuxe الذكي. 💻\n\nيمكنني مساعدتك في العثور على الجهاز المثالي بناءً على احتياجاتك، ومقارنة الموديلات، وتحليل المواصفات، أو التصفية حسب الميزانية. ما الذي تبحث عنه اليوم؟",
+  "aiNoLaptopsUnderBudget": "لم أجد أجهزة في قاعدة بياناتنا بأقل من {budget}. أقل الخيارات سعراً حالياً هو جهاز بـ *{price}*. هل تريد أن أوصي بشيء قريب من ميزانيتك؟",
+  "@aiNoLaptopsUnderBudget": {
+    "placeholders": {
+      "budget": {
+        "type": "String"
+      },
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "aiLaptopsUnderBudget": "هذه الأجهزة المتوفرة حالياً بأقل من {budget}:\n\n{matches}\n\nهل تريد مزيداً من التفاصيل عن أي منها؟",
+  "@aiLaptopsUnderBudget": {
+    "placeholders": {
+      "budget": {
+        "type": "String"
+      },
+      "matches": {
+        "type": "String"
+      }
+    }
+  },
+  "aiCodingRecommendation": "للبرمجة والتطوير والأعمال المهنية، أوصي بهذه الموديلات:\n\n{matches}\n\nتوفر هذه الخيارات بيئة عمل مريحة وموثوقية عالية وعمر بطارية ممتاز.",
+  "@aiCodingRecommendation": {
+    "placeholders": {
+      "matches": {
+        "type": "String"
+      }
+    }
+  },
+  "aiGamingRecommendation": "هذه أفضل أجهزة الألعاب لدينا المجهزة بتبريد متطور ومعالجات رسوميات قوية:\n\n{matches}\n\nما الألعاب التي تخطط للعبها؟ يمكنني المساعدة في اختيار مستوى GPU المناسب.",
+  "@aiGamingRecommendation": {
+    "placeholders": {
+      "matches": {
+        "type": "String"
+      }
+    }
+  },
+  "aiCompareHeader": "لنقارن *{nameA}* و*{nameB}*:\n\n| المواصفة | {brandA} | {brandB} |\n|---|---|---|\n| *السعر* | {priceA} | {priceB} |\n| *المعالج* | {procA} | {procB} |\n| *الرسوميات* | {gpuA} | {gpuB} |\n| *الشاشة* | {dispA} | {dispB} |\n| *الوزن* | {weightA} | {weightB} |\n\n*الحكم:* إذا كنت تفضل أداء الألعاب ومعدل التحديث، فإن *{nameB}* يتفوق. أما إذا كانت الأولوية لسرعة الكود والكفاءة والهدوء وعمر البطارية، فـ*{nameA}* هو الأفضل.",
+  "@aiCompareHeader": {
+    "placeholders": {
+      "nameA": { "type": "String" },
+      "nameB": { "type": "String" },
+      "brandA": { "type": "String" },
+      "brandB": { "type": "String" },
+      "priceA": { "type": "String" },
+      "priceB": { "type": "String" },
+      "procA": { "type": "String" },
+      "procB": { "type": "String" },
+      "gpuA": { "type": "String" },
+      "gpuB": { "type": "String" },
+      "dispA": { "type": "String" },
+      "dispB": { "type": "String" },
+      "weightA": { "type": "String" },
+      "weightB": { "type": "String" }
+    }
+  },
+  "aiSummary": "إليك ملخصاً سريعاً عن *{name}*:\n\n• *الفئة:* {category}\n• *السعر:* {price}\n• *المواصفات:* {specs}\n• *المتجر:* متوفر من {store} ({stock} قطعة متبقية في المخزون).\n\nهل تريد عرض صفحة المنتج الكاملة أو إضافته إلى قائمة المقارنة؟",
+  "@aiSummary": {
+    "placeholders": {
+      "name": { "type": "String" },
+      "category": { "type": "String" },
+      "price": { "type": "String" },
+      "specs": { "type": "String" },
+      "store": { "type": "String" },
+      "stock": { "type": "int" }
+    }
+  },
+  "aiDefaultResponse": "يمكنني بالتأكيد مساعدتك في ذلك! لأقدم لك أفضل توصية، هل يمكنك إخباري:\n\n1. ما هو حدك الأقصى المطلق للميزانية؟\n2. ما هو الاستخدام الأساسي (ألعاب، برمجة، سفر/أعمال، أعمال مكتبية أساسية)؟\n3. هل لديك تفضيل لحجم الشاشة أو نظام التشغيل (Windows مقابل macOS)؟",
+  "findNearbyStores": "اعثر على متاجر قريبة",
+  "cannotOpenDirections": "تعذر فتح الاتجاهات على الخريطة.",
+  "partnerStoresNearYou": "المتاجر الشريكة القريبة منك",
+  "ratingReviews": "{rating} ({count} تقييم)",
+  "@ratingReviews": {
+    "placeholders": {
+      "rating": {
+        "type": "double"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "openHours": "مفتوح: {hours}",
+  "@openHours": {
+    "placeholders": {
+      "hours": {
+        "type": "String"
+      }
+    }
+  },
+  "viewStore": "عرض المتجر",
+  "directions": "الاتجاهات",
+  "favorites": "المفضلة",
+  "search": "بحث",
+  "aiAssistant": "المساعد الذكي",
+  "nearbyStores": "متاجر قريبة",
+  "clear": "مسح",
+  "compareWithCount": "مقارنة ({count}/3)",
+  "@compareWithCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "certifiedPartnerSeller": "بائع شريك معتمد",
+  "welcomeToVoltLuxe": "مرحباً بك في VoltLuxe",
+  "signInSubtitle": "سجل الدخول لاستكشاف جهازك المثالي",
+  "enterYourEmail": "أدخل بريدك الإلكتروني",
+  "enterYourPassword": "أدخل كلمة المرور",
+  "signIn": "تسجيل الدخول",
+  "signUp": "إنشاء حساب",
+  "createAccount": "إنشاء حساب",
+  "signUpSubtitle": "ابدأ تصفح الأجهزة من المتاجر العالمية اليوم",
+  "enterFullName": "أدخل اسمك الكامل",
+  "createPassword": "أنشئ كلمة مرور",
+  "reEnterPassword": "أعد إدخال كلمة المرور",
+  "forgotPasswordDescription": "أدخل بريدك الإلكتروني وسنرسل لك رمزاً مكوناً من 4 أرقام لإعادة تعيين كلمة المرور.",
+  "sendCode": "إرسال الرمز",
+  "verificationCode": "رمز التحقق",
+  "sentCodeTo": "لقد أرسلنا رمزاً مكوناً من 4 أرقام إلى:\n{email}",
+  "@sentCodeTo": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "verifyCode": "التحقق من الرمز",
+  "newPassword": "كلمة مرور جديدة",
+  "resetPasswordInstruction": "أنشئ كلمة مرور جديدة تحتوي على حروف وأرقام ورموز.",
+  "enterNewPassword": "أدخل كلمة المرور الجديدة",
+  "reEnterNewPassword": "أعد إدخال كلمة المرور الجديدة",
+  "updatePassword": "تحديث كلمة المرور",
+  "passwordUpdatedSuccessfully": "تم تحديث كلمة المرور بنجاح! يرجى تسجيل الدخول بكلمة المرور الجديدة.",
+  "laptopMarketplaceSubtitle": "سوق الأجهزة متعدد المتاجر",
+  "start": "ابدأ",
+  "photosAddedCount": "{count} صورة مضافة",
+  "@photosAddedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "submitReview": "إرسال التقييم",
+  "updateReview": "تحديث التقييم",
+  "shoppingCart": "سلة التسوق",
+  "emptyCartDescription": "ابحث عن أجهزة مميزة من متاجر معتمدة متعددة وأضفها هنا للمتابعة.",
+  "browseMarketplace": "تصفح السوق",
+  "enterCouponPlaceholder": "أدخل الكوبون (VOLTLUXE20)",
+  "applied": "تم التطبيق",
+  "apply": "تطبيق",
+  "orderSummary": "ملخص الطلب",
+  "totalAmount": "المبلغ الإجمالي",
+  "itemRemovedFromCart": "تمت إزالة المنتج من السلة",
+  "shippingFee": "رسوم الشحن",
+  "couponDiscount": "خصم الكوبون (20%)",
+  "free": "مجاني",
+  "shareYourWishlist": "شارك قائمتك المفضلة",
+  "shareWishlistDescription": "أنشئ رابطاً قابلاً للمشاركة لأجهزتك المفضلة لإرساله إلى أصدقائك.",
+  "linkCopied": "تم نسخ الرابط إلى الحافظة!",
+  "shareEmail": "البريد الإلكتروني",
+  "whatsapp": "واتساب",
+  "twitter": "تويتر",
+  "emailShareSubject": "قائمتي المفضلة للأجهزة من VoltLuxe",
+  "emailShareBody": "مرحباً، ألقِ نظرة على هذه الأجهزة الرائعة التي حفظتها على VoltLuxe:\n\n",
+  "whatsappShareText": "مرحباً، ألقِ نظرة على قائمتي المفضلة من VoltLuxe:\n",
+  "twitterShareText": "تحقق من قائمتي المفضلة من @VoltLuxe! 💻✨\n",
+  "myFavorites": "مفضلتي",
+  "emptyWishlistDescription": "اضغط على أيقونة القلب في أي بطاقة لحفظ المنتجات التي تعجبك هنا.",
+  "exploreLaptops": "استكشف الأجهزة",
+  "noNotifications": "لا توجد إشعارات بعد",
+  "noNotificationsDescription": "اطلعت على كل شيء! تحديثات حالة الطلبات والعروض الخاصة ستظهر هنا.",
+  "logoutDialogMessage": "هل أنت متأكد أنك تريد تسجيل الخروج من ملفك الشخصي في VoltLuxe؟",
+  "cancel": "إلغاء",
+  "accountProfile": "الملف الشخصي للحساب",
+  "settingsMenu": "قائمة الإعدادات",
+  "myOrders": "طلباتي",
+  "loyaltyRewards": "مكافآت الولاء",
+  "appSettings": "إعدادات التطبيق",
+  "supportAndInfo": "الدعم والمعلومات",
+  "profileUpdated": "تم تحديث الملف الشخصي بنجاح!",
+  "phoneNumber": "رقم الهاتف",
+  "shippingAddress": "عنوان الشحن",
+  "saveChanges": "حفظ التغييرات",
+  "rewardTitle1": "خصم 10$ في المتجر",
+  "rewardDesc1": "احصل على خصم 10$ على أي جهاز تتجاوز قيمته 500$.",
+  "rewardTitle2": "شحن سريع مجاني",
+  "rewardDesc2": "احصل على توصيل منزلي سريع مجاني في عملية الشراء القادمة.",
+  "rewardTitle3": "قسيمة رصيد 50$",
+  "rewardDesc3": "طبّق خصماً ثابتاً 50$ على أي فاتورة في متاجرنا الشريكة.",
+  "rewardTitle4": "ضمان ممدد سنة كاملة",
+  "rewardDesc4": "مدّد الدعم الفني للأجهزة بعد أي عملية شراء بسنة كاملة.",
+  "insufficientPoints": "نقاط غير كافية لاسترداد {rewardTitle}! تحتاج إلى {pointsNeeded} نقاط إضافية.",
+  "@insufficientPoints": {
+    "placeholders": {
+      "rewardTitle": { "type": "String" },
+      "pointsNeeded": { "type": "int" }
+    }
+  },
+  "confirmRedemption": "تأكيد الاسترداد",
+  "confirmRedemptionMessage": "هل أنت متأكد أنك تريد استرداد \"{rewardTitle}\" مقابل {cost} نقطة؟",
+  "@confirmRedemptionMessage": {
+    "placeholders": {
+      "rewardTitle": { "type": "String" },
+      "cost": { "type": "int" }
+    }
+  },
+  "redeem": "استرداد",
+  "redemptionSuccessful": "تم الاسترداد بنجاح!",
+  "voucherCodeMessage": "رمز القسيمة الخاص بك لـ {rewardTitle} هو:",
+  "@voucherCodeMessage": {
+    "placeholders": {
+      "rewardTitle": { "type": "String" }
+    }
+  },
+  "voucherCodeInstruction": "استخدم هذا الرمز عند الدفع للمطالبة بمكافأتك.",
+  "awesome": "رائع",
+  "loyaltyRewardsTitle": "مكافآت الولاء والنادي",
+  "clubLevel": "مستوى النادي",
+  "tierMember": "عضو فئة {tier}",
+  "@tierMember": {
+    "placeholders": {
+      "tier": { "type": "String" }
+    }
+  },
+  "availablePoints": "النقاط المتاحة",
+  "nextLevelPoints": "المستوى التالي: بلاتيني عند {pointsNeeded} نقطة",
+  "@nextLevelPoints": {
+    "placeholders": {
+      "pointsNeeded": { "type": "int" }
+    }
+  },
+  "redeemRewards": "استرداد المكافآت",
+  "rewardCost": "التكلفة: {cost} نقطة",
+  "@rewardCost": {
+    "placeholders": {
+      "cost": { "type": "int" }
+    }
+  },
+  "personalization": "التخصيص",
+  "appLanguage": "لغة التطبيق",
+  "permissionsAndSecurity": "الأذونات والأمان",
+  "pushNotifications": "الإشعارات الفورية",
+  "biometricSecurityLock": "قفل الأمان البيومتري",
+  "aboutVoltLuxe": "حول VoltLuxe",
+  "voltLuxeMarketplace": "سوق VoltLuxe",
+  "appVersion": "الإصدار 1.0.0 (البناء 1)",
+  "aboutAppDescription": "VoltLuxe سوق إلكتروني متعدد المتاجر يتيح للمستخدمين تصفح أفضل الأجهزة المحمولة من متاجر معتمدة، ومقارنة المواصفات جنباً إلى جنب، وحفظ المنتجات المفضلة، وإتمام عمليات الدفع والشحن الآمنة.",
+  "copyrightNotice": "© 2026 شركة VoltLuxe. جميع الحقوق محفوظة.",
+  "faqTitle": "الأسئلة الشائعة",
+  "faqQuestion1": "كيف تعمل ميزة مقارنة المتاجر المتعددة؟",
+  "faqAnswer1": "يمكنك تحديد ما يصل إلى 3 أجهزة عبر أي متجر معتمد بالنقر على زر المقارنة في بطاقة المنتج. انتقل إلى صفحة المقارنة من شريط الإجراءات لفحص المواصفات جنباً إلى جنب.",
+  "faqQuestion2": "ماذا يعني \"متجر معتمد\"؟",
+  "faqAnswer2": "المتاجر المعتمدة هي بائعون خارجيون تم التحقق منهم من قِبل VoltLuxe. يوفرون ضمانات رسمية للعلامات التجارية ومستويات مخزون موثقة وضمانات شحن آمنة.",
+  "faqQuestion3": "كيف يمكنني تطبيق كوبون خصم؟",
+  "faqAnswer3": "في سلة التسوق، اكتب الرمز الترويجي (مثال: VOLTLUXE20) وانقر تطبيق. سيتم تعديل الإجمالي الفرعي تلقائياً بخصم 20%.",
+  "faqQuestion4": "ما هي سياسة الاسترداد؟",
+  "faqAnswer4": "جميع المشتريات الإلكترونية مشمولة بضمان استبدال لمدة 14 يوماً. في حالة وجود عيوب تصنيع، يمكنك تقديم تذكرة دعم عبر help@voltluxe.com.",
+  "reviewSubmittedTitle": "تم إرسال التقييم!",
+  "thankYouSharingExperience": "شكراً لمشاركة تجربتك. تقييمك يساعد الآخرين على اتخاذ قرارات أفضل.",
+  "pointsEarnedValue": "+{points} نقاط ولاء تم كسبها!",
+  "@pointsEarnedValue": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "newLoyaltyBalance": "الرصيد الجديد: {balance} نقطة",
+  "@newLoyaltyBalance": {
+    "placeholders": {
+      "balance": {
+        "type": "int"
+      }
+    }
+  },
+  "doneButton": "تم",
+  "pointsHistory": "سجل النقاط",
+  "checkoutDetails": "تفاصيل الدفع",
+  "shippingInformation": "معلومات الشحن",
+  "deliveryAddress": "عنوان التسليم",
+  "contactPhoneNumber": "رقم هاتف التواصل",
+  "deliveryInstructionsOptional": "تعليمات التسليم (اختياري)",
+  "deliveryInstructionsHint": "مثال: اتصل قبل التسليم، اترك عند الباب...",
+  "itemDetailsCount": "{count} منتج في طلبك",
+  "@itemDetailsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "quantityAndPrice": "الكمية: {quantity} × {price}",
+  "@quantityAndPrice": {
+    "placeholders": {
+      "quantity": {
+        "type": "int"
+      },
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "grandTotal": "الإجمالي الكلي",
+  "fillShippingDetailsError": "يرجى ملء تفاصيل الشحن أولاً",
+  "proceedToPayment": "المتابعة إلى الدفع",
+  "deliveryStatus": "حالة التوصيل",
+  "orderPlacedTitle": "تم تقديم الطلب",
+  "orderPlacedDescription": "تم استلام طلبك وجاري مراجعته",
+  "dispatchedTitle": "تم الشحن",
+  "dispatchedDescription": "طلبك في الطريق إليك",
+  "deliveredTitle": "تم التسليم",
+  "deliveredDescription": "تم تسليم طلبك بنجاح",
+  "orderRecap": "ملخص الطلب",
+  "writeReviewButton": "اكتب تقييماً",
+  "editButton": "تعديل",
+  "deleteReviewTitle": "حذف التقييم",
+  "deleteReviewConfirmation": "هل أنت متأكد أنك تريد حذف هذا التقييم؟ لا يمكن التراجع عن هذا الإجراء.",
+  "cancelButton": "إلغاء",
+  "deleteButton": "حذف",
+  "destinationDetails": "تفاصيل الوجهة",
+  "billingSummary": "ملخص الفاتورة",
+  "discountApplied": "الخصم المطبق",
+  "totalAmountPaid": "إجمالي المبلغ المدفوع",
+  "noOrdersFound": "لا توجد طلبات بعد",
+  "noOrdersDescription": "ابدأ التسوق من سوقنا لرؤية طلباتك هنا.",
+  "itemsCount": "{count} منتج",
+  "@itemsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "errorMessage": "خطأ: {message}",
+  "@errorMessage": {
+    "placeholders": {
+      "message": {
+        "type": "String"
+      }
+    }
+  },
+  "orderStatusDelivered": "تم التسليم",
+  "orderStatusPending": "قيد الانتظار",
+  "orderStatusProcessing": "قيد المعالجة",
+  "orderStatusShipped": "تم الشحن",
+  "orderStatusCancelled": "ملغي",
+  "simulatedPayment": "الدفع التجريبي",
+  "creditCard": "بطاقة ائتمان",
+  "googlePay": "Google Pay",
+  "payingAmount": "المبلغ المدفوع",
+  "confirmPayment": "تأكيد الدفع",
+  "voltluxeCard": "بطاقة VoltLuxe",
+  "cardholder": "حامل البطاقة",
+  "cardholderName": "اسم حامل البطاقة",
+  "expires": "تنتهي في",
+  "cardNumber": "رقم البطاقة",
+  "expirationDate": "تاريخ الانتهاء",
+  "cvv": "CVV",
+  "googlePayCheckoutTitle": "الدفع عبر Google Pay",
+  "googlePayCheckoutDescription": "تمت مصادقة Google Pay الخاصة بك. أكد الدفع للمتابعة.",
+  "orderPlacedSuccessfully": "تم تقديم الطلب بنجاح! 🎉",
+  "orderTransactionCode": "رقم معاملة الطلب: {code}",
+  "@orderTransactionCode": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "reviewUpdatedSuccessfully": "تم تحديث التقييم بنجاح!",
+  "selectStarRating": "يرجى تحديد تقييم النجوم",
+  "reviewDescriptionRequired": "يرجى كتابة وصف التقييم",
+  "editYourReview": "تعديل تقييمك",
+  "writeAReview": "اكتب تقييماً",
+  "yourRating": "تقييمك",
+  "reviewTitleOptional": "عنوان التقييم (اختياري)",
+  "summarizeYourExperience": "لخّص تجربتك في جملة...",
+  "yourReview": "تقييمك",
+  "reviewPlaceholder": "أخبرنا بتفاصيل تجربتك مع هذا الجهاز. ما الذي أعجبك؟ ما الذي لم يعجبك؟",
+  "addPhotosOptional": "إضافة صور (اختياري)",
+  "reviewOptions": "خيارات التقييم",
+  "postAnonymously": "النشر بشكل مجهول",
+  "postAnonymouslySubtitle": "يُعرض اسمك كـ \"مستخدم مجهول\"",
+  "reviewing": "تقييم",
+  "loyaltyPointsEarned": "+{points} نقطة ولاء",
+  "@loyaltyPointsEarned": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "tapStarToRate": "انقر على نجمة للتقييم",
+  "starRatingRequired": "التقييم بالنجوم مطلوب",
+  "ratingLabel1": "سيء",
+  "ratingLabel2": "مقبول",
+  "ratingLabel3": "جيد",
+  "ratingLabel4": "جيد جداً",
+  "ratingLabel5": "ممتاز",
+  "addPhoto": "إضافة صورة",
+  "pendingReviews": "تقييمات معلقة",
+  "earnLoyaltyPointsIncentive": "اكسب {points} نقطة لكل تقييم",
+  "@earnLoyaltyPointsIncentive": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "orderedDate": "تاريخ الطلب: {date}",
+  "@orderedDate": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "ptsPerReview": "{points} نقطة لكل تقييم",
+  "@ptsPerReview": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "reviewReminderTitle": "لديك {count} منتج للتقييم!",
+  "@reviewReminderTitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reviewReminderSubtitle": "شارك تجربتك واكسب 50 نقطة ولاء لكل تقييم",
+  "moreItemsCount": "+{count} منتجات أخرى",
+  "@moreItemsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reviewNowButton": "قيّم الآن",
+  "maybeLaterButton": "لاحقاً",
+  "reviewDueInDays": "مستحق خلال {days} يوم",
+  "@reviewDueInDays": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  }
 }

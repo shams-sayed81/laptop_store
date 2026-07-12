@@ -40,7 +40,7 @@ class AppTheme {
           color: DesignSystem.lightTextPrimary,
         ),
       ),
-      cardTheme: CardTheme(
+      cardTheme: CardThemeData(
         color: DesignSystem.lightCard,
         elevation: 0,
         shape: RoundedRectangleBorder(
@@ -148,7 +148,7 @@ class AppTheme {
           color: DesignSystem.lightAccent,
         ),
       ),
-      dialogTheme: DialogTheme(
+      dialogTheme: DialogThemeData(
         backgroundColor: DesignSystem.lightSurface,
         elevation: 16,
         shape: RoundedRectangleBorder(
@@ -230,7 +230,7 @@ class AppTheme {
           color: DesignSystem.darkTextPrimary,
         ),
       ),
-      cardTheme: CardTheme(
+      cardTheme: CardThemeData(
         color: DesignSystem.darkCard,
         elevation: 0,
         shape: RoundedRectangleBorder(
@@ -338,7 +338,7 @@ class AppTheme {
           color: DesignSystem.darkPrimary,
         ),
       ),
-      dialogTheme: DialogTheme(
+      dialogTheme: DialogThemeData(
         backgroundColor: DesignSystem.darkSurface,
         elevation: 16,
         shape: RoundedRectangleBorder(

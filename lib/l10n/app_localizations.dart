@@ -107,37 +107,37 @@ abstract class AppLocalizations {
   /// No description provided for @onboardingTitle1.
   ///
   /// In en, this message translates to:
-  /// **'Futuristic Electronics'**
+  /// **'Certified Multi-Store Catalog'**
   String get onboardingTitle1;
 
   /// No description provided for @onboardingSubtitle1.
   ///
   /// In en, this message translates to:
-  /// **'Explore next-generation laptops from the world\'s leading brands and certified stores.'**
+  /// **'Browse premium laptops from certified global sellers and top electronics brands all in one platform.'**
   String get onboardingSubtitle1;
 
   /// No description provided for @onboardingTitle2.
   ///
   /// In en, this message translates to:
-  /// **'Multi-Store Comparison'**
+  /// **'Side-By-Side Comparisons'**
   String get onboardingTitle2;
 
   /// No description provided for @onboardingSubtitle2.
   ///
   /// In en, this message translates to:
-  /// **'Compare specs and prices across multiple stores to find your perfect machine.'**
+  /// **'Compare CPU, GPU, RAM, screen configurations, and pricing options side-by-side across various stores.'**
   String get onboardingSubtitle2;
 
   /// No description provided for @onboardingTitle3.
   ///
   /// In en, this message translates to:
-  /// **'Secure Checkout'**
+  /// **'Secure Transaction Checkout'**
   String get onboardingTitle3;
 
   /// No description provided for @onboardingSubtitle3.
   ///
   /// In en, this message translates to:
-  /// **'Experience premium service, safe transactions, and fast worldwide delivery.'**
+  /// **'Experience zero-risk escrow transactions, fast courier shipping tracking, and official brand warranties.'**
   String get onboardingSubtitle3;
 
   /// No description provided for @getStarted.
@@ -559,6 +559,1738 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Add laptops to compare side-by-side'**
   String get noLaptopsToCompare;
+
+  /// No description provided for @welcomeUser.
+  ///
+  /// In en, this message translates to:
+  /// **'Welcome, {name}!'**
+  String welcomeUser(String name);
+
+  /// No description provided for @whatWouldYouLikeToBuy.
+  ///
+  /// In en, this message translates to:
+  /// **'What would you like to buy today?'**
+  String get whatWouldYouLikeToBuy;
+
+  /// No description provided for @allLaptops.
+  ///
+  /// In en, this message translates to:
+  /// **'All Laptops'**
+  String get allLaptops;
+
+  /// No description provided for @shopByBrands.
+  ///
+  /// In en, this message translates to:
+  /// **'Shop By Brands'**
+  String get shopByBrands;
+
+  /// No description provided for @recommendedLaptops.
+  ///
+  /// In en, this message translates to:
+  /// **'Recommended Laptops'**
+  String get recommendedLaptops;
+
+  /// No description provided for @errorMsg.
+  ///
+  /// In en, this message translates to:
+  /// **'Error: {message}'**
+  String errorMsg(String message);
+
+  /// No description provided for @noLaptopsFound.
+  ///
+  /// In en, this message translates to:
+  /// **'No Laptops Found'**
+  String get noLaptopsFound;
+
+  /// No description provided for @noLaptopsFoundDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'We could not find any laptops matching your specifications or search criteria.'**
+  String get noLaptopsFoundDesc;
+
+  /// No description provided for @filterLaptops.
+  ///
+  /// In en, this message translates to:
+  /// **'Filter Laptops'**
+  String get filterLaptops;
+
+  /// No description provided for @resetAll.
+  ///
+  /// In en, this message translates to:
+  /// **'Reset All'**
+  String get resetAll;
+
+  /// No description provided for @sortBy.
+  ///
+  /// In en, this message translates to:
+  /// **'Sort By'**
+  String get sortBy;
+
+  /// No description provided for @priceLowToHigh.
+  ///
+  /// In en, this message translates to:
+  /// **'Price: Low to High'**
+  String get priceLowToHigh;
+
+  /// No description provided for @priceHighToLow.
+  ///
+  /// In en, this message translates to:
+  /// **'Price: High to Low'**
+  String get priceHighToLow;
+
+  /// No description provided for @selectCategory.
+  ///
+  /// In en, this message translates to:
+  /// **'Select Category'**
+  String get selectCategory;
+
+  /// No description provided for @selectBrand.
+  ///
+  /// In en, this message translates to:
+  /// **'Select Brand'**
+  String get selectBrand;
+
+  /// No description provided for @systemsListed.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} systems listed'**
+  String systemsListed(int count);
+
+  /// No description provided for @products.
+  ///
+  /// In en, this message translates to:
+  /// **'Products'**
+  String get products;
+
+  /// No description provided for @laptopsOnSale.
+  ///
+  /// In en, this message translates to:
+  /// **'Laptops on Sale'**
+  String get laptopsOnSale;
+
+  /// No description provided for @noLaptopsFromStore.
+  ///
+  /// In en, this message translates to:
+  /// **'No laptops listed currently from this store.'**
+  String get noLaptopsFromStore;
+
+  /// No description provided for @notifyMeWhenAvailable.
+  ///
+  /// In en, this message translates to:
+  /// **'Notify Me When Available'**
+  String get notifyMeWhenAvailable;
+
+  /// No description provided for @notifyMeDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'We will email you immediately when \"{laptopName}\" is back in stock.'**
+  String notifyMeDesc(String laptopName);
+
+  /// No description provided for @subscribedStockUpdates.
+  ///
+  /// In en, this message translates to:
+  /// **'Successfully subscribed for stock updates at {email}!'**
+  String subscribedStockUpdates(String email);
+
+  /// No description provided for @subscribe.
+  ///
+  /// In en, this message translates to:
+  /// **'Subscribe'**
+  String get subscribe;
+
+  /// No description provided for @overview.
+  ///
+  /// In en, this message translates to:
+  /// **'Overview'**
+  String get overview;
+
+  /// No description provided for @featurePerformance.
+  ///
+  /// In en, this message translates to:
+  /// **'⚡ High-Performance Computing: Equipped with the high-end {processor}.'**
+  String featurePerformance(String processor);
+
+  /// No description provided for @featureDisplay.
+  ///
+  /// In en, this message translates to:
+  /// **'🖼️ Immersive Visuals: Stunning Display utilizing {display}.'**
+  String featureDisplay(String display);
+
+  /// No description provided for @featureSpeed.
+  ///
+  /// In en, this message translates to:
+  /// **'🚀 Lightning-Fast Speeds: Fitted with {storage} storage and {memory} for zero multitasking lags.'**
+  String featureSpeed(String storage, String memory);
+
+  /// No description provided for @featureWeight.
+  ///
+  /// In en, this message translates to:
+  /// **'🔋 Durable & Compact: Perfect travel companion weighing only {weight}.'**
+  String featureWeight(String weight);
+
+  /// No description provided for @processorFallback.
+  ///
+  /// In en, this message translates to:
+  /// **'Processor'**
+  String get processorFallback;
+
+  /// No description provided for @screenResolutionFallback.
+  ///
+  /// In en, this message translates to:
+  /// **'screen resolution'**
+  String get screenResolutionFallback;
+
+  /// No description provided for @ssdFallback.
+  ///
+  /// In en, this message translates to:
+  /// **'high-speed SSD'**
+  String get ssdFallback;
+
+  /// No description provided for @memoryFallback.
+  ///
+  /// In en, this message translates to:
+  /// **'memory'**
+  String get memoryFallback;
+
+  /// No description provided for @weightFallback.
+  ///
+  /// In en, this message translates to:
+  /// **'1.9 kg'**
+  String get weightFallback;
+
+  /// No description provided for @keyFeatures.
+  ///
+  /// In en, this message translates to:
+  /// **'Key Features'**
+  String get keyFeatures;
+
+  /// No description provided for @noWrittenReviewsYet.
+  ///
+  /// In en, this message translates to:
+  /// **'No Written Reviews Yet'**
+  String get noWrittenReviewsYet;
+
+  /// No description provided for @beFirstToReview.
+  ///
+  /// In en, this message translates to:
+  /// **'Be the first to review this laptop upon purchase.'**
+  String get beFirstToReview;
+
+  /// No description provided for @writtenReviewsCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} written reviews'**
+  String writtenReviewsCount(int count);
+
+  /// No description provided for @userReviews.
+  ///
+  /// In en, this message translates to:
+  /// **'User Reviews'**
+  String get userReviews;
+
+  /// No description provided for @recentFirst.
+  ///
+  /// In en, this message translates to:
+  /// **'Recent first'**
+  String get recentFirst;
+
+  /// No description provided for @highestFirst.
+  ///
+  /// In en, this message translates to:
+  /// **'Highest rating first'**
+  String get highestFirst;
+
+  /// No description provided for @lowestFirst.
+  ///
+  /// In en, this message translates to:
+  /// **'Lowest rating first'**
+  String get lowestFirst;
+
+  /// No description provided for @verifiedPurchase.
+  ///
+  /// In en, this message translates to:
+  /// **'Verified Purchase'**
+  String get verifiedPurchase;
+
+  /// No description provided for @helpfulWithCount.
+  ///
+  /// In en, this message translates to:
+  /// **'Helpful ({count})'**
+  String helpfulWithCount(int count);
+
+  /// No description provided for @relatedLaptops.
+  ///
+  /// In en, this message translates to:
+  /// **'Related Laptops'**
+  String get relatedLaptops;
+
+  /// No description provided for @clearAll.
+  ///
+  /// In en, this message translates to:
+  /// **'Clear All'**
+  String get clearAll;
+
+  /// No description provided for @compareLaptopsDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'Select up to 3 laptops from the catalog to compare technical specifications side-by-side.'**
+  String get compareLaptopsDesc;
+
+  /// No description provided for @browseLaptops.
+  ///
+  /// In en, this message translates to:
+  /// **'Browse Laptops'**
+  String get browseLaptops;
+
+  /// No description provided for @specProcessor.
+  ///
+  /// In en, this message translates to:
+  /// **'Processor'**
+  String get specProcessor;
+
+  /// No description provided for @specMemory.
+  ///
+  /// In en, this message translates to:
+  /// **'Memory'**
+  String get specMemory;
+
+  /// No description provided for @specStorage.
+  ///
+  /// In en, this message translates to:
+  /// **'Storage'**
+  String get specStorage;
+
+  /// No description provided for @specGraphics.
+  ///
+  /// In en, this message translates to:
+  /// **'Graphics'**
+  String get specGraphics;
+
+  /// No description provided for @specDisplay.
+  ///
+  /// In en, this message translates to:
+  /// **'Display'**
+  String get specDisplay;
+
+  /// No description provided for @specWeight.
+  ///
+  /// In en, this message translates to:
+  /// **'Weight'**
+  String get specWeight;
+
+  /// No description provided for @specOS.
+  ///
+  /// In en, this message translates to:
+  /// **'Operating System'**
+  String get specOS;
+
+  /// No description provided for @specWarranty.
+  ///
+  /// In en, this message translates to:
+  /// **'Warranty'**
+  String get specWarranty;
+
+  /// No description provided for @aiShoppingAssistant.
+  ///
+  /// In en, this message translates to:
+  /// **'AI Shopping Assistant'**
+  String get aiShoppingAssistant;
+
+  /// No description provided for @chatInputPlaceholder.
+  ///
+  /// In en, this message translates to:
+  /// **'Ask about budget, gaming, specs...'**
+  String get chatInputPlaceholder;
+
+  /// No description provided for @suggestionCoding.
+  ///
+  /// In en, this message translates to:
+  /// **'Laptops for Coding & Programming'**
+  String get suggestionCoding;
+
+  /// No description provided for @suggestionGaming.
+  ///
+  /// In en, this message translates to:
+  /// **'Best Gaming Laptops'**
+  String get suggestionGaming;
+
+  /// No description provided for @suggestionBudget.
+  ///
+  /// In en, this message translates to:
+  /// **'Laptops under \$2000'**
+  String get suggestionBudget;
+
+  /// No description provided for @suggestionCompare.
+  ///
+  /// In en, this message translates to:
+  /// **'Compare MacBook and Razer Blade'**
+  String get suggestionCompare;
+
+  /// No description provided for @aiChatWelcome.
+  ///
+  /// In en, this message translates to:
+  /// **'Hello! I am your VoltLuxe AI Shopping Assistant. 💻\n\nI can help you find the perfect laptop based on your needs, compare models, analyze specs, or filter by budget. What are you looking for today?'**
+  String get aiChatWelcome;
+
+  /// No description provided for @aiNoLaptopsUnderBudget.
+  ///
+  /// In en, this message translates to:
+  /// **'I couldn\'t find any laptops in our database under {budget}. The most affordable option we currently list is the *{price}* laptop. Would you like me to recommend something close to your budget?'**
+  String aiNoLaptopsUnderBudget(String budget, String price);
+
+  /// No description provided for @aiLaptopsUnderBudget.
+  ///
+  /// In en, this message translates to:
+  /// **'Here are the laptops currently in stock under {budget}:\n\n{matches}\n\nWould you like more details on any of these?'**
+  String aiLaptopsUnderBudget(String budget, String matches);
+
+  /// No description provided for @aiCodingRecommendation.
+  ///
+  /// In en, this message translates to:
+  /// **'For coding, programming, and professional business use, I highly recommend these models:\n\n{matches}\n\nThese options offer excellent ergonomics, high reliability, and great battery runtime.'**
+  String aiCodingRecommendation(String matches);
+
+  /// No description provided for @aiGamingRecommendation.
+  ///
+  /// In en, this message translates to:
+  /// **'Here are our top-performing gaming laptops equipped with dedicated cooling and elite graphics processors:\n\n{matches}\n\nWhich games are you planning to play? I can help choose the right GPU tier.'**
+  String aiGamingRecommendation(String matches);
+
+  /// No description provided for @aiCompareHeader.
+  ///
+  /// In en, this message translates to:
+  /// **'Let\'s compare the *{nameA}* and the *{nameB}*:\n\n| Spec | {brandA} | {brandB} |\n|---|---|---|\n| *Price* | {priceA} | {priceB} |\n| *Processor* | {procA} | {procB} |\n| *Graphics* | {gpuA} | {gpuB} |\n| *Display* | {dispA} | {dispB} |\n| *Weight* | {weightA} | {weightB} |\n\n*Verdict:* If you prioritize gaming performance and refresh rate, the *{nameB}* dominates. If you prioritize compile speed, system efficiency, silent operation, and long battery life, the *{nameA}* is superior.'**
+  String aiCompareHeader(
+    String nameA,
+    String nameB,
+    String brandA,
+    String brandB,
+    String priceA,
+    String priceB,
+    String procA,
+    String procB,
+    String gpuA,
+    String gpuB,
+    String dispA,
+    String dispB,
+    String weightA,
+    String weightB,
+  );
+
+  /// No description provided for @aiSummary.
+  ///
+  /// In en, this message translates to:
+  /// **'Here is a quick summary of the *{name}*:\n\n• *Category:* {category}\n• *Price:* {price}\n• *Specs:* {specs}\n• *Store:* Available from {store} ({stock} left in stock).\n\nWould you like to view this product\'s full page or add it to your compare list?'**
+  String aiSummary(
+    String name,
+    String category,
+    String price,
+    String specs,
+    String store,
+    int stock,
+  );
+
+  /// No description provided for @aiDefaultResponse.
+  ///
+  /// In en, this message translates to:
+  /// **'I can definitely help you with that! To give you the best recommendation, could you tell me:\n\n1. What is your absolute maximum budget?\n2. What will be the primary use case (gaming, coding, travel/business, or basic office work)?\n3. Do you have a preferred screen size or operating system (Windows vs. macOS)?'**
+  String get aiDefaultResponse;
+
+  /// No description provided for @findNearbyStores.
+  ///
+  /// In en, this message translates to:
+  /// **'Find Nearby Stores'**
+  String get findNearbyStores;
+
+  /// No description provided for @cannotOpenDirections.
+  ///
+  /// In en, this message translates to:
+  /// **'Could not open map directions.'**
+  String get cannotOpenDirections;
+
+  /// No description provided for @partnerStoresNearYou.
+  ///
+  /// In en, this message translates to:
+  /// **'Partner Stores Near You'**
+  String get partnerStoresNearYou;
+
+  /// No description provided for @ratingReviews.
+  ///
+  /// In en, this message translates to:
+  /// **'{rating} ({count} reviews)'**
+  String ratingReviews(double rating, int count);
+
+  /// No description provided for @openHours.
+  ///
+  /// In en, this message translates to:
+  /// **'Open: {hours}'**
+  String openHours(String hours);
+
+  /// No description provided for @viewStore.
+  ///
+  /// In en, this message translates to:
+  /// **'View Store'**
+  String get viewStore;
+
+  /// No description provided for @directions.
+  ///
+  /// In en, this message translates to:
+  /// **'Directions'**
+  String get directions;
+
+  /// No description provided for @favorites.
+  ///
+  /// In en, this message translates to:
+  /// **'Favorites'**
+  String get favorites;
+
+  /// No description provided for @search.
+  ///
+  /// In en, this message translates to:
+  /// **'Search'**
+  String get search;
+
+  /// No description provided for @aiAssistant.
+  ///
+  /// In en, this message translates to:
+  /// **'AI Assistant'**
+  String get aiAssistant;
+
+  /// No description provided for @nearbyStores.
+  ///
+  /// In en, this message translates to:
+  /// **'Nearby Stores'**
+  String get nearbyStores;
+
+  /// No description provided for @clear.
+  ///
+  /// In en, this message translates to:
+  /// **'Clear'**
+  String get clear;
+
+  /// No description provided for @compareWithCount.
+  ///
+  /// In en, this message translates to:
+  /// **'Compare ({count}/3)'**
+  String compareWithCount(int count);
+
+  /// No description provided for @certifiedPartnerSeller.
+  ///
+  /// In en, this message translates to:
+  /// **'Certified partner seller'**
+  String get certifiedPartnerSeller;
+
+  /// No description provided for @welcomeToVoltLuxe.
+  ///
+  /// In en, this message translates to:
+  /// **'Welcome to VoltLuxe'**
+  String get welcomeToVoltLuxe;
+
+  /// No description provided for @signInSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign in to explore your perfect laptop'**
+  String get signInSubtitle;
+
+  /// No description provided for @enterYourEmail.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter your email'**
+  String get enterYourEmail;
+
+  /// No description provided for @enterYourPassword.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter your password'**
+  String get enterYourPassword;
+
+  /// No description provided for @signIn.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign In'**
+  String get signIn;
+
+  /// No description provided for @signUp.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign Up'**
+  String get signUp;
+
+  /// No description provided for @createAccount.
+  ///
+  /// In en, this message translates to:
+  /// **'Create Account'**
+  String get createAccount;
+
+  /// No description provided for @signUpSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Start browsing laptops from global stores today'**
+  String get signUpSubtitle;
+
+  /// No description provided for @enterFullName.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter your full name'**
+  String get enterFullName;
+
+  /// No description provided for @createPassword.
+  ///
+  /// In en, this message translates to:
+  /// **'Create a password'**
+  String get createPassword;
+
+  /// No description provided for @reEnterPassword.
+  ///
+  /// In en, this message translates to:
+  /// **'Re-enter your password'**
+  String get reEnterPassword;
+
+  /// No description provided for @forgotPasswordDescription.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter your email address and we will send a 4-digit code to reset your password.'**
+  String get forgotPasswordDescription;
+
+  /// No description provided for @sendCode.
+  ///
+  /// In en, this message translates to:
+  /// **'Send Code'**
+  String get sendCode;
+
+  /// No description provided for @verificationCode.
+  ///
+  /// In en, this message translates to:
+  /// **'Verification Code'**
+  String get verificationCode;
+
+  /// No description provided for @sentCodeTo.
+  ///
+  /// In en, this message translates to:
+  /// **'We have sent a 4-digit code to:\n{email}'**
+  String sentCodeTo(String email);
+
+  /// No description provided for @verifyCode.
+  ///
+  /// In en, this message translates to:
+  /// **'Verify Code'**
+  String get verifyCode;
+
+  /// No description provided for @newPassword.
+  ///
+  /// In en, this message translates to:
+  /// **'New Password'**
+  String get newPassword;
+
+  /// No description provided for @resetPasswordInstruction.
+  ///
+  /// In en, this message translates to:
+  /// **'Create a new password that contains letters, numbers, and symbols.'**
+  String get resetPasswordInstruction;
+
+  /// No description provided for @enterNewPassword.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter new password'**
+  String get enterNewPassword;
+
+  /// No description provided for @reEnterNewPassword.
+  ///
+  /// In en, this message translates to:
+  /// **'Re-enter your new password'**
+  String get reEnterNewPassword;
+
+  /// No description provided for @updatePassword.
+  ///
+  /// In en, this message translates to:
+  /// **'Update Password'**
+  String get updatePassword;
+
+  /// No description provided for @passwordUpdatedSuccessfully.
+  ///
+  /// In en, this message translates to:
+  /// **'Password updated successfully! Please sign in with your new password.'**
+  String get passwordUpdatedSuccessfully;
+
+  /// No description provided for @laptopMarketplaceSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Laptop Multi-Store Marketplace'**
+  String get laptopMarketplaceSubtitle;
+
+  /// No description provided for @start.
+  ///
+  /// In en, this message translates to:
+  /// **'Start'**
+  String get start;
+
+  /// No description provided for @photosAddedCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} photos added'**
+  String photosAddedCount(int count);
+
+  /// No description provided for @submitReview.
+  ///
+  /// In en, this message translates to:
+  /// **'Submit Review'**
+  String get submitReview;
+
+  /// No description provided for @updateReview.
+  ///
+  /// In en, this message translates to:
+  /// **'Update Review'**
+  String get updateReview;
+
+  /// No description provided for @shoppingCart.
+  ///
+  /// In en, this message translates to:
+  /// **'Shopping Cart'**
+  String get shoppingCart;
+
+  /// No description provided for @emptyCartDescription.
+  ///
+  /// In en, this message translates to:
+  /// **'Find premium laptops from multiple certified stores and add them here to proceed.'**
+  String get emptyCartDescription;
+
+  /// No description provided for @browseMarketplace.
+  ///
+  /// In en, this message translates to:
+  /// **'Browse Marketplace'**
+  String get browseMarketplace;
+
+  /// No description provided for @enterCouponPlaceholder.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter Coupon (VOLTLUXE20)'**
+  String get enterCouponPlaceholder;
+
+  /// No description provided for @applied.
+  ///
+  /// In en, this message translates to:
+  /// **'Applied'**
+  String get applied;
+
+  /// No description provided for @apply.
+  ///
+  /// In en, this message translates to:
+  /// **'Apply'**
+  String get apply;
+
+  /// No description provided for @orderSummary.
+  ///
+  /// In en, this message translates to:
+  /// **'Order Summary'**
+  String get orderSummary;
+
+  /// No description provided for @totalAmount.
+  ///
+  /// In en, this message translates to:
+  /// **'Total Amount'**
+  String get totalAmount;
+
+  /// No description provided for @itemRemovedFromCart.
+  ///
+  /// In en, this message translates to:
+  /// **'Item removed from cart'**
+  String get itemRemovedFromCart;
+
+  /// No description provided for @shippingFee.
+  ///
+  /// In en, this message translates to:
+  /// **'Shipping Fee'**
+  String get shippingFee;
+
+  /// No description provided for @couponDiscount.
+  ///
+  /// In en, this message translates to:
+  /// **'Coupon Discount (20%)'**
+  String get couponDiscount;
+
+  /// No description provided for @free.
+  ///
+  /// In en, this message translates to:
+  /// **'FREE'**
+  String get free;
+
+  /// No description provided for @shareYourWishlist.
+  ///
+  /// In en, this message translates to:
+  /// **'Share Your Wishlist'**
+  String get shareYourWishlist;
+
+  /// No description provided for @shareWishlistDescription.
+  ///
+  /// In en, this message translates to:
+  /// **'Generate a shareable link of your favorite laptops to send to your friends.'**
+  String get shareWishlistDescription;
+
+  /// No description provided for @linkCopied.
+  ///
+  /// In en, this message translates to:
+  /// **'Link copied to clipboard!'**
+  String get linkCopied;
+
+  /// No description provided for @shareEmail.
+  ///
+  /// In en, this message translates to:
+  /// **'Email'**
+  String get shareEmail;
+
+  /// No description provided for @whatsapp.
+  ///
+  /// In en, this message translates to:
+  /// **'WhatsApp'**
+  String get whatsapp;
+
+  /// No description provided for @twitter.
+  ///
+  /// In en, this message translates to:
+  /// **'Twitter'**
+  String get twitter;
+
+  /// No description provided for @emailShareSubject.
+  ///
+  /// In en, this message translates to:
+  /// **'My VoltLuxe Laptop Wishlist'**
+  String get emailShareSubject;
+
+  /// No description provided for @emailShareBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Hey, check out these amazing laptops I saved on VoltLuxe:\n\n'**
+  String get emailShareBody;
+
+  /// No description provided for @whatsappShareText.
+  ///
+  /// In en, this message translates to:
+  /// **'Hey, check out my VoltLuxe laptop wishlist:\n'**
+  String get whatsappShareText;
+
+  /// No description provided for @twitterShareText.
+  ///
+  /// In en, this message translates to:
+  /// **'Check out my @VoltLuxe laptop wishlist! 💻✨\n'**
+  String get twitterShareText;
+
+  /// No description provided for @myFavorites.
+  ///
+  /// In en, this message translates to:
+  /// **'My Favorites'**
+  String get myFavorites;
+
+  /// No description provided for @emptyWishlistDescription.
+  ///
+  /// In en, this message translates to:
+  /// **'Tap the heart icon on any laptop card to bookmark products you like here.'**
+  String get emptyWishlistDescription;
+
+  /// No description provided for @exploreLaptops.
+  ///
+  /// In en, this message translates to:
+  /// **'Explore Laptops'**
+  String get exploreLaptops;
+
+  /// No description provided for @noNotifications.
+  ///
+  /// In en, this message translates to:
+  /// **'No Notifications Yet'**
+  String get noNotifications;
+
+  /// No description provided for @noNotificationsDescription.
+  ///
+  /// In en, this message translates to:
+  /// **'You are all caught up! Order status updates and special deals will appear here.'**
+  String get noNotificationsDescription;
+
+  /// No description provided for @logoutDialogMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'Are you sure you want to sign out of your VoltLuxe profile?'**
+  String get logoutDialogMessage;
+
+  /// No description provided for @cancel.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancel'**
+  String get cancel;
+
+  /// No description provided for @accountProfile.
+  ///
+  /// In en, this message translates to:
+  /// **'Account Profile'**
+  String get accountProfile;
+
+  /// No description provided for @settingsMenu.
+  ///
+  /// In en, this message translates to:
+  /// **'Settings Menu'**
+  String get settingsMenu;
+
+  /// No description provided for @myOrders.
+  ///
+  /// In en, this message translates to:
+  /// **'My Orders'**
+  String get myOrders;
+
+  /// No description provided for @loyaltyRewards.
+  ///
+  /// In en, this message translates to:
+  /// **'Loyalty Rewards'**
+  String get loyaltyRewards;
+
+  /// No description provided for @appSettings.
+  ///
+  /// In en, this message translates to:
+  /// **'App Settings'**
+  String get appSettings;
+
+  /// No description provided for @supportAndInfo.
+  ///
+  /// In en, this message translates to:
+  /// **'Support & Info'**
+  String get supportAndInfo;
+
+  /// No description provided for @profileUpdated.
+  ///
+  /// In en, this message translates to:
+  /// **'Profile updated successfully!'**
+  String get profileUpdated;
+
+  /// No description provided for @phoneNumber.
+  ///
+  /// In en, this message translates to:
+  /// **'Phone Number'**
+  String get phoneNumber;
+
+  /// No description provided for @shippingAddress.
+  ///
+  /// In en, this message translates to:
+  /// **'Shipping Address'**
+  String get shippingAddress;
+
+  /// No description provided for @saveChanges.
+  ///
+  /// In en, this message translates to:
+  /// **'Save Changes'**
+  String get saveChanges;
+
+  /// No description provided for @rewardTitle1.
+  ///
+  /// In en, this message translates to:
+  /// **'\$10 Store Discount'**
+  String get rewardTitle1;
+
+  /// No description provided for @rewardDesc1.
+  ///
+  /// In en, this message translates to:
+  /// **'Get \$10 off on any laptop checkout over \$500.'**
+  String get rewardDesc1;
+
+  /// No description provided for @rewardTitle2.
+  ///
+  /// In en, this message translates to:
+  /// **'Free Express Shipping'**
+  String get rewardTitle2;
+
+  /// No description provided for @rewardDesc2.
+  ///
+  /// In en, this message translates to:
+  /// **'Get complimentary express home delivery on your next purchase.'**
+  String get rewardDesc2;
+
+  /// No description provided for @rewardTitle3.
+  ///
+  /// In en, this message translates to:
+  /// **'\$50 Store Credit Voucher'**
+  String get rewardTitle3;
+
+  /// No description provided for @rewardDesc3.
+  ///
+  /// In en, this message translates to:
+  /// **'Apply \$50 flat discount to any invoice in our partner stores.'**
+  String get rewardDesc3;
+
+  /// No description provided for @rewardTitle4.
+  ///
+  /// In en, this message translates to:
+  /// **'Extended 1-Year Warranty'**
+  String get rewardTitle4;
+
+  /// No description provided for @rewardDesc4.
+  ///
+  /// In en, this message translates to:
+  /// **'Extend technical hardware support on any purchase by 1 full year.'**
+  String get rewardDesc4;
+
+  /// No description provided for @insufficientPoints.
+  ///
+  /// In en, this message translates to:
+  /// **'Insufficient points to redeem {rewardTitle}! Need {pointsNeeded} more points.'**
+  String insufficientPoints(String rewardTitle, int pointsNeeded);
+
+  /// No description provided for @confirmRedemption.
+  ///
+  /// In en, this message translates to:
+  /// **'Confirm Redemption'**
+  String get confirmRedemption;
+
+  /// No description provided for @confirmRedemptionMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'Are you sure you want to redeem \"{rewardTitle}\" for {cost} points?'**
+  String confirmRedemptionMessage(String rewardTitle, int cost);
+
+  /// No description provided for @redeem.
+  ///
+  /// In en, this message translates to:
+  /// **'Redeem'**
+  String get redeem;
+
+  /// No description provided for @redemptionSuccessful.
+  ///
+  /// In en, this message translates to:
+  /// **'Redemption Successful!'**
+  String get redemptionSuccessful;
+
+  /// No description provided for @voucherCodeMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'Your voucher code for {rewardTitle} is:'**
+  String voucherCodeMessage(String rewardTitle);
+
+  /// No description provided for @voucherCodeInstruction.
+  ///
+  /// In en, this message translates to:
+  /// **'Use this code at checkout to claim your reward.'**
+  String get voucherCodeInstruction;
+
+  /// No description provided for @awesome.
+  ///
+  /// In en, this message translates to:
+  /// **'Awesome'**
+  String get awesome;
+
+  /// No description provided for @loyaltyRewardsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Loyalty Rewards & Club'**
+  String get loyaltyRewardsTitle;
+
+  /// No description provided for @clubLevel.
+  ///
+  /// In en, this message translates to:
+  /// **'CLUB LEVEL'**
+  String get clubLevel;
+
+  /// No description provided for @tierMember.
+  ///
+  /// In en, this message translates to:
+  /// **'{tier} Tier Member'**
+  String tierMember(String tier);
+
+  /// No description provided for @availablePoints.
+  ///
+  /// In en, this message translates to:
+  /// **'Available Points'**
+  String get availablePoints;
+
+  /// No description provided for @nextLevelPoints.
+  ///
+  /// In en, this message translates to:
+  /// **'Next Level: Platinum at {pointsNeeded} pts'**
+  String nextLevelPoints(int pointsNeeded);
+
+  /// No description provided for @redeemRewards.
+  ///
+  /// In en, this message translates to:
+  /// **'Redeem Rewards'**
+  String get redeemRewards;
+
+  /// No description provided for @rewardCost.
+  ///
+  /// In en, this message translates to:
+  /// **'Cost: {cost} pts'**
+  String rewardCost(int cost);
+
+  /// No description provided for @personalization.
+  ///
+  /// In en, this message translates to:
+  /// **'Personalization'**
+  String get personalization;
+
+  /// No description provided for @appLanguage.
+  ///
+  /// In en, this message translates to:
+  /// **'App Language'**
+  String get appLanguage;
+
+  /// No description provided for @permissionsAndSecurity.
+  ///
+  /// In en, this message translates to:
+  /// **'Permissions & Security'**
+  String get permissionsAndSecurity;
+
+  /// No description provided for @pushNotifications.
+  ///
+  /// In en, this message translates to:
+  /// **'Push Notifications'**
+  String get pushNotifications;
+
+  /// No description provided for @biometricSecurityLock.
+  ///
+  /// In en, this message translates to:
+  /// **'Biometric Security Lock'**
+  String get biometricSecurityLock;
+
+  /// No description provided for @aboutVoltLuxe.
+  ///
+  /// In en, this message translates to:
+  /// **'About VoltLuxe'**
+  String get aboutVoltLuxe;
+
+  /// No description provided for @voltLuxeMarketplace.
+  ///
+  /// In en, this message translates to:
+  /// **'VoltLuxe Marketplace'**
+  String get voltLuxeMarketplace;
+
+  /// No description provided for @appVersion.
+  ///
+  /// In en, this message translates to:
+  /// **'Version 1.0.0 (Build 1)'**
+  String get appVersion;
+
+  /// No description provided for @aboutAppDescription.
+  ///
+  /// In en, this message translates to:
+  /// **'VoltLuxe is a multi-store electronic marketplace where users can browse top laptops from verified stores, perform side-by-side spec comparisons, bookmark favorites, and complete secure shipping checkouts.'**
+  String get aboutAppDescription;
+
+  /// No description provided for @copyrightNotice.
+  ///
+  /// In en, this message translates to:
+  /// **'© 2026 VoltLuxe Inc. All rights reserved.'**
+  String get copyrightNotice;
+
+  /// No description provided for @faqTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Frequently Asked Questions'**
+  String get faqTitle;
+
+  /// No description provided for @faqQuestion1.
+  ///
+  /// In en, this message translates to:
+  /// **'How does multi-store compare work?'**
+  String get faqQuestion1;
+
+  /// No description provided for @faqAnswer1.
+  ///
+  /// In en, this message translates to:
+  /// **'You can select up to 3 laptops across any certified store by clicking the compare button on the product card. Navigate to the Compare page from the top action bar to inspect spec configurations side-by-side.'**
+  String get faqAnswer1;
+
+  /// No description provided for @faqQuestion2.
+  ///
+  /// In en, this message translates to:
+  /// **'What does \"Certified Store\" mean?'**
+  String get faqQuestion2;
+
+  /// No description provided for @faqAnswer2.
+  ///
+  /// In en, this message translates to:
+  /// **'Certified Stores are vetted third-party sellers verified by VoltLuxe. They provide official brand warranties, verified stock levels, and safe shipping escrows.'**
+  String get faqAnswer2;
+
+  /// No description provided for @faqQuestion3.
+  ///
+  /// In en, this message translates to:
+  /// **'How can I apply a discount coupon?'**
+  String get faqQuestion3;
+
+  /// No description provided for @faqAnswer3.
+  ///
+  /// In en, this message translates to:
+  /// **'In your shopping cart, type the promo code (e.g. VOLTLUXE20) and click Apply. The 20% discount will automatically adjust your subtotal totals.'**
+  String get faqAnswer3;
+
+  /// No description provided for @faqQuestion4.
+  ///
+  /// In en, this message translates to:
+  /// **'What is your refund policy?'**
+  String get faqQuestion4;
+
+  /// No description provided for @faqAnswer4.
+  ///
+  /// In en, this message translates to:
+  /// **'All electronic purchases are backed by a 14-day replacement warranty. If your hardware suffers from manufacturer issues, you can submit a support ticket via help@voltluxe.com.'**
+  String get faqAnswer4;
+
+  /// No description provided for @reviewSubmittedTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Review Submitted!'**
+  String get reviewSubmittedTitle;
+
+  /// No description provided for @thankYouSharingExperience.
+  ///
+  /// In en, this message translates to:
+  /// **'Thank you for sharing your experience. Your review helps others make better choices.'**
+  String get thankYouSharingExperience;
+
+  /// No description provided for @pointsEarnedValue.
+  ///
+  /// In en, this message translates to:
+  /// **'+{points} Loyalty Points Earned!'**
+  String pointsEarnedValue(int points);
+
+  /// No description provided for @newLoyaltyBalance.
+  ///
+  /// In en, this message translates to:
+  /// **'New balance: {balance} points'**
+  String newLoyaltyBalance(int balance);
+
+  /// No description provided for @doneButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Done'**
+  String get doneButton;
+
+  /// No description provided for @pointsHistory.
+  ///
+  /// In en, this message translates to:
+  /// **'Points History'**
+  String get pointsHistory;
+
+  /// No description provided for @checkoutDetails.
+  ///
+  /// In en, this message translates to:
+  /// **'Checkout Details'**
+  String get checkoutDetails;
+
+  /// No description provided for @shippingInformation.
+  ///
+  /// In en, this message translates to:
+  /// **'Shipping Information'**
+  String get shippingInformation;
+
+  /// No description provided for @deliveryAddress.
+  ///
+  /// In en, this message translates to:
+  /// **'Delivery Address'**
+  String get deliveryAddress;
+
+  /// No description provided for @contactPhoneNumber.
+  ///
+  /// In en, this message translates to:
+  /// **'Contact Phone Number'**
+  String get contactPhoneNumber;
+
+  /// No description provided for @deliveryInstructionsOptional.
+  ///
+  /// In en, this message translates to:
+  /// **'Delivery Instructions (Optional)'**
+  String get deliveryInstructionsOptional;
+
+  /// No description provided for @deliveryInstructionsHint.
+  ///
+  /// In en, this message translates to:
+  /// **'e.g. Call before delivery, leave at door...'**
+  String get deliveryInstructionsHint;
+
+  /// No description provided for @itemDetailsCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} item(s) in your order'**
+  String itemDetailsCount(int count);
+
+  /// No description provided for @quantityAndPrice.
+  ///
+  /// In en, this message translates to:
+  /// **'Qty: {quantity} × {price}'**
+  String quantityAndPrice(int quantity, String price);
+
+  /// No description provided for @grandTotal.
+  ///
+  /// In en, this message translates to:
+  /// **'Grand Total'**
+  String get grandTotal;
+
+  /// No description provided for @fillShippingDetailsError.
+  ///
+  /// In en, this message translates to:
+  /// **'Please fill in your shipping details first'**
+  String get fillShippingDetailsError;
+
+  /// No description provided for @proceedToPayment.
+  ///
+  /// In en, this message translates to:
+  /// **'Proceed to Payment'**
+  String get proceedToPayment;
+
+  /// No description provided for @deliveryStatus.
+  ///
+  /// In en, this message translates to:
+  /// **'Delivery Status'**
+  String get deliveryStatus;
+
+  /// No description provided for @orderPlacedTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Order Placed'**
+  String get orderPlacedTitle;
+
+  /// No description provided for @orderPlacedDescription.
+  ///
+  /// In en, this message translates to:
+  /// **'Your order has been received and is being reviewed'**
+  String get orderPlacedDescription;
+
+  /// No description provided for @dispatchedTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Dispatched'**
+  String get dispatchedTitle;
+
+  /// No description provided for @dispatchedDescription.
+  ///
+  /// In en, this message translates to:
+  /// **'Your order is on its way'**
+  String get dispatchedDescription;
+
+  /// No description provided for @deliveredTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Delivered'**
+  String get deliveredTitle;
+
+  /// No description provided for @deliveredDescription.
+  ///
+  /// In en, this message translates to:
+  /// **'Your order has been delivered successfully'**
+  String get deliveredDescription;
+
+  /// No description provided for @orderRecap.
+  ///
+  /// In en, this message translates to:
+  /// **'Order Recap'**
+  String get orderRecap;
+
+  /// No description provided for @writeReviewButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Write a Review'**
+  String get writeReviewButton;
+
+  /// No description provided for @editButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Edit'**
+  String get editButton;
+
+  /// No description provided for @deleteReviewTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete Review'**
+  String get deleteReviewTitle;
+
+  /// No description provided for @deleteReviewConfirmation.
+  ///
+  /// In en, this message translates to:
+  /// **'Are you sure you want to delete this review? This action cannot be undone.'**
+  String get deleteReviewConfirmation;
+
+  /// No description provided for @cancelButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancel'**
+  String get cancelButton;
+
+  /// No description provided for @deleteButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete'**
+  String get deleteButton;
+
+  /// No description provided for @destinationDetails.
+  ///
+  /// In en, this message translates to:
+  /// **'Destination Details'**
+  String get destinationDetails;
+
+  /// No description provided for @billingSummary.
+  ///
+  /// In en, this message translates to:
+  /// **'Billing Summary'**
+  String get billingSummary;
+
+  /// No description provided for @discountApplied.
+  ///
+  /// In en, this message translates to:
+  /// **'Discount Applied'**
+  String get discountApplied;
+
+  /// No description provided for @totalAmountPaid.
+  ///
+  /// In en, this message translates to:
+  /// **'Total Amount Paid'**
+  String get totalAmountPaid;
+
+  /// No description provided for @noOrdersFound.
+  ///
+  /// In en, this message translates to:
+  /// **'No Orders Yet'**
+  String get noOrdersFound;
+
+  /// No description provided for @noOrdersDescription.
+  ///
+  /// In en, this message translates to:
+  /// **'Start shopping from our marketplace to see your orders here.'**
+  String get noOrdersDescription;
+
+  /// No description provided for @itemsCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} items'**
+  String itemsCount(int count);
+
+  /// No description provided for @errorMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'Error: {message}'**
+  String errorMessage(String message);
+
+  /// No description provided for @orderStatusDelivered.
+  ///
+  /// In en, this message translates to:
+  /// **'Delivered'**
+  String get orderStatusDelivered;
+
+  /// No description provided for @orderStatusPending.
+  ///
+  /// In en, this message translates to:
+  /// **'Pending'**
+  String get orderStatusPending;
+
+  /// No description provided for @orderStatusProcessing.
+  ///
+  /// In en, this message translates to:
+  /// **'Processing'**
+  String get orderStatusProcessing;
+
+  /// No description provided for @orderStatusShipped.
+  ///
+  /// In en, this message translates to:
+  /// **'Shipped'**
+  String get orderStatusShipped;
+
+  /// No description provided for @orderStatusCancelled.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancelled'**
+  String get orderStatusCancelled;
+
+  /// No description provided for @simulatedPayment.
+  ///
+  /// In en, this message translates to:
+  /// **'Simulated Payment'**
+  String get simulatedPayment;
+
+  /// No description provided for @creditCard.
+  ///
+  /// In en, this message translates to:
+  /// **'Credit Card'**
+  String get creditCard;
+
+  /// No description provided for @googlePay.
+  ///
+  /// In en, this message translates to:
+  /// **'Google Pay'**
+  String get googlePay;
+
+  /// No description provided for @payingAmount.
+  ///
+  /// In en, this message translates to:
+  /// **'Paying Amount'**
+  String get payingAmount;
+
+  /// No description provided for @confirmPayment.
+  ///
+  /// In en, this message translates to:
+  /// **'Confirm Payment'**
+  String get confirmPayment;
+
+  /// No description provided for @voltluxeCard.
+  ///
+  /// In en, this message translates to:
+  /// **'VoltLuxe Card'**
+  String get voltluxeCard;
+
+  /// No description provided for @cardholder.
+  ///
+  /// In en, this message translates to:
+  /// **'Cardholder'**
+  String get cardholder;
+
+  /// No description provided for @cardholderName.
+  ///
+  /// In en, this message translates to:
+  /// **'Cardholder Name'**
+  String get cardholderName;
+
+  /// No description provided for @expires.
+  ///
+  /// In en, this message translates to:
+  /// **'Expires'**
+  String get expires;
+
+  /// No description provided for @cardNumber.
+  ///
+  /// In en, this message translates to:
+  /// **'Card Number'**
+  String get cardNumber;
+
+  /// No description provided for @expirationDate.
+  ///
+  /// In en, this message translates to:
+  /// **'Expiration Date'**
+  String get expirationDate;
+
+  /// No description provided for @cvv.
+  ///
+  /// In en, this message translates to:
+  /// **'CVV'**
+  String get cvv;
+
+  /// No description provided for @googlePayCheckoutTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Google Pay Checkout'**
+  String get googlePayCheckoutTitle;
+
+  /// No description provided for @googlePayCheckoutDescription.
+  ///
+  /// In en, this message translates to:
+  /// **'Your Google Pay has been authenticated. Confirm payment to proceed.'**
+  String get googlePayCheckoutDescription;
+
+  /// No description provided for @orderPlacedSuccessfully.
+  ///
+  /// In en, this message translates to:
+  /// **'Order Placed Successfully! 🎉'**
+  String get orderPlacedSuccessfully;
+
+  /// No description provided for @orderTransactionCode.
+  ///
+  /// In en, this message translates to:
+  /// **'Order Transaction Code: {code}'**
+  String orderTransactionCode(String code);
+
+  /// No description provided for @reviewUpdatedSuccessfully.
+  ///
+  /// In en, this message translates to:
+  /// **'Review updated successfully!'**
+  String get reviewUpdatedSuccessfully;
+
+  /// No description provided for @selectStarRating.
+  ///
+  /// In en, this message translates to:
+  /// **'Please select a star rating'**
+  String get selectStarRating;
+
+  /// No description provided for @reviewDescriptionRequired.
+  ///
+  /// In en, this message translates to:
+  /// **'Please write a review description'**
+  String get reviewDescriptionRequired;
+
+  /// No description provided for @editYourReview.
+  ///
+  /// In en, this message translates to:
+  /// **'Edit Your Review'**
+  String get editYourReview;
+
+  /// No description provided for @writeAReview.
+  ///
+  /// In en, this message translates to:
+  /// **'Write a Review'**
+  String get writeAReview;
+
+  /// No description provided for @yourRating.
+  ///
+  /// In en, this message translates to:
+  /// **'Your Rating'**
+  String get yourRating;
+
+  /// No description provided for @reviewTitleOptional.
+  ///
+  /// In en, this message translates to:
+  /// **'Review Title (Optional)'**
+  String get reviewTitleOptional;
+
+  /// No description provided for @summarizeYourExperience.
+  ///
+  /// In en, this message translates to:
+  /// **'Summarize your experience in one line...'**
+  String get summarizeYourExperience;
+
+  /// No description provided for @yourReview.
+  ///
+  /// In en, this message translates to:
+  /// **'Your Review'**
+  String get yourReview;
+
+  /// No description provided for @reviewPlaceholder.
+  ///
+  /// In en, this message translates to:
+  /// **'Tell us about your experience with this laptop. What did you like? What could be better?'**
+  String get reviewPlaceholder;
+
+  /// No description provided for @addPhotosOptional.
+  ///
+  /// In en, this message translates to:
+  /// **'Add Photos (Optional)'**
+  String get addPhotosOptional;
+
+  /// No description provided for @reviewOptions.
+  ///
+  /// In en, this message translates to:
+  /// **'Review Options'**
+  String get reviewOptions;
+
+  /// No description provided for @postAnonymously.
+  ///
+  /// In en, this message translates to:
+  /// **'Post Anonymously'**
+  String get postAnonymously;
+
+  /// No description provided for @postAnonymouslySubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Your name will appear as \"Anonymous User\"'**
+  String get postAnonymouslySubtitle;
+
+  /// No description provided for @reviewing.
+  ///
+  /// In en, this message translates to:
+  /// **'Reviewing'**
+  String get reviewing;
+
+  /// No description provided for @loyaltyPointsEarned.
+  ///
+  /// In en, this message translates to:
+  /// **'+{points} Loyalty Points'**
+  String loyaltyPointsEarned(int points);
+
+  /// No description provided for @tapStarToRate.
+  ///
+  /// In en, this message translates to:
+  /// **'Tap a star to rate'**
+  String get tapStarToRate;
+
+  /// No description provided for @starRatingRequired.
+  ///
+  /// In en, this message translates to:
+  /// **'Star rating is required'**
+  String get starRatingRequired;
+
+  /// No description provided for @ratingLabel1.
+  ///
+  /// In en, this message translates to:
+  /// **'Poor'**
+  String get ratingLabel1;
+
+  /// No description provided for @ratingLabel2.
+  ///
+  /// In en, this message translates to:
+  /// **'Fair'**
+  String get ratingLabel2;
+
+  /// No description provided for @ratingLabel3.
+  ///
+  /// In en, this message translates to:
+  /// **'Good'**
+  String get ratingLabel3;
+
+  /// No description provided for @ratingLabel4.
+  ///
+  /// In en, this message translates to:
+  /// **'Very Good'**
+  String get ratingLabel4;
+
+  /// No description provided for @ratingLabel5.
+  ///
+  /// In en, this message translates to:
+  /// **'Excellent'**
+  String get ratingLabel5;
+
+  /// No description provided for @addPhoto.
+  ///
+  /// In en, this message translates to:
+  /// **'Add Photo'**
+  String get addPhoto;
+
+  /// No description provided for @pendingReviews.
+  ///
+  /// In en, this message translates to:
+  /// **'Pending Reviews'**
+  String get pendingReviews;
+
+  /// No description provided for @earnLoyaltyPointsIncentive.
+  ///
+  /// In en, this message translates to:
+  /// **'Earn {points} pts per review'**
+  String earnLoyaltyPointsIncentive(int points);
+
+  /// No description provided for @orderedDate.
+  ///
+  /// In en, this message translates to:
+  /// **'Ordered: {date}'**
+  String orderedDate(String date);
+
+  /// No description provided for @ptsPerReview.
+  ///
+  /// In en, this message translates to:
+  /// **'{points} pts per review'**
+  String ptsPerReview(int points);
+
+  /// No description provided for @reviewReminderTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'You have {count} item(s) to review!'**
+  String reviewReminderTitle(int count);
+
+  /// No description provided for @reviewReminderSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Share your experience and earn 50 loyalty points per review'**
+  String get reviewReminderSubtitle;
+
+  /// No description provided for @moreItemsCount.
+  ///
+  /// In en, this message translates to:
+  /// **'+{count} more items'**
+  String moreItemsCount(int count);
+
+  /// No description provided for @reviewNowButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Review Now'**
+  String get reviewNowButton;
+
+  /// No description provided for @maybeLaterButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Maybe Later'**
+  String get maybeLaterButton;
+
+  /// No description provided for @reviewDueInDays.
+  ///
+  /// In en, this message translates to:
+  /// **'REVIEW DUE IN {days}D'**
+  String reviewDueInDays(int days);
 }
 
 class _AppLocalizationsDelegate

@@ -1,12 +1,12 @@
 {
   "@@locale": "en",
   "appTitle": "VoltLuxe",
-  "onboardingTitle1": "Futuristic Electronics",
-  "onboardingSubtitle1": "Explore next-generation laptops from the world's leading brands and certified stores.",
-  "onboardingTitle2": "Multi-Store Comparison",
-  "onboardingSubtitle2": "Compare specs and prices across multiple stores to find your perfect machine.",
-  "onboardingTitle3": "Secure Checkout",
-  "onboardingSubtitle3": "Experience premium service, safe transactions, and fast worldwide delivery.",
+  "onboardingTitle1": "Certified Multi-Store Catalog",
+  "onboardingSubtitle1": "Browse premium laptops from certified global sellers and top electronics brands all in one platform.",
+  "onboardingTitle2": "Side-By-Side Comparisons",
+  "onboardingSubtitle2": "Compare CPU, GPU, RAM, screen configurations, and pricing options side-by-side across various stores.",
+  "onboardingTitle3": "Secure Transaction Checkout",
+  "onboardingSubtitle3": "Experience zero-risk escrow transactions, fast courier shipping tracking, and official brand warranties.",
   "getStarted": "Get Started",
   "next": "Next",
   "skip": "Skip",
@@ -76,5 +76,603 @@
   "emptyWishlist": "Your wishlist is empty",
   "searchLaptops": "Search Laptops",
   "compareLaptops": "Compare Laptops",
-  "noLaptopsToCompare": "Add laptops to compare side-by-side"
+  "noLaptopsToCompare": "Add laptops to compare side-by-side",
+  "welcomeUser": "Welcome, {name}!",
+  "@welcomeUser": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "whatWouldYouLikeToBuy": "What would you like to buy today?",
+  "allLaptops": "All Laptops",
+  "shopByBrands": "Shop By Brands",
+  "recommendedLaptops": "Recommended Laptops",
+  "errorMsg": "Error: {message}",
+  "@errorMsg": {
+    "placeholders": {
+      "message": {
+        "type": "String"
+      }
+    }
+  },
+  "noLaptopsFound": "No Laptops Found",
+  "noLaptopsFoundDesc": "We could not find any laptops matching your specifications or search criteria.",
+  "filterLaptops": "Filter Laptops",
+  "resetAll": "Reset All",
+  "sortBy": "Sort By",
+  "priceLowToHigh": "Price: Low to High",
+  "priceHighToLow": "Price: High to Low",
+  "selectCategory": "Select Category",
+  "selectBrand": "Select Brand",
+  "systemsListed": "{count} systems listed",
+  "@systemsListed": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "products": "Products",
+  "laptopsOnSale": "Laptops on Sale",
+  "noLaptopsFromStore": "No laptops listed currently from this store.",
+  "notifyMeWhenAvailable": "Notify Me When Available",
+  "notifyMeDesc": "We will email you immediately when \"{laptopName}\" is back in stock.",
+  "@notifyMeDesc": {
+    "placeholders": {
+      "laptopName": {
+        "type": "String"
+      }
+    }
+  },
+  "subscribedStockUpdates": "Successfully subscribed for stock updates at {email}!",
+  "@subscribedStockUpdates": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "subscribe": "Subscribe",
+  "overview": "Overview",
+  "featurePerformance": "⚡ High-Performance Computing: Equipped with the high-end {processor}.",
+  "@featurePerformance": {
+    "placeholders": {
+      "processor": {
+        "type": "String"
+      }
+    }
+  },
+  "featureDisplay": "🖼️ Immersive Visuals: Stunning Display utilizing {display}.",
+  "@featureDisplay": {
+    "placeholders": {
+      "display": {
+        "type": "String"
+      }
+    }
+  },
+  "featureSpeed": "🚀 Lightning-Fast Speeds: Fitted with {storage} storage and {memory} for zero multitasking lags.",
+  "@featureSpeed": {
+    "placeholders": {
+      "storage": {
+        "type": "String"
+      },
+      "memory": {
+        "type": "String"
+      }
+    }
+  },
+  "featureWeight": "🔋 Durable & Compact: Perfect travel companion weighing only {weight}.",
+  "@featureWeight": {
+    "placeholders": {
+      "weight": {
+        "type": "String"
+      }
+    }
+  },
+  "processorFallback": "Processor",
+  "screenResolutionFallback": "screen resolution",
+  "ssdFallback": "high-speed SSD",
+  "memoryFallback": "memory",
+  "weightFallback": "1.9 kg",
+  "keyFeatures": "Key Features",
+  "noWrittenReviewsYet": "No Written Reviews Yet",
+  "beFirstToReview": "Be the first to review this laptop upon purchase.",
+  "writtenReviewsCount": "{count} written reviews",
+  "@writtenReviewsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "userReviews": "User Reviews",
+  "recentFirst": "Recent first",
+  "highestFirst": "Highest rating first",
+  "lowestFirst": "Lowest rating first",
+  "verifiedPurchase": "Verified Purchase",
+  "helpfulWithCount": "Helpful ({count})",
+  "@helpfulWithCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "relatedLaptops": "Related Laptops",
+  "clearAll": "Clear All",
+  "compareLaptopsDesc": "Select up to 3 laptops from the catalog to compare technical specifications side-by-side.",
+  "browseLaptops": "Browse Laptops",
+  "specProcessor": "Processor",
+  "specMemory": "Memory",
+  "specStorage": "Storage",
+  "specGraphics": "Graphics",
+  "specDisplay": "Display",
+  "specWeight": "Weight",
+  "specOS": "Operating System",
+  "specWarranty": "Warranty",
+  "aiShoppingAssistant": "AI Shopping Assistant",
+  "chatInputPlaceholder": "Ask about budget, gaming, specs...",
+  "suggestionCoding": "Laptops for Coding & Programming",
+  "suggestionGaming": "Best Gaming Laptops",
+  "suggestionBudget": "Laptops under $2000",
+  "suggestionCompare": "Compare MacBook and Razer Blade",
+  "aiChatWelcome": "Hello! I am your VoltLuxe AI Shopping Assistant. 💻\n\nI can help you find the perfect laptop based on your needs, compare models, analyze specs, or filter by budget. What are you looking for today?",
+  "aiNoLaptopsUnderBudget": "I couldn't find any laptops in our database under {budget}. The most affordable option we currently list is the *{price}* laptop. Would you like me to recommend something close to your budget?",
+  "@aiNoLaptopsUnderBudget": {
+    "placeholders": {
+      "budget": {
+        "type": "String"
+      },
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "aiLaptopsUnderBudget": "Here are the laptops currently in stock under {budget}:\n\n{matches}\n\nWould you like more details on any of these?",
+  "@aiLaptopsUnderBudget": {
+    "placeholders": {
+      "budget": {
+        "type": "String"
+      },
+      "matches": {
+        "type": "String"
+      }
+    }
+  },
+  "aiCodingRecommendation": "For coding, programming, and professional business use, I highly recommend these models:\n\n{matches}\n\nThese options offer excellent ergonomics, high reliability, and great battery runtime.",
+  "@aiCodingRecommendation": {
+    "placeholders": {
+      "matches": {
+        "type": "String"
+      }
+    }
+  },
+  "aiGamingRecommendation": "Here are our top-performing gaming laptops equipped with dedicated cooling and elite graphics processors:\n\n{matches}\n\nWhich games are you planning to play? I can help choose the right GPU tier.",
+  "@aiGamingRecommendation": {
+    "placeholders": {
+      "matches": {
+        "type": "String"
+      }
+    }
+  },
+  "aiCompareHeader": "Let's compare the *{nameA}* and the *{nameB}*:\n\n| Spec | {brandA} | {brandB} |\n|---|---|---|\n| *Price* | {priceA} | {priceB} |\n| *Processor* | {procA} | {procB} |\n| *Graphics* | {gpuA} | {gpuB} |\n| *Display* | {dispA} | {dispB} |\n| *Weight* | {weightA} | {weightB} |\n\n*Verdict:* If you prioritize gaming performance and refresh rate, the *{nameB}* dominates. If you prioritize compile speed, system efficiency, silent operation, and long battery life, the *{nameA}* is superior.",
+  "@aiCompareHeader": {
+    "placeholders": {
+      "nameA": { "type": "String" },
+      "nameB": { "type": "String" },
+      "brandA": { "type": "String" },
+      "brandB": { "type": "String" },
+      "priceA": { "type": "String" },
+      "priceB": { "type": "String" },
+      "procA": { "type": "String" },
+      "procB": { "type": "String" },
+      "gpuA": { "type": "String" },
+      "gpuB": { "type": "String" },
+      "dispA": { "type": "String" },
+      "dispB": { "type": "String" },
+      "weightA": { "type": "String" },
+      "weightB": { "type": "String" }
+    }
+  },
+  "aiSummary": "Here is a quick summary of the *{name}*:\n\n• *Category:* {category}\n• *Price:* {price}\n• *Specs:* {specs}\n• *Store:* Available from {store} ({stock} left in stock).\n\nWould you like to view this product's full page or add it to your compare list?",
+  "@aiSummary": {
+    "placeholders": {
+      "name": { "type": "String" },
+      "category": { "type": "String" },
+      "price": { "type": "String" },
+      "specs": { "type": "String" },
+      "store": { "type": "String" },
+      "stock": { "type": "int" }
+    }
+  },
+  "aiDefaultResponse": "I can definitely help you with that! To give you the best recommendation, could you tell me:\n\n1. What is your absolute maximum budget?\n2. What will be the primary use case (gaming, coding, travel/business, or basic office work)?\n3. Do you have a preferred screen size or operating system (Windows vs. macOS)?",
+  "findNearbyStores": "Find Nearby Stores",
+  "cannotOpenDirections": "Could not open map directions.",
+  "partnerStoresNearYou": "Partner Stores Near You",
+  "ratingReviews": "{rating} ({count} reviews)",
+  "@ratingReviews": {
+    "placeholders": {
+      "rating": {
+        "type": "double"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "openHours": "Open: {hours}",
+  "@openHours": {
+    "placeholders": {
+      "hours": {
+        "type": "String"
+      }
+    }
+  },
+  "viewStore": "View Store",
+  "directions": "Directions",
+  "favorites": "Favorites",
+  "search": "Search",
+  "aiAssistant": "AI Assistant",
+  "nearbyStores": "Nearby Stores",
+  "clear": "Clear",
+  "compareWithCount": "Compare ({count}/3)",
+  "@compareWithCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "certifiedPartnerSeller": "Certified partner seller",
+  "welcomeToVoltLuxe": "Welcome to VoltLuxe",
+  "signInSubtitle": "Sign in to explore your perfect laptop",
+  "enterYourEmail": "Enter your email",
+  "enterYourPassword": "Enter your password",
+  "signIn": "Sign In",
+  "signUp": "Sign Up",
+  "createAccount": "Create Account",
+  "signUpSubtitle": "Start browsing laptops from global stores today",
+  "enterFullName": "Enter your full name",
+  "createPassword": "Create a password",
+  "reEnterPassword": "Re-enter your password",
+  "forgotPasswordDescription": "Enter your email address and we will send a 4-digit code to reset your password.",
+  "sendCode": "Send Code",
+  "verificationCode": "Verification Code",
+  "sentCodeTo": "We have sent a 4-digit code to:\n{email}",
+  "@sentCodeTo": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "verifyCode": "Verify Code",
+  "newPassword": "New Password",
+  "resetPasswordInstruction": "Create a new password that contains letters, numbers, and symbols.",
+  "enterNewPassword": "Enter new password",
+  "reEnterNewPassword": "Re-enter your new password",
+  "updatePassword": "Update Password",
+  "passwordUpdatedSuccessfully": "Password updated successfully! Please sign in with your new password.",
+  "laptopMarketplaceSubtitle": "Laptop Multi-Store Marketplace",
+  "start": "Start",
+  "photosAddedCount": "{count} photos added",
+  "@photosAddedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "submitReview": "Submit Review",
+  "updateReview": "Update Review",
+  "shoppingCart": "Shopping Cart",
+  "emptyCartDescription": "Find premium laptops from multiple certified stores and add them here to proceed.",
+  "browseMarketplace": "Browse Marketplace",
+  "enterCouponPlaceholder": "Enter Coupon (VOLTLUXE20)",
+  "applied": "Applied",
+  "apply": "Apply",
+  "orderSummary": "Order Summary",
+  "totalAmount": "Total Amount",
+  "itemRemovedFromCart": "Item removed from cart",
+  "shippingFee": "Shipping Fee",
+  "couponDiscount": "Coupon Discount (20%)",
+  "free": "FREE",
+  "shareYourWishlist": "Share Your Wishlist",
+  "shareWishlistDescription": "Generate a shareable link of your favorite laptops to send to your friends.",
+  "linkCopied": "Link copied to clipboard!",
+  "shareEmail": "Email",
+  "whatsapp": "WhatsApp",
+  "twitter": "Twitter",
+  "emailShareSubject": "My VoltLuxe Laptop Wishlist",
+  "emailShareBody": "Hey, check out these amazing laptops I saved on VoltLuxe:\n\n",
+  "whatsappShareText": "Hey, check out my VoltLuxe laptop wishlist:\n",
+  "twitterShareText": "Check out my @VoltLuxe laptop wishlist! 💻✨\n",
+  "myFavorites": "My Favorites",
+  "emptyWishlistDescription": "Tap the heart icon on any laptop card to bookmark products you like here.",
+  "exploreLaptops": "Explore Laptops",
+  "noNotifications": "No Notifications Yet",
+  "noNotificationsDescription": "You are all caught up! Order status updates and special deals will appear here.",
+  "logoutDialogMessage": "Are you sure you want to sign out of your VoltLuxe profile?",
+  "cancel": "Cancel",
+  "accountProfile": "Account Profile",
+  "settingsMenu": "Settings Menu",
+  "myOrders": "My Orders",
+  "loyaltyRewards": "Loyalty Rewards",
+  "appSettings": "App Settings",
+  "supportAndInfo": "Support & Info",
+  "profileUpdated": "Profile updated successfully!",
+  "phoneNumber": "Phone Number",
+  "shippingAddress": "Shipping Address",
+  "saveChanges": "Save Changes",
+  "rewardTitle1": "$10 Store Discount",
+  "rewardDesc1": "Get $10 off on any laptop checkout over $500.",
+  "rewardTitle2": "Free Express Shipping",
+  "rewardDesc2": "Get complimentary express home delivery on your next purchase.",
+  "rewardTitle3": "$50 Store Credit Voucher",
+  "rewardDesc3": "Apply $50 flat discount to any invoice in our partner stores.",
+  "rewardTitle4": "Extended 1-Year Warranty",
+  "rewardDesc4": "Extend technical hardware support on any purchase by 1 full year.",
+  "insufficientPoints": "Insufficient points to redeem {rewardTitle}! Need {pointsNeeded} more points.",
+  "@insufficientPoints": {
+    "placeholders": {
+      "rewardTitle": { "type": "String" },
+      "pointsNeeded": { "type": "int" }
+    }
+  },
+  "confirmRedemption": "Confirm Redemption",
+  "confirmRedemptionMessage": "Are you sure you want to redeem \"{rewardTitle}\" for {cost} points?",
+  "@confirmRedemptionMessage": {
+    "placeholders": {
+      "rewardTitle": { "type": "String" },
+      "cost": { "type": "int" }
+    }
+  },
+  "redeem": "Redeem",
+  "redemptionSuccessful": "Redemption Successful!",
+  "voucherCodeMessage": "Your voucher code for {rewardTitle} is:",
+  "@voucherCodeMessage": {
+    "placeholders": {
+      "rewardTitle": { "type": "String" }
+    }
+  },
+  "voucherCodeInstruction": "Use this code at checkout to claim your reward.",
+  "awesome": "Awesome",
+  "loyaltyRewardsTitle": "Loyalty Rewards & Club",
+  "clubLevel": "CLUB LEVEL",
+  "tierMember": "{tier} Tier Member",
+  "@tierMember": {
+    "placeholders": {
+      "tier": { "type": "String" }
+    }
+  },
+  "availablePoints": "Available Points",
+  "nextLevelPoints": "Next Level: Platinum at {pointsNeeded} pts",
+  "@nextLevelPoints": {
+    "placeholders": {
+      "pointsNeeded": { "type": "int" }
+    }
+  },
+  "redeemRewards": "Redeem Rewards",
+  "rewardCost": "Cost: {cost} pts",
+  "@rewardCost": {
+    "placeholders": {
+      "cost": { "type": "int" }
+    }
+  },
+  "personalization": "Personalization",
+  "appLanguage": "App Language",
+  "permissionsAndSecurity": "Permissions & Security",
+  "pushNotifications": "Push Notifications",
+  "biometricSecurityLock": "Biometric Security Lock",
+  "aboutVoltLuxe": "About VoltLuxe",
+  "voltLuxeMarketplace": "VoltLuxe Marketplace",
+  "appVersion": "Version 1.0.0 (Build 1)",
+  "aboutAppDescription": "VoltLuxe is a multi-store electronic marketplace where users can browse top laptops from verified stores, perform side-by-side spec comparisons, bookmark favorites, and complete secure shipping checkouts.",
+  "copyrightNotice": "© 2026 VoltLuxe Inc. All rights reserved.",
+  "faqTitle": "Frequently Asked Questions",
+  "faqQuestion1": "How does multi-store compare work?",
+  "faqAnswer1": "You can select up to 3 laptops across any certified store by clicking the compare button on the product card. Navigate to the Compare page from the top action bar to inspect spec configurations side-by-side.",
+  "faqQuestion2": "What does \"Certified Store\" mean?",
+  "faqAnswer2": "Certified Stores are vetted third-party sellers verified by VoltLuxe. They provide official brand warranties, verified stock levels, and safe shipping escrows.",
+  "faqQuestion3": "How can I apply a discount coupon?",
+  "faqAnswer3": "In your shopping cart, type the promo code (e.g. VOLTLUXE20) and click Apply. The 20% discount will automatically adjust your subtotal totals.",
+  "faqQuestion4": "What is your refund policy?",
+  "faqAnswer4": "All electronic purchases are backed by a 14-day replacement warranty. If your hardware suffers from manufacturer issues, you can submit a support ticket via help@voltluxe.com.",
+  "reviewSubmittedTitle": "Review Submitted!",
+  "thankYouSharingExperience": "Thank you for sharing your experience. Your review helps others make better choices.",
+  "pointsEarnedValue": "+{points} Loyalty Points Earned!",
+  "@pointsEarnedValue": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "newLoyaltyBalance": "New balance: {balance} points",
+  "@newLoyaltyBalance": {
+    "placeholders": {
+      "balance": {
+        "type": "int"
+      }
+    }
+  },
+  "doneButton": "Done",
+  "pointsHistory": "Points History",
+  "checkoutDetails": "Checkout Details",
+  "shippingInformation": "Shipping Information",
+  "deliveryAddress": "Delivery Address",
+  "contactPhoneNumber": "Contact Phone Number",
+  "deliveryInstructionsOptional": "Delivery Instructions (Optional)",
+  "deliveryInstructionsHint": "e.g. Call before delivery, leave at door...",
+  "itemDetailsCount": "{count} item(s) in your order",
+  "@itemDetailsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "quantityAndPrice": "Qty: {quantity} × {price}",
+  "@quantityAndPrice": {
+    "placeholders": {
+      "quantity": {
+        "type": "int"
+      },
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "grandTotal": "Grand Total",
+  "fillShippingDetailsError": "Please fill in your shipping details first",
+  "proceedToPayment": "Proceed to Payment",
+  "deliveryStatus": "Delivery Status",
+  "orderPlacedTitle": "Order Placed",
+  "orderPlacedDescription": "Your order has been received and is being reviewed",
+  "dispatchedTitle": "Dispatched",
+  "dispatchedDescription": "Your order is on its way",
+  "deliveredTitle": "Delivered",
+  "deliveredDescription": "Your order has been delivered successfully",
+  "orderRecap": "Order Recap",
+  "writeReviewButton": "Write a Review",
+  "editButton": "Edit",
+  "deleteReviewTitle": "Delete Review",
+  "deleteReviewConfirmation": "Are you sure you want to delete this review? This action cannot be undone.",
+  "cancelButton": "Cancel",
+  "deleteButton": "Delete",
+  "destinationDetails": "Destination Details",
+  "billingSummary": "Billing Summary",
+  "discountApplied": "Discount Applied",
+  "totalAmountPaid": "Total Amount Paid",
+  "noOrdersFound": "No Orders Yet",
+  "noOrdersDescription": "Start shopping from our marketplace to see your orders here.",
+  "itemsCount": "{count} items",
+  "@itemsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "errorMessage": "Error: {message}",
+  "@errorMessage": {
+    "placeholders": {
+      "message": {
+        "type": "String"
+      }
+    }
+  },
+  "orderStatusDelivered": "Delivered",
+  "orderStatusPending": "Pending",
+  "orderStatusProcessing": "Processing",
+  "orderStatusShipped": "Shipped",
+  "orderStatusCancelled": "Cancelled",
+  "simulatedPayment": "Simulated Payment",
+  "creditCard": "Credit Card",
+  "googlePay": "Google Pay",
+  "payingAmount": "Paying Amount",
+  "confirmPayment": "Confirm Payment",
+  "voltluxeCard": "VoltLuxe Card",
+  "cardholder": "Cardholder",
+  "cardholderName": "Cardholder Name",
+  "expires": "Expires",
+  "cardNumber": "Card Number",
+  "expirationDate": "Expiration Date",
+  "cvv": "CVV",
+  "googlePayCheckoutTitle": "Google Pay Checkout",
+  "googlePayCheckoutDescription": "Your Google Pay has been authenticated. Confirm payment to proceed.",
+  "orderPlacedSuccessfully": "Order Placed Successfully! 🎉",
+  "orderTransactionCode": "Order Transaction Code: {code}",
+  "@orderTransactionCode": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "reviewUpdatedSuccessfully": "Review updated successfully!",
+  "selectStarRating": "Please select a star rating",
+  "reviewDescriptionRequired": "Please write a review description",
+  "editYourReview": "Edit Your Review",
+  "writeAReview": "Write a Review",
+  "yourRating": "Your Rating",
+  "reviewTitleOptional": "Review Title (Optional)",
+  "summarizeYourExperience": "Summarize your experience in one line...",
+  "yourReview": "Your Review",
+  "reviewPlaceholder": "Tell us about your experience with this laptop. What did you like? What could be better?",
+  "addPhotosOptional": "Add Photos (Optional)",
+  "reviewOptions": "Review Options",
+  "postAnonymously": "Post Anonymously",
+  "postAnonymouslySubtitle": "Your name will appear as \"Anonymous User\"",
+  "reviewing": "Reviewing",
+  "loyaltyPointsEarned": "+{points} Loyalty Points",
+  "@loyaltyPointsEarned": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "tapStarToRate": "Tap a star to rate",
+  "starRatingRequired": "Star rating is required",
+  "ratingLabel1": "Poor",
+  "ratingLabel2": "Fair",
+  "ratingLabel3": "Good",
+  "ratingLabel4": "Very Good",
+  "ratingLabel5": "Excellent",
+  "addPhoto": "Add Photo",
+  "pendingReviews": "Pending Reviews",
+  "earnLoyaltyPointsIncentive": "Earn {points} pts per review",
+  "@earnLoyaltyPointsIncentive": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "orderedDate": "Ordered: {date}",
+  "@orderedDate": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "ptsPerReview": "{points} pts per review",
+  "@ptsPerReview": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "reviewReminderTitle": "You have {count} item(s) to review!",
+  "@reviewReminderTitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reviewReminderSubtitle": "Share your experience and earn 50 loyalty points per review",
+  "moreItemsCount": "+{count} more items",
+  "@moreItemsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reviewNowButton": "Review Now",
+  "maybeLaterButton": "Maybe Later",
+  "reviewDueInDays": "REVIEW DUE IN {days}D",
+  "@reviewDueInDays": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  }
 }
