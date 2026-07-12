@@ -129,12 +129,15 @@ class DashboardChart extends StatelessWidget {
           leftTitles: AxisTitles(
             sideTitles: SideTitles(
               showTitles: true,
-              reservedSize: 45,
+              reservedSize: 55,
               getTitlesWidget: (value, meta) {
                 return SideTitleWidget(
                   meta: meta,
                   child: Text(
                     '$valuePrefix${value.toInt()}$valueSuffix',
+                    maxLines: 1,
+                    softWrap: false,
+                    overflow: TextOverflow.visible,
                     style: TextStyle(
                       color: textColor,
                       fontWeight: FontWeight.w500,
@@ -254,12 +257,15 @@ class DashboardChart extends StatelessWidget {
           leftTitles: AxisTitles(
             sideTitles: SideTitles(
               showTitles: true,
-              reservedSize: 45,
+              reservedSize: 55,
               getTitlesWidget: (value, meta) {
                 return SideTitleWidget(
                   meta: meta,
                   child: Text(
                     '$valuePrefix${value.toInt()}$valueSuffix',
+                    maxLines: 1,
+                    softWrap: false,
+                    overflow: TextOverflow.visible,
                     style: TextStyle(
                       color: textColor,
                       fontWeight: FontWeight.w500,

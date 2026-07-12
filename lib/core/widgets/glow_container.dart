@@ -43,7 +43,6 @@ class GlowContainer extends StatelessWidget {
     return Container(
       width: width,
       height: height,
-      padding: padding,
       margin: margin,
       decoration: BoxDecoration(
         color: color ?? (isDark ? DesignSystem.darkSurface : DesignSystem.lightSurface),
@@ -63,7 +62,10 @@ class GlowContainer extends StatelessWidget {
       ),
       child: ClipRRect(
         borderRadius: borderRadius ?? DesignSystem.borderXL,
-        child: child,
+        child: Padding(
+          padding: padding ?? EdgeInsets.zero,
+          child: child,
+        ),
       ),
     );
   }
