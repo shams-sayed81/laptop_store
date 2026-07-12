@@ -9,6 +9,7 @@ import '../../../authentication/presentation/cubit/auth_cubit.dart';
 import '../../../../l10n/app_localizations.dart';
 import '../cubit/user_cubit.dart';
 import '../cubit/user_state.dart';
+import '../../../authentication/domain/entities/user.dart';
 import '../../../reviews/presentation/widgets/pending_reviews_section.dart';
 
 class ProfilePage extends StatefulWidget {
@@ -119,13 +120,82 @@ class _ProfilePageState extends State<ProfilePage> {
                                 color: isDark ? DesignSystem.darkTextSecondary : DesignSystem.lightTextSecondary,
                               ),
                             ),
+                            const SizedBox(height: 6),
+                            Container(
+                              padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
+                              decoration: BoxDecoration(
+                                color: (user.role == UserRole.admin)
+                                    ? DesignSystem.error.withOpacity(0.15)
+                                    : (user.role == UserRole.seller)
+                                        ? DesignSystem.success.withOpacity(0.15)
+                                        : (isDark ? DesignSystem.darkPrimary.withOpacity(0.15) : DesignSystem.lightAccent.withOpacity(0.15)),
+                                borderRadius: BorderRadius.circular(12),
+                              ),
+                              child: Text(
+                                user.role.name.toUpperCase(),
+                                style: TextStyle(
+                                  fontSize: 10,
+                                  fontWeight: FontWeight.bold,
+                                  color: (user.role == UserRole.admin)
+                                      ? DesignSystem.error
+                                      : (user.role == UserRole.seller)
+                                          ? DesignSystem.success
+                                          : (isDark ? DesignSystem.darkPrimary : DesignSystem.lightAccent),
+                                ),
+                              ),
+                            ),
                           ],
                         ),
                       ),
                     ],
                   ),
                 ),
-                const SizedBox(height: 28),
+                const SizedBox(height: 20),
+
+                // Interactive Role Switcher Card
+                GlowContainer(
+                  blurRadius: 10,
+                  glowColor: isDark ? DesignSystem.darkPrimary.withOpacity(0.04) : Colors.black.withOpacity(0.01),
+                  padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 12),
+                  borderRadius: DesignSystem.borderL,
+                  child: Row(
+                    mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                    children: [
+                      Row(
+                        children: [
+                          Icon(Icons.supervised_user_circle_outlined, color: isDark ? DesignSystem.darkPrimary : DesignSystem.lightAccent),
+                          const SizedBox(width: 12),
+                          Text(
+                            'Switch Account Role',
+                            style: theme.textTheme.bodyMedium?.copyWith(fontWeight: FontWeight.bold),
+                          ),
+                        ],
+                      ),
+                      DropdownButton<UserRole>(
+                        value: user.role,
+                        dropdownColor: isDark ? DesignSystem.darkCard : Colors.white,
+                        underline: const SizedBox(),
+                        icon: Icon(Icons.keyboard_arrow_down_rounded, color: isDark ? DesignSystem.darkPrimary : DesignSystem.lightAccent),
+                        style: TextStyle(
+                          color: isDark ? Colors.white : Colors.black,
+                          fontWeight: FontWeight.w600,
+                        ),
+                        items: UserRole.values.map((UserRole r) {
+                          return DropdownMenuItem<UserRole>(
+                            value: r,
+                            child: Text(r.name.substring(0, 1).toUpperCase() + r.name.substring(1)),
+                          );
+                        }).toList(),
+                        onChanged: (newRole) {
+                          if (newRole != null) {
+                            context.read<UserCubit>().updateRole(newRole);
+                          }
+                        },
+                      ),
+                    ],
+                  ),
+                ),
+                const SizedBox(height: 24),
 
                 // Pending Reviews Section
                 const PendingReviewsSection(),
@@ -141,8 +211,10 @@ class _ProfilePageState extends State<ProfilePage> {
                   _buildMenuItem(context, AppLocalizations.of(context)!.myOrders, Icons.receipt_long_outlined, () => context.push('/orders'), isDark),
                   _buildMenuItem(context, AppLocalizations.of(context)!.loyaltyRewards, Icons.stars_outlined, () => context.push('/rewards'), isDark),
                   _buildMenuItem(context, AppLocalizations.of(context)!.appSettings, Icons.settings_outlined, () => context.push('/settings'), isDark),
-                  _buildMenuItem(context, 'Admin Console', Icons.admin_panel_settings_outlined, () => context.push('/admin'), isDark),
-                  _buildMenuItem(context, 'Seller Portal', Icons.storefront_outlined, () => context.push('/seller'), isDark),
+                  if (user.role == UserRole.admin)
+                    _buildMenuItem(context, 'Admin Console', Icons.admin_panel_settings_outlined, () => context.push('/admin'), isDark),
+                  if (user.role == UserRole.seller || user.role == UserRole.admin)
+                    _buildMenuItem(context, 'Seller Portal', Icons.storefront_outlined, () => context.push('/seller'), isDark),
                 ]),
                 const SizedBox(height: 20),
 

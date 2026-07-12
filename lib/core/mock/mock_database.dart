@@ -368,6 +368,7 @@ class MockDatabase {
     avatarUrl: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150',
     phoneNumber: '+1 (555) 902-3921',
     address: '42 Wallaby Way, Sydney, Australia',
+    role: UserRole.customer,
   );
 
   // Mutable In-Memory lists

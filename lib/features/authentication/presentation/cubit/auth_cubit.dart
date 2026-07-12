@@ -75,6 +75,7 @@ class AuthCubit extends Cubit<AuthState> {
       avatarUrl: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150',
       phoneNumber: '+1 (555) 123-4567',
       address: '10 Main Street, San Francisco, CA',
+      role: UserRole.customer,
     );
     await _prefs.setString('auth_token', 'mock_user_token_new');
     emit(AuthenticatedState(MockDatabase.currentUser));

@@ -1,5 +1,7 @@
 import 'package:equatable/equatable.dart';
 
+enum UserRole { customer, seller, admin }
+
 class UserProfile extends Equatable {
   final String id;
   final String email;
@@ -7,6 +9,7 @@ class UserProfile extends Equatable {
   final String avatarUrl;
   final String phoneNumber;
   final String address;
+  final UserRole role;
 
   const UserProfile({
     required this.id,
@@ -15,6 +18,7 @@ class UserProfile extends Equatable {
     required this.avatarUrl,
     required this.phoneNumber,
     required this.address,
+    required this.role,
   });
 
   UserProfile copyWith({
@@ -24,6 +28,7 @@ class UserProfile extends Equatable {
     String? avatarUrl,
     String? phoneNumber,
     String? address,
+    UserRole? role,
   }) {
     return UserProfile(
       id: id ?? this.id,
@@ -32,9 +37,10 @@ class UserProfile extends Equatable {
       avatarUrl: avatarUrl ?? this.avatarUrl,
       phoneNumber: phoneNumber ?? this.phoneNumber,
       address: address ?? this.address,
+      role: role ?? this.role,
     );
   }
 
   @override
-  List<Object?> get props => [id, email, name, avatarUrl, phoneNumber, address];
+  List<Object?> get props => [id, email, name, avatarUrl, phoneNumber, address, role];
 }

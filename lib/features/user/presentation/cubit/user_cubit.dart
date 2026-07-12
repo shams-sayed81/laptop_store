@@ -1,6 +1,7 @@
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:injectable/injectable.dart';
 import '../../../../core/mock/mock_database.dart';
+import '../../../authentication/domain/entities/user.dart';
 import 'user_state.dart';
 
 @injectable
@@ -49,5 +50,17 @@ class UserCubit extends Cubit<UserState> {
   void clearNotifications() {
     MockDatabase.notifications.clear();
     loadUserData();
+  }
+
+  Future<void> updateRole(UserRole role) async {
+    emit(UserLoading());
+    try {
+      final updated = MockDatabase.currentUser.copyWith(role: role);
+      MockDatabase.currentUser = updated;
+      emit(UserUpdateSuccess(updated));
+      loadUserData();
+    } catch (e) {
+      emit(UserError(e.toString()));
+    }
   }
 }
