@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
+import 'package:laptop_store/features/authentication/presentation/cubit/auth_cubit.dart';
 import '../../../../core/theme/design_system.dart';
 import '../cubit/admin_state.dart';
 import 'panels/admin_overview_panel.dart';
@@ -132,8 +134,13 @@ class _AdminWebViewState extends State<AdminWebView> {
                     },
                   ),
                 ),
-
-
+                Divider(height: 1, color: borderColor),
+                ListTile(
+                  leading: const Icon(Icons.logout_rounded, color: DesignSystem.error),
+                  title: const Text('Logout', style: TextStyle(fontSize: 13, fontWeight: FontWeight.bold, color: DesignSystem.error)),
+                  onTap: () => context.read<AuthCubit>().logout(),
+                ),
+                const SizedBox(height: 16),
               ],
             ),
           ),

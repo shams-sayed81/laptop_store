@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:go_router/go_router.dart';
 import '../../../../core/theme/design_system.dart';
 import '../../../../core/widgets/dashboard_chart.dart';
 import '../../../../core/widgets/dashboard_kpi_card.dart';
 import '../../../../features/catalog/domain/entities/laptop.dart';
 import '../../../../features/orders/domain/entities/order.dart';
+import '../../../../features/authentication/presentation/cubit/auth_cubit.dart';
 import '../cubit/seller_cubit.dart';
 import '../cubit/seller_state.dart';
 
@@ -163,9 +163,9 @@ class _SellerWebViewState extends State<SellerWebView> {
 
                 Divider(height: 1, color: borderColor),
                 ListTile(
-                  leading: const Icon(Icons.arrow_back_rounded),
-                  title: const Text('Return to Hub', style: TextStyle(fontSize: 13, fontWeight: FontWeight.bold)),
-                  onTap: () => context.go('/'),
+                  leading: const Icon(Icons.logout_rounded, color: DesignSystem.error),
+                  title: const Text('Logout', style: TextStyle(fontSize: 13, fontWeight: FontWeight.bold, color: DesignSystem.error)),
+                  onTap: () => context.read<AuthCubit>().logout(),
                 ),
                 const SizedBox(height: 16),
               ],

@@ -18,11 +18,10 @@ class AdminMobileView extends StatelessWidget {
     final theme = Theme.of(context);
     final isDark = theme.brightness == Brightness.dark;
 
-    return Scaffold(
+    return const Scaffold(
       appBar: CustomAppBar(
         titleText: 'Admin Dashboard',
-        showBackButton: true,
-        onBackPressed: () => context.pop(),
+        showBackButton: false,
       ),
       body: ListView(
         padding: const EdgeInsets.symmetric(horizontal: 16.0, vertical: 16.0),

@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:go_router/go_router.dart';
 import '../../../../core/theme/design_system.dart';
 import '../../../../core/widgets/custom_app_bar.dart';
 import '../../../../core/widgets/dashboard_kpi_card.dart';
@@ -20,8 +19,7 @@ class SellerMobileView extends StatelessWidget {
     return Scaffold(
       appBar: CustomAppBar(
         titleText: '${state.storeName} Portal',
-        showBackButton: true,
-        onBackPressed: () => context.pop(),
+        showBackButton: false,
       ),
       body: ListView(
         padding: const EdgeInsets.symmetric(horizontal: 16.0, vertical: 16.0),
