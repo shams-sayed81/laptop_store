@@ -12,7 +12,7 @@
   "skip": "Skip",
   "login": "Login",
   "register": "Register",
-  "email": "Email Address",
+  "email": "Email",
   "password": "Password",
   "name": "Full Name",
   "confirmPassword": "Confirm Password",
@@ -260,31 +260,71 @@
   "aiCompareHeader": "Let's compare the *{nameA}* and the *{nameB}*:\n\n| Spec | {brandA} | {brandB} |\n|---|---|---|\n| *Price* | {priceA} | {priceB} |\n| *Processor* | {procA} | {procB} |\n| *Graphics* | {gpuA} | {gpuB} |\n| *Display* | {dispA} | {dispB} |\n| *Weight* | {weightA} | {weightB} |\n\n*Verdict:* If you prioritize gaming performance and refresh rate, the *{nameB}* dominates. If you prioritize compile speed, system efficiency, silent operation, and long battery life, the *{nameA}* is superior.",
   "@aiCompareHeader": {
     "placeholders": {
-      "nameA": { "type": "String" },
-      "nameB": { "type": "String" },
-      "brandA": { "type": "String" },
-      "brandB": { "type": "String" },
-      "priceA": { "type": "String" },
-      "priceB": { "type": "String" },
-      "procA": { "type": "String" },
-      "procB": { "type": "String" },
-      "gpuA": { "type": "String" },
-      "gpuB": { "type": "String" },
-      "dispA": { "type": "String" },
-      "dispB": { "type": "String" },
-      "weightA": { "type": "String" },
-      "weightB": { "type": "String" }
+      "nameA": {
+        "type": "String"
+      },
+      "nameB": {
+        "type": "String"
+      },
+      "brandA": {
+        "type": "String"
+      },
+      "brandB": {
+        "type": "String"
+      },
+      "priceA": {
+        "type": "String"
+      },
+      "priceB": {
+        "type": "String"
+      },
+      "procA": {
+        "type": "String"
+      },
+      "procB": {
+        "type": "String"
+      },
+      "gpuA": {
+        "type": "String"
+      },
+      "gpuB": {
+        "type": "String"
+      },
+      "dispA": {
+        "type": "String"
+      },
+      "dispB": {
+        "type": "String"
+      },
+      "weightA": {
+        "type": "String"
+      },
+      "weightB": {
+        "type": "String"
+      }
     }
   },
   "aiSummary": "Here is a quick summary of the *{name}*:\n\n• *Category:* {category}\n• *Price:* {price}\n• *Specs:* {specs}\n• *Store:* Available from {store} ({stock} left in stock).\n\nWould you like to view this product's full page or add it to your compare list?",
   "@aiSummary": {
     "placeholders": {
-      "name": { "type": "String" },
-      "category": { "type": "String" },
-      "price": { "type": "String" },
-      "specs": { "type": "String" },
-      "store": { "type": "String" },
-      "stock": { "type": "int" }
+      "name": {
+        "type": "String"
+      },
+      "category": {
+        "type": "String"
+      },
+      "price": {
+        "type": "String"
+      },
+      "specs": {
+        "type": "String"
+      },
+      "store": {
+        "type": "String"
+      },
+      "stock": {
+        "type": "int"
+      }
     }
   },
   "aiDefaultResponse": "I can definitely help you with that! To give you the best recommendation, could you tell me:\n\n1. What is your absolute maximum budget?\n2. What will be the primary use case (gaming, coding, travel/business, or basic office work)?\n3. Do you have a preferred screen size or operating system (Windows vs. macOS)?",
@@ -417,16 +457,24 @@
   "insufficientPoints": "Insufficient points to redeem {rewardTitle}! Need {pointsNeeded} more points.",
   "@insufficientPoints": {
     "placeholders": {
-      "rewardTitle": { "type": "String" },
-      "pointsNeeded": { "type": "int" }
+      "rewardTitle": {
+        "type": "String"
+      },
+      "pointsNeeded": {
+        "type": "int"
+      }
     }
   },
   "confirmRedemption": "Confirm Redemption",
   "confirmRedemptionMessage": "Are you sure you want to redeem \"{rewardTitle}\" for {cost} points?",
   "@confirmRedemptionMessage": {
     "placeholders": {
-      "rewardTitle": { "type": "String" },
-      "cost": { "type": "int" }
+      "rewardTitle": {
+        "type": "String"
+      },
+      "cost": {
+        "type": "int"
+      }
     }
   },
   "redeem": "Redeem",
@@ -434,7 +482,9 @@
   "voucherCodeMessage": "Your voucher code for {rewardTitle} is:",
   "@voucherCodeMessage": {
     "placeholders": {
-      "rewardTitle": { "type": "String" }
+      "rewardTitle": {
+        "type": "String"
+      }
     }
   },
   "voucherCodeInstruction": "Use this code at checkout to claim your reward.",
@@ -444,21 +494,27 @@
   "tierMember": "{tier} Tier Member",
   "@tierMember": {
     "placeholders": {
-      "tier": { "type": "String" }
+      "tier": {
+        "type": "String"
+      }
     }
   },
   "availablePoints": "Available Points",
   "nextLevelPoints": "Next Level: Platinum at {pointsNeeded} pts",
   "@nextLevelPoints": {
     "placeholders": {
-      "pointsNeeded": { "type": "int" }
+      "pointsNeeded": {
+        "type": "int"
+      }
     }
   },
   "redeemRewards": "Redeem Rewards",
   "rewardCost": "Cost: {cost} pts",
   "@rewardCost": {
     "placeholders": {
-      "cost": { "type": "int" }
+      "cost": {
+        "type": "int"
+      }
     }
   },
   "personalization": "Personalization",
@@ -674,5 +730,456 @@
         "type": "int"
       }
     }
-  }
+  },
+  "noDataAvailable": "No data available",
+  "tryAgain": "Try Again",
+  "noImagesInCategory": "No images found in this category",
+  "noDetailsAvailable": "No details available for this product.",
+  "startingStreaming": "Starting streaming from: {url} (API Prototype)",
+  "@startingStreaming": {
+    "placeholders": {
+      "url": {
+        "type": "String"
+      }
+    }
+  },
+  "triggeredAction": "Triggered action: {action}",
+  "@triggeredAction": {
+    "placeholders": {
+      "action": {
+        "type": "String"
+      }
+    }
+  },
+  "ratingPoor": "Poor — Not satisfied",
+  "ratingFair": "Fair — Below expectations",
+  "ratingGood": "Good — Meets expectations",
+  "ratingGreat": "Great — Above expectations",
+  "ratingExcellent": "Excellent — Highly recommend!",
+  "tapAStarToRate": "Tap a star to rate",
+  "adminDashboard": "Admin Dashboard",
+  "platformOverview": "Platform Overview",
+  "todayRevenue": "Today's Revenue",
+  "todayOrders": "Today's Orders",
+  "pendingRequest": "Pending Request",
+  "pendingSellers": "Pending Sellers ({count})",
+  "@pendingSellers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "quickManagementActions": "Quick Management Actions",
+  "recentActivities": "Recent Activities",
+  "reject": "Reject",
+  "approve": "Approve",
+  "viewAllOrders": "View All Orders",
+  "manageActiveSellers": "Manage Active Sellers",
+  "noRecentActivities": "No recent activities",
+  "orderStatusTile": "Total: {total} | Status: {status}",
+  "@orderStatusTile": {
+    "placeholders": {
+      "total": {
+        "type": "String"
+      },
+      "status": {
+        "type": "String"
+      }
+    }
+  },
+  "orderStatusUpdated": "Order {id} status updated to {status}",
+  "@orderStatusUpdated": {
+    "placeholders": {
+      "id": {
+        "type": "String"
+      },
+      "status": {
+        "type": "String"
+      }
+    }
+  },
+  "setPending": "Set Pending",
+  "setDispatched": "Set Dispatched",
+  "setDelivered": "Set Delivered",
+  "cancelOrder": "Cancel Order",
+  "orderManagement": "Order Management",
+  "activeSellers": "Active Sellers",
+  "statusActive": "Status: Active",
+  "sellerSuspended": "Seller {storeId} suspended",
+  "@sellerSuspended": {
+    "placeholders": {
+      "storeId": {
+        "type": "String"
+      }
+    }
+  },
+  "suspend": "Suspend",
+  "adminConsole": "Admin Console",
+  "dashboardPanelComingSoon": "Dashboard panel coming soon.",
+  "addHomepageSliderBanner": "Add Homepage Slider Banner",
+  "subtitle": "Subtitle",
+  "imageLinkUnsplash": "Image Link (Unsplash)",
+  "actionTag": "Action Tag (e.g. Shop now)",
+  "homepageBannersManager": "Homepage Banners Manager",
+  "addSliderBanner": "Add Slider Banner",
+  "addBanner": "Add Banner",
+  "categoriesManagement": "Categories Management",
+  "egWorkstation": "e.g. Workstation",
+  "icon": "Icon",
+  "egComputer": "e.g. computer",
+  "iconAndProductsCount": "Icon: {iconName} | Products Count: {count}",
+  "@iconAndProductsCount": {
+    "placeholders": {
+      "iconName": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "brandsManagement": "Brands Management",
+  "brandName": "Brand Name",
+  "egAcer": "e.g. Acer",
+  "logoUrl": "Logo URL",
+  "optionalLogoLink": "Optional logo link",
+  "productsCount": "Products count: {count}",
+  "@productsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "addCouponPromoCode": "Add Coupon Promo Code",
+  "promoCodePlaceholder": "Promo Code (e.g. FLASH30)",
+  "discountValue": "Discount Value",
+  "couponType": "Type:",
+  "percentage": "Percentage (%)",
+  "fixedAmount": "Fixed Amount ($)",
+  "generate": "Generate",
+  "marketplaceCouponsCodeManager": "Marketplace Coupons Code Manager",
+  "generateCoupon": "Generate Coupon",
+  "promoCode": "Promo Code",
+  "discount": "Discount",
+  "couponTypeCol": "Type",
+  "statusCol": "Status",
+  "expiryCol": "Expiry",
+  "actionsCol": "Actions",
+  "toggleStatus": "Toggle Status",
+  "forceExpire": "Force Expire",
+  "delete": "Delete",
+  "customerReviewModeration": "Customer Review Moderation",
+  "laptopReview": "Laptop: {laptopName}",
+  "@laptopReview": {
+    "placeholders": {
+      "laptopName": {
+        "type": "String"
+      }
+    }
+  },
+  "deletePermanently": "Delete Permanently",
+  "marketplaceAnalyticsReports": "Marketplace Analytics Reports",
+  "simulatingExport": "Simulating export... PDF and Excel templates generated successfully.",
+  "exportAnalyticsToExcel": "Export Analytics to Excel",
+  "monthlyOrderCountAnalytics": "Monthly Order Count Analytics",
+  "taxesAndEscrowConfiguration": "Taxes & Escrow Configuration",
+  "defaultTaxRate": "Default Tax Rate (e.g. 0.12)",
+  "marketplaceShippingFee": "Marketplace Shipping Fee ($)",
+  "activePaymentChannels": "Active Payment Channels",
+  "platformConfigUpdated": "Platform configuration settings updated successfully.",
+  "savePlatformSettings": "Save Platform Settings",
+  "orderManagementConsole": "Order Management Console",
+  "orderIdCol": "Order ID",
+  "dateCol": "Date",
+  "paymentCol": "Payment",
+  "totalCol": "Total",
+  "changeStatusCol": "Change Status",
+  "customerAccountsList": "Customer Accounts List",
+  "avatarCol": "Avatar",
+  "fullNameCol": "Full Name",
+  "emailAddressCol": "Email Address",
+  "phoneCol": "Phone",
+  "sendBroadcastAnnouncement": "Send Broadcast Announcement",
+  "subjectTitle": "Subject Title",
+  "messageBody": "Message Body",
+  "audience": "Audience:",
+  "allUsers": "All Users",
+  "sellersOnly": "Sellers Only",
+  "sendBroadcast": "Send Broadcast",
+  "revenueAnalyticsTrend": "Revenue Analytics Trend",
+  "topLaptopsSalesShare": "Top Laptops Sales Share",
+  "editPriceTitle": "Edit Price: {name}",
+  "@editPriceTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "priceLabel": "Price ($)",
+  "save": "Save",
+  "laptopModelName": "Laptop Model Name",
+  "store": "Store",
+  "stock": "Stock",
+  "featureHotDeal": "Feature / Hot Deal",
+  "adjustPrice": "Adjust Price",
+  "deleteProduct": "Delete Product",
+  "registerNewSellerStore": "Register New Seller Store",
+  "storeName": "Store Name",
+  "location": "Location",
+  "phone": "Phone",
+  "addStore": "Add Store",
+  "pendingRegistrationRequests": "Pending Registration Requests",
+  "activeSellersAndStorefronts": "Active Sellers & Storefronts",
+  "addNewSeller": "Add New Seller",
+  "statusActiveSeller": "Status: Active Seller | Verified Marketplace Store",
+  "suspendStore": "Suspend Store",
+  "lowStockItems": "Low Stock Items",
+  "noOrdersWaiting": "No orders waiting for dispatch",
+  "addressDetails": "Address: {address}",
+  "@addressDetails": {
+    "placeholders": {
+      "address": {
+        "type": "String"
+      }
+    }
+  },
+  "acceptAndDispatch": "Accept & Dispatch",
+  "allProductsWellStocked": "All products are well stocked",
+  "stockCountRemaining": "Stock count: {count} units remaining",
+  "@stockCountRemaining": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noProductReviewsYet": "No product reviews yet",
+  "reply": "Reply",
+  "quickStockUpdate": "Quick Stock Update: {name}",
+  "@quickStockUpdate": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "physicalStockCount": "Physical Stock Count",
+  "update": "Update",
+  "writeReviewReply": "Write Review Reply",
+  "storeResponseMessage": "Store Response Message",
+  "thankYouFeedback": "Thank you for your feedback!",
+  "submitReply": "Submit Reply",
+  "storeInventoryCatalog": "Store Inventory Catalog",
+  "addProductToStore": "Add Product to Store",
+  "editDetails": "Edit Details",
+  "updateStock": "Update Stock",
+  "remove": "Remove",
+  "customerOrderManagement": "Customer Order Management",
+  "method": "Method",
+  "acceptOrder": "Accept Order",
+  "rejectOrder": "Reject Order",
+  "markDelivered": "Mark Delivered",
+  "printInvoice": "Print Invoice",
+  "customerProductReviews": "Customer Product Reviews",
+  "productReview": "Product: {name}",
+  "@productReview": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "myStoreResponse": "My Store Response:",
+  "respondToReview": "Respond to Review",
+  "discountsFlashSalesManager": "Discounts & Flash Sales Manager",
+  "createStoreCoupon": "Create Store Coupon",
+  "couponCode": "Coupon Code",
+  "storefrontProfileSettings": "Storefront Profile Settings",
+  "contactInformation": "Contact Information",
+  "storeEmailAddress": "Store Email Address",
+  "storeSupportPhone": "Store Support Phone",
+  "operationShippingSettings": "Operation & Shipping Settings",
+  "operatingWorkingHours": "Operating Working Hours (e.g. 09:00 - 18:00)",
+  "storeCourierShippingFee": "Store Specific Courier Shipping Fee ($)",
+  "coverVisuals": "Cover Visuals",
+  "coverImageUrlLink": "Cover Image URL link",
+  "storeProfileSettingsUpdated": "Store Profile configuration settings updated successfully.",
+  "saveStoreSettings": "Save Store Settings",
+  "addLaptopToStoreCatalog": "Add Laptop to Store Catalog",
+  "retailPrice": "Retail Price ($)",
+  "initialInventoryStock": "Initial Inventory Stock",
+  "mainProductImageLink": "Main Product Image Link",
+  "processorCpuSpec": "Processor (CPU) Spec",
+  "ramConfiguration": "RAM configuration",
+  "storageConfiguration": "Storage configuration",
+  "addProduct": "Add Product",
+  "editDetailsTitle": "Edit details: {name}",
+  "@editDetailsTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "inventoryStock": "Inventory Stock",
+  "saveDetails": "Save Details",
+  "adjustStockTitle": "Adjust Stock: {name}",
+  "@adjustStockTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "availableUnitsCount": "Available Units Count",
+  "invoiceDetails": "Invoice details",
+  "invoiceDate": "Date: {date}",
+  "@invoiceDate": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "invoiceShipTo": "Ship to: {address}",
+  "@invoiceShipTo": {
+    "placeholders": {
+      "address": {
+        "type": "String"
+      }
+    }
+  },
+  "invoicePayment": "Payment: {method}",
+  "@invoicePayment": {
+    "placeholders": {
+      "method": {
+        "type": "String"
+      }
+    }
+  },
+  "storeItems": "Store Items:",
+  "invoiceSubtotal": "Subtotal:",
+  "invoiceCourierShipping": "Courier Shipping:",
+  "invoiceTotal": "Invoice Total:",
+  "close": "Close",
+  "simulatingPrintLayout": "Simulating print layout... Document sent to printer queue.",
+  "printReceipt": "Print Receipt",
+  "submitResponseToCustomerReview": "Submit Response to Customer Review",
+  "responseBodyText": "Response Body text",
+  "postReply": "Post Reply",
+  "createStoreCouponDiscount": "Create Store Coupon Discount",
+  "couponPromoCodePlaceholder": "Coupon Promo Code (e.g. SAVE15)",
+  "discountPercentage": "Discount Percentage (%)",
+  "createPromotion": "Create Promotion",
+  "dashboardOverview": "Dashboard Overview",
+  "sellerManagement": "Seller Management",
+  "productManagement": "Product Management",
+  "categoryAndBrand": "Category & Brand",
+  "bannersSlider": "Banners Slider",
+  "couponCodeManager": "Coupon Code Manager",
+  "orderManager": "Order Manager",
+  "customerAccounts": "Customer Accounts",
+  "reviewModeration": "Review Moderation",
+  "financialReports": "Financial Reports",
+  "platformSettings": "Platform Settings",
+  "totalRevenue": "Total Revenue",
+  "monthlyRevenue": "Monthly Revenue",
+  "todaySales": "Today's Sales",
+  "totalOrders": "Total Orders",
+  "completedOrders": "Completed Orders",
+  "cancelledOrders": "Cancelled Orders",
+  "activeCustomers": "Active Customers",
+  "totalProductsCatalog": "Total Products Catalog",
+  "outOfStockProducts": "Out of Stock Products",
+  "platformStatistics": "Platform Statistics",
+  "platformStatisticsSub": "Real-time overview of the VoltLuxe marketplace ecosystem.",
+  "price": "Price",
+  "expired": "Expired",
+  "active": "Active",
+  "inactive": "Inactive",
+  "activate": "Activate",
+  "block": "Block",
+  "blocked": "Blocked",
+  "unhide": "Unhide",
+  "hideReview": "Hide Review",
+  "dismissReport": "Dismiss Report",
+  "flagReport": "Flag/Report",
+  "reportSummary": "Ready-for-export report templates: \n• Revenue Report (aggregated sales volume, tax collections, store revenues share)\n• Sellers Performance Summary (rating scores, active product counts, orders counts)\n• Product Catalog Statistics (average price, stock level warnings, hot deals click-through)\n• Customer History Log (purchase totals, loyalty points stats, registration growth)",
+  "laptopLabel": "Laptop: {name}",
+  "@laptopLabel": {
+    "description": "Label for Laptop with name parameter",
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "ROG Zephyrus"
+      }
+    }
+  },
+  "storePortal": "{storeName} Portal",
+  "@storePortal": {
+    "placeholders": {
+      "storeName": {
+        "type": "String"
+      }
+    }
+  },
+  "storeStatsSummary": "Store Stats Summary",
+  "reviewsCountLabel": "({count} reviews)",
+  "@reviewsCountLabel": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "totalSalesRevenue": "Total Sales Revenue",
+  "orderDispatchQueue": "Order Dispatch Queue",
+  "inventoryAlerts": "Inventory Alerts",
+  "customerReviewsFeed": "Customer Reviews Feed",
+  "storeReply": "Store Reply: {reply}",
+  "@storeReply": {
+    "placeholders": {
+      "reply": {
+        "type": "String"
+      }
+    }
+  },
+  "replyButton": "Reply",
+  "storeOverview": "Store Overview",
+  "myInventoryCatalog": "My Inventory Catalog",
+  "ordersAndInvoices": "Orders & Invoices",
+  "reviewsFeed": "Reviews Feed",
+  "promotionsManager": "Promotions Manager",
+  "storeSettingsTab": "Store Settings",
+  "verifiedStore": "Verified Store",
+  "panelComingSoon": "Panel implementation coming soon.",
+  "storeAnalytics": "{storeName} Analytics",
+  "@storeAnalytics": {
+    "placeholders": {
+      "storeName": {
+        "type": "String"
+      }
+    }
+  },
+  "monitorStoreStatsSub": "Monitor store sales volumes, customer ratings, and inventory warning levels.",
+  "storeRating": "Store Rating",
+  "verifiedReviewsLabel": "{count} verified reviews",
+  "@verifiedReviewsLabel": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "lowStockAlerts": "Low Stock Alerts",
+  "lowStockSubtitle": "Items < 3 units in stock",
+  "monthlySalesRevenueGraph": "Monthly Sales Revenue Graph",
+  "orderStatusSplits": "Order Status Splits",
+  "outOfStock": "Out of Stock",
+  "lowStock": "Low Stock",
+  "inStock": "In Stock",
+  "pendingOrders": "Pending Orders"
 }

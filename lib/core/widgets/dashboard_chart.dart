@@ -3,6 +3,8 @@ import 'package:fl_chart/fl_chart.dart';
 import '../theme/design_system.dart';
 import 'glow_container.dart';
 
+import '../../l10n/app_localizations.dart';
+
 enum DashboardChartType { line, bar, pie }
 
 class DashboardChartItem {
@@ -61,7 +63,7 @@ class DashboardChart extends StatelessWidget {
           SizedBox(
             height: height - 60,
             child: items.isEmpty
-                ? const Center(child: Text('No data available'))
+                ? Center(child: Text(AppLocalizations.of(context)!.noDataAvailable))
                 : _buildChart(context, isDark, activePrimaryColor),
           ),
         ],

@@ -3,6 +3,7 @@ import 'package:google_fonts/google_fonts.dart';
 import '../../../../core/theme/design_system.dart';
 import '../../../../core/widgets/glass_card.dart';
 import '../../../../core/widgets/glow_container.dart';
+import '../../../../l10n/app_localizations.dart';
 import '../../domain/entities/description_block.dart';
 import 'product_gallery_widget.dart';
 
@@ -19,10 +20,10 @@ class RichDescriptionRenderer extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     if (blocks.isEmpty) {
-      return const Padding(
-        padding: EdgeInsets.symmetric(vertical: 24.0),
+      return Padding(
+        padding: const EdgeInsets.symmetric(vertical: 24.0),
         child: Center(
-          child: Text('No details available for this product.'),
+          child: Text(AppLocalizations.of(context)!.noDetailsAvailable),
         ),
       );
     }
@@ -502,7 +503,7 @@ class RichDescriptionRenderer extends StatelessWidget {
                       onTap: () {
                         ScaffoldMessenger.of(context).showSnackBar(
                           SnackBar(
-                            content: Text('Starting streaming from: ${block.videoUrl} (API Prototype)'),
+                            content: Text(AppLocalizations.of(context)!.startingStreaming(block.videoUrl!)),
                             behavior: SnackBarBehavior.floating,
                             backgroundColor: DesignSystem.success,
                           ),
@@ -558,7 +559,7 @@ class RichDescriptionRenderer extends StatelessWidget {
                 onPressed: () {
                   ScaffoldMessenger.of(context).showSnackBar(
                     SnackBar(
-                      content: Text('Triggered action: ${block.buttonAction ?? 'Learn More'}'),
+                      content: Text(AppLocalizations.of(context)!.triggeredAction(block.buttonAction ?? 'Learn More')),
                       behavior: SnackBarBehavior.floating,
                     ),
                   );

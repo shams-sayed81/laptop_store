@@ -260,31 +260,71 @@
   "aiCompareHeader": "لنقارن *{nameA}* و*{nameB}*:\n\n| المواصفة | {brandA} | {brandB} |\n|---|---|---|\n| *السعر* | {priceA} | {priceB} |\n| *المعالج* | {procA} | {procB} |\n| *الرسوميات* | {gpuA} | {gpuB} |\n| *الشاشة* | {dispA} | {dispB} |\n| *الوزن* | {weightA} | {weightB} |\n\n*الحكم:* إذا كنت تفضل أداء الألعاب ومعدل التحديث، فإن *{nameB}* يتفوق. أما إذا كانت الأولوية لسرعة الكود والكفاءة والهدوء وعمر البطارية، فـ*{nameA}* هو الأفضل.",
   "@aiCompareHeader": {
     "placeholders": {
-      "nameA": { "type": "String" },
-      "nameB": { "type": "String" },
-      "brandA": { "type": "String" },
-      "brandB": { "type": "String" },
-      "priceA": { "type": "String" },
-      "priceB": { "type": "String" },
-      "procA": { "type": "String" },
-      "procB": { "type": "String" },
-      "gpuA": { "type": "String" },
-      "gpuB": { "type": "String" },
-      "dispA": { "type": "String" },
-      "dispB": { "type": "String" },
-      "weightA": { "type": "String" },
-      "weightB": { "type": "String" }
+      "nameA": {
+        "type": "String"
+      },
+      "nameB": {
+        "type": "String"
+      },
+      "brandA": {
+        "type": "String"
+      },
+      "brandB": {
+        "type": "String"
+      },
+      "priceA": {
+        "type": "String"
+      },
+      "priceB": {
+        "type": "String"
+      },
+      "procA": {
+        "type": "String"
+      },
+      "procB": {
+        "type": "String"
+      },
+      "gpuA": {
+        "type": "String"
+      },
+      "gpuB": {
+        "type": "String"
+      },
+      "dispA": {
+        "type": "String"
+      },
+      "dispB": {
+        "type": "String"
+      },
+      "weightA": {
+        "type": "String"
+      },
+      "weightB": {
+        "type": "String"
+      }
     }
   },
   "aiSummary": "إليك ملخصاً سريعاً عن *{name}*:\n\n• *الفئة:* {category}\n• *السعر:* {price}\n• *المواصفات:* {specs}\n• *المتجر:* متوفر من {store} ({stock} قطعة متبقية في المخزون).\n\nهل تريد عرض صفحة المنتج الكاملة أو إضافته إلى قائمة المقارنة؟",
   "@aiSummary": {
     "placeholders": {
-      "name": { "type": "String" },
-      "category": { "type": "String" },
-      "price": { "type": "String" },
-      "specs": { "type": "String" },
-      "store": { "type": "String" },
-      "stock": { "type": "int" }
+      "name": {
+        "type": "String"
+      },
+      "category": {
+        "type": "String"
+      },
+      "price": {
+        "type": "String"
+      },
+      "specs": {
+        "type": "String"
+      },
+      "store": {
+        "type": "String"
+      },
+      "stock": {
+        "type": "int"
+      }
     }
   },
   "aiDefaultResponse": "يمكنني بالتأكيد مساعدتك في ذلك! لأقدم لك أفضل توصية، هل يمكنك إخباري:\n\n1. ما هو حدك الأقصى المطلق للميزانية؟\n2. ما هو الاستخدام الأساسي (ألعاب، برمجة، سفر/أعمال، أعمال مكتبية أساسية)؟\n3. هل لديك تفضيل لحجم الشاشة أو نظام التشغيل (Windows مقابل macOS)؟",
@@ -417,16 +457,24 @@
   "insufficientPoints": "نقاط غير كافية لاسترداد {rewardTitle}! تحتاج إلى {pointsNeeded} نقاط إضافية.",
   "@insufficientPoints": {
     "placeholders": {
-      "rewardTitle": { "type": "String" },
-      "pointsNeeded": { "type": "int" }
+      "rewardTitle": {
+        "type": "String"
+      },
+      "pointsNeeded": {
+        "type": "int"
+      }
     }
   },
   "confirmRedemption": "تأكيد الاسترداد",
   "confirmRedemptionMessage": "هل أنت متأكد أنك تريد استرداد \"{rewardTitle}\" مقابل {cost} نقطة؟",
   "@confirmRedemptionMessage": {
     "placeholders": {
-      "rewardTitle": { "type": "String" },
-      "cost": { "type": "int" }
+      "rewardTitle": {
+        "type": "String"
+      },
+      "cost": {
+        "type": "int"
+      }
     }
   },
   "redeem": "استرداد",
@@ -434,7 +482,9 @@
   "voucherCodeMessage": "رمز القسيمة الخاص بك لـ {rewardTitle} هو:",
   "@voucherCodeMessage": {
     "placeholders": {
-      "rewardTitle": { "type": "String" }
+      "rewardTitle": {
+        "type": "String"
+      }
     }
   },
   "voucherCodeInstruction": "استخدم هذا الرمز عند الدفع للمطالبة بمكافأتك.",
@@ -444,21 +494,27 @@
   "tierMember": "عضو فئة {tier}",
   "@tierMember": {
     "placeholders": {
-      "tier": { "type": "String" }
+      "tier": {
+        "type": "String"
+      }
     }
   },
   "availablePoints": "النقاط المتاحة",
   "nextLevelPoints": "المستوى التالي: بلاتيني عند {pointsNeeded} نقطة",
   "@nextLevelPoints": {
     "placeholders": {
-      "pointsNeeded": { "type": "int" }
+      "pointsNeeded": {
+        "type": "int"
+      }
     }
   },
   "redeemRewards": "استرداد المكافآت",
   "rewardCost": "التكلفة: {cost} نقطة",
   "@rewardCost": {
     "placeholders": {
-      "cost": { "type": "int" }
+      "cost": {
+        "type": "int"
+      }
     }
   },
   "personalization": "التخصيص",
@@ -502,7 +558,7 @@
   "pointsHistory": "سجل النقاط",
   "checkoutDetails": "تفاصيل الدفع",
   "shippingInformation": "معلومات الشحن",
-  "deliveryAddress": "عنوان التسليم",
+  "deliveryAddress": "عنوان التوصيل",
   "contactPhoneNumber": "رقم هاتف التواصل",
   "deliveryInstructionsOptional": "تعليمات التسليم (اختياري)",
   "deliveryInstructionsHint": "مثال: اتصل قبل التسليم، اترك عند الباب...",
@@ -674,5 +730,270 @@
         "type": "int"
       }
     }
-  }
+  },
+  "noDataAvailable": "لا توجد بيانات متاحة",
+  "tryAgain": "إعادة المحاولة",
+  "noImagesInCategory": "لم يتم العثور على صور في هذه الفئة",
+  "noDetailsAvailable": "لا تتوفر تفاصيل لهذا المنتج.",
+  "startingStreaming": "بدء البث من: {url} (النموذج الأولي للواجهة البرمجية)",
+  "triggeredAction": "الإجراء المشغل: {action}",
+  "ratingPoor": "ضعيف — غير راضٍ",
+  "ratingFair": "مقبول — أقل من التوقعات",
+  "ratingGood": "جيد — يلبي التوقعات",
+  "ratingGreat": "رائع — يفوق التوقعات",
+  "ratingExcellent": "ممتاز — نوصي به بشدة!",
+  "tapAStarToRate": "اضغط على نجمة للتقييم",
+  "adminDashboard": "لوحة تحكم المسؤول",
+  "platformOverview": "نظرة عامة على المنصة",
+  "todayRevenue": "إيرادات اليوم",
+  "todayOrders": "طلبات اليوم",
+  "pendingRequest": "الطلبات المعلقة",
+  "pendingSellers": "البائعين المعلقين ({count})",
+  "quickManagementActions": "إجراءات الإدارة السريعة",
+  "recentActivities": "الأنشطة الأخيرة",
+  "reject": "رفض",
+  "approve": "موافقة",
+  "viewAllOrders": "عرض جميع الطلبات",
+  "manageActiveSellers": "إدارة البائعين النشطين",
+  "noRecentActivities": "لا توجد أنشطة مؤخراً",
+  "orderStatusTile": "الإجمالي: {total} | الحالة: {status}",
+  "orderStatusUpdated": "تم تحديث حالة الطلب {id} إلى {status}",
+  "setPending": "تعيين كمعلق",
+  "setDispatched": "تعيين كمشحون",
+  "setDelivered": "تعيين كمستلم",
+  "cancelOrder": "إلغاء الطلب",
+  "orderManagement": "إدارة الطلبات",
+  "activeSellers": "البائعون النشطون",
+  "statusActive": "الحالة: نشط",
+  "sellerSuspended": "تم إيقاف البائع {storeId}",
+  "suspend": "إيقاف",
+  "adminConsole": "وحدة تحكم المسؤول",
+  "dashboardPanelComingSoon": "لوحة التحكم قادمة قريباً.",
+  "addHomepageSliderBanner": "إضافة بنر متحرك للصفحة الرئيسية",
+  "subtitle": "العنوان الفرعي",
+  "imageLinkUnsplash": "رابط الصورة (Unsplash)",
+  "actionTag": "علامة الإجراء (مثال: تسوق الآن)",
+  "homepageBannersManager": "مدير بنرات الصفحة الرئيسية",
+  "addSliderBanner": "إضافة بنر متحرك",
+  "addBanner": "إضافة بنر",
+  "categoriesManagement": "إدارة الفئات",
+  "egWorkstation": "مثال: محطة عمل",
+  "icon": "أيقونة",
+  "egComputer": "مثال: كمبيوتر",
+  "iconAndProductsCount": "الأيقونة: {iconName} | عدد المنتجات: {count}",
+  "brandsManagement": "إدارة العلامات التجارية",
+  "brandName": "اسم العلامة التجارية",
+  "egAcer": "مثال: أيسر",
+  "logoUrl": "رابط الشعار",
+  "optionalLogoLink": "رابط شعار اختياري",
+  "productsCount": "عدد المنتجات: {count}",
+  "addCouponPromoCode": "إضافة رمز قسيمة ترويجي",
+  "promoCodePlaceholder": "رمز القسيمة (مثال: FLASH30)",
+  "discountValue": "قيمة الخصم",
+  "couponType": "النوع:",
+  "percentage": "نسبة مئوية (%)",
+  "fixedAmount": "مبلغ ثابت ($)",
+  "generate": "إنشاء",
+  "marketplaceCouponsCodeManager": "مدير رموز القسائم للمتجر",
+  "generateCoupon": "إنشاء قسيمة",
+  "promoCode": "رمز القسيمة",
+  "discount": "الخصم",
+  "couponTypeCol": "النوع",
+  "statusCol": "الحالة",
+  "expiryCol": "تاريخ الانتهاء",
+  "actionsCol": "الإجراءات",
+  "toggleStatus": "تبديل الحالة",
+  "forceExpire": "إنهاء الصلاحية فوراً",
+  "delete": "حذف",
+  "customerReviewModeration": "الإشراف على تقييمات العملاء",
+  "laptopReview": "الجهاز: {laptopName}",
+  "deletePermanently": "حذف نهائي",
+  "marketplaceAnalyticsReports": "تقارير تحليلات المتجر",
+  "simulatingExport": "جاري محاكاة التصدير... تم إنشاء قوالب PDF و Excel بنجاح.",
+  "exportAnalyticsToExcel": "تصدير التحليلات إلى Excel",
+  "monthlyOrderCountAnalytics": "تحليلات عدد الطلبات الشهري",
+  "taxesAndEscrowConfiguration": "تكوين الضرائب والضمان",
+  "defaultTaxRate": "معدل الضريبة الافتراضي (مثال: 0.12)",
+  "marketplaceShippingFee": "رسوم شحن المتجر ($)",
+  "activePaymentChannels": "قنوات الدفع النشطة",
+  "platformConfigUpdated": "تم تحديث إعدادات تكوين المنصة بنجاح.",
+  "savePlatformSettings": "حفظ إعدادات المنصة",
+  "orderManagementConsole": "لوحة تحكم إدارة الطلبات",
+  "orderIdCol": "رقم الطلب",
+  "dateCol": "التاريخ",
+  "paymentCol": "الدفع",
+  "totalCol": "الإجمالي",
+  "changeStatusCol": "تغيير الحالة",
+  "customerAccountsList": "قائمة حسابات العملاء",
+  "avatarCol": "الصورة الشخصية",
+  "fullNameCol": "الاسم الكامل",
+  "emailAddressCol": "البريد الإلكتروني",
+  "phoneCol": "الهاتف",
+  "sendBroadcastAnnouncement": "إرسال إعلان عام",
+  "subjectTitle": "العنوان الرئيسي",
+  "messageBody": "محتوى الرسالة",
+  "audience": "الجمهور المستهدف:",
+  "allUsers": "جميع المستخدمين",
+  "sellersOnly": "البائعين فقط",
+  "sendBroadcast": "إرسال الإعلان",
+  "revenueAnalyticsTrend": "اتجاه تحليلات الإيرادات",
+  "topLaptopsSalesShare": "حصة مبيعات أفضل الأجهزة المحمولة",
+  "editPriceTitle": "تعديل السعر: {name}",
+  "priceLabel": "السعر ($)",
+  "save": "حفظ",
+  "laptopModelName": "اسم طراز الجهاز",
+  "store": "المتجر",
+  "stock": "المخزون",
+  "featureHotDeal": "تمييز / عرض ساخن",
+  "adjustPrice": "تعديل السعر",
+  "deleteProduct": "حذف المنتج",
+  "registerNewSellerStore": "تسجيل متجر بائع جديد",
+  "storeName": "اسم المتجر",
+  "location": "الموقع",
+  "phone": "الهاتف",
+  "addStore": "إضافة المتجر",
+  "pendingRegistrationRequests": "طلبات التسجيل المعلقة",
+  "activeSellersAndStorefronts": "البائعون والمتاجر النشطة",
+  "addNewSeller": "إضافة بائع جديد",
+  "statusActiveSeller": "الحالة: بائع نشط | متجر موثق في السوق",
+  "suspendStore": "إيقاف المتجر",
+  "lowStockItems": "المنتجات منخفضة المخزون",
+  "noOrdersWaiting": "لا توجد طلبات بانتظار الشحن",
+  "addressDetails": "العنوان: {address}",
+  "acceptAndDispatch": "قبول وشحن",
+  "allProductsWellStocked": "جميع المنتجات متوفرة بمخزون جيد",
+  "stockCountRemaining": "المتبقي في المخزون: {count} وحدات",
+  "noProductReviewsYet": "لا توجد تقييمات للمنتجات بعد",
+  "reply": "رد",
+  "quickStockUpdate": "تحديث سريع للمخزون: {name}",
+  "physicalStockCount": "عدد المخزون الفعلي",
+  "update": "تحديث",
+  "writeReviewReply": "كتابة رد على التقييم",
+  "storeResponseMessage": "رسالة رد المتجر",
+  "thankYouFeedback": "شكراً لك على تقييمك!",
+  "submitReply": "إرسال الرد",
+  "storeInventoryCatalog": "كتالوج مخزون المتجر",
+  "addProductToStore": "إضافة منتج للمتجر",
+  "editDetails": "تعديل التفاصيل",
+  "updateStock": "تحديث المخزون",
+  "remove": "إزالة",
+  "customerOrderManagement": "إدارة طلبات العملاء",
+  "method": "طريقة الدفع",
+  "acceptOrder": "قبول الطلب",
+  "rejectOrder": "رفض الطلب",
+  "markDelivered": "تعيين كمستلم",
+  "printInvoice": "طباعة الفاتورة",
+  "customerProductReviews": "تقييمات العملاء للمنتجات",
+  "productReview": "المنتج: {name}",
+  "myStoreResponse": "رد متجري:",
+  "respondToReview": "الرد على التقييم",
+  "discountsFlashSalesManager": "مدير الخصومات والعروض السريعة",
+  "createStoreCoupon": "إنشاء قسيمة للمتجر",
+  "couponCode": "رمز القسيمة",
+  "storefrontProfileSettings": "إعدادات الملف الشخصي للمتجر",
+  "contactInformation": "معلومات الاتصال",
+  "storeEmailAddress": "البريد الإلكتروني للمتجر",
+  "storeSupportPhone": "هاتف دعم المتجر",
+  "operationShippingSettings": "إعدادات التشغيل والشحن",
+  "operatingWorkingHours": "ساعات العمل والتشغيل (مثال: 09:00 - 18:00)",
+  "storeCourierShippingFee": "رسوم شحن خدمة التوصيل للمتجر ($)",
+  "coverVisuals": "الصور الغلافية للمتجر",
+  "coverImageUrlLink": "رابط صورة الغلاف",
+  "storeProfileSettingsUpdated": "تم تحديث إعدادات الملف الشخصي للمتجر بنجاح.",
+  "saveStoreSettings": "حفظ إعدادات المتجر",
+  "addLaptopToStoreCatalog": "إضافة جهاز لكتالوج المتجر",
+  "retailPrice": "سعر التجزئة ($)",
+  "initialInventoryStock": "المخزون الأولي المتاح",
+  "mainProductImageLink": "رابط الصورة الرئيسية للمنتج",
+  "processorCpuSpec": "مواصفات المعالج (CPU)",
+  "ramConfiguration": "تهيئة الذاكرة العشوائية (RAM)",
+  "storageConfiguration": "تهيئة مساحة التخزين",
+  "addProduct": "إضافة المنتج",
+  "editDetailsTitle": "تعديل التفاصيل: {name}",
+  "inventoryStock": "مخزون المستودع",
+  "saveDetails": "حفظ التفاصيل",
+  "adjustStockTitle": "تعديل المخزون: {name}",
+  "availableUnitsCount": "عدد الوحدات المتوفرة",
+  "invoiceDetails": "تفاصيل الفاتورة",
+  "invoiceDate": "التاريخ: {date}",
+  "invoiceShipTo": "شحن إلى: {address}",
+  "invoicePayment": "طريقة الدفع: {method}",
+  "storeItems": "عناصر المتجر:",
+  "invoiceSubtotal": "المجموع الفرعي:",
+  "invoiceCourierShipping": "الشحن السريع:",
+  "invoiceTotal": "إجمالي الفاتورة:",
+  "close": "إغلاق",
+  "simulatingPrintLayout": "جاري محاكاة الطباعة... تم إرسال المستند إلى صف الطباعة.",
+  "printReceipt": "طباعة الإيصال",
+  "submitResponseToCustomerReview": "تقديم الرد على تقييم العميل",
+  "responseBodyText": "نص الرد على التقييم",
+  "postReply": "نشر الرد",
+  "createStoreCouponDiscount": "إنشاء قسيمة خصم للمتجر",
+  "couponPromoCodePlaceholder": "رمز قسيمة الخصم (مثال: SAVE15)",
+  "discountPercentage": "نسبة الخصم المئوية (%)",
+  "createPromotion": "إنشاء العرض الترويجي",
+  "dashboardOverview": "نظرة عامة على لوحة التحكم",
+  "sellerManagement": "إدارة البائعين",
+  "productManagement": "إدارة المنتجات",
+  "categoryAndBrand": "الفئة والعلامة التجارية",
+  "bannersSlider": "متحرك البنرات",
+  "couponCodeManager": "مدير رموز القسائم",
+  "orderManager": "مدير الطلبات",
+  "customerAccounts": "حسابات العملاء",
+  "reviewModeration": "الإشراف على التقييمات",
+  "financialReports": "التقارير المالية",
+  "platformSettings": "إعدادات المنصة",
+  "totalRevenue": "إجمالي الإيرادات",
+  "monthlyRevenue": "الإيرادات الشهرية",
+  "todaySales": "مبيعات اليوم",
+  "totalOrders": "إجمالي الطلبات",
+  "completedOrders": "الطلبات المكتملة",
+  "cancelledOrders": "الطلبات الملغاة",
+  "activeCustomers": "العملاء النشطون",
+  "totalProductsCatalog": "إجمالي كتالوج المنتجات",
+  "outOfStockProducts": "منتجات غير متوفرة بالمخزون",
+  "platformStatistics": "إحصائيات المنصة",
+  "platformStatisticsSub": "نظرة عامة في الوقت الفعلي على نظام متجر VoltLuxe البيئي.",
+  "price": "السعر",
+  "expired": "منتهي الصلاحية",
+  "active": "نشط",
+  "inactive": "غير نشط",
+  "activate": "تفعيل",
+  "block": "حظر",
+  "blocked": "محظور",
+  "unhide": "إلغاء إخفاء",
+  "hideReview": "إخفاء التقييم",
+  "dismissReport": "رفض البلاغ",
+  "flagReport": "الإبلاغ/تعليم كغير لائق",
+  "reportSummary": "قوالب التقارير الجاهزة للتصدير: \n• تقرير الإيرادات (إجمالي حجم المبيعات، تحصيلات الضرائب، حصة إيرادات المتاجر)\n• ملخص أداء البائعين (درجات التقييم، عدد المنتجات النشطة، عدد الطلبات)\n• إحصائيات كتالوج المنتجات (متوسط السعر، تحذيرات مستوى المخزون، نسبة النقر إلى الظهور للعروض الساخنة)\n• سجل تاريخ العملاء (إجمالي المشتريات، إحصائيات نقاط الولاء، نمو التسجيل)",
+  "laptopLabel": "المحمول: {name}",
+  "storePortal": "بوابة {storeName}",
+  "storeStatsSummary": "ملخص إحصائيات المتجر",
+  "reviewsCountLabel": "({count} تقييمات)",
+  "totalSalesRevenue": "إجمالي إيرادات المبيعات",
+  "orderDispatchQueue": "طابور شحن الطلبات",
+  "inventoryAlerts": "تنبيهات المخزون",
+  "customerReviewsFeed": "خلاصة تقييمات العملاء",
+  "storeReply": "رد المتجر: {reply}",
+  "replyButton": "رد",
+  "storeOverview": "نظرة عامة على المتجر",
+  "myInventoryCatalog": "كتالوج المخزون الخاص بي",
+  "ordersAndInvoices": "الطلب والشحن",
+  "reviewsFeed": "خلاصة التقييمات",
+  "promotionsManager": "مدير العروض الترويجية",
+  "storeSettingsTab": "إعدادات المتجر",
+  "verifiedStore": "متجر موثق",
+  "panelComingSoon": "سيتم توفير لوحة التحكم قريباً.",
+  "storeAnalytics": "تحليلات {storeName}",
+  "monitorStoreStatsSub": "مراقبة حجم مبيعات المتجر، تقييمات العملاء، ومستويات تحذير المخزون.",
+  "storeRating": "تقييم المتجر",
+  "verifiedReviewsLabel": "{count} تقييمات موثقة",
+  "lowStockAlerts": "تنبيهات انخفاض المخزون",
+  "lowStockSubtitle": "السلع أقل من 3 وحدات في المخزون",
+  "monthlySalesRevenueGraph": "مخطط إيرادات المبيعات الشهرية",
+  "orderStatusSplits": "تقسيمات حالة الطلب",
+  "outOfStock": "غير متوفر بالمخزون",
+  "lowStock": "مخزون منخفض",
+  "inStock": "متوفر",
+  "pendingOrders": "الطلبات المعلقة"
 }

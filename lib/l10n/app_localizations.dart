@@ -173,7 +173,7 @@ abstract class AppLocalizations {
   /// No description provided for @email.
   ///
   /// In en, this message translates to:
-  /// **'Email Address'**
+  /// **'Email'**
   String get email;
 
   /// No description provided for @password.
@@ -2291,6 +2291,1596 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'REVIEW DUE IN {days}D'**
   String reviewDueInDays(int days);
+
+  /// No description provided for @noDataAvailable.
+  ///
+  /// In en, this message translates to:
+  /// **'No data available'**
+  String get noDataAvailable;
+
+  /// No description provided for @tryAgain.
+  ///
+  /// In en, this message translates to:
+  /// **'Try Again'**
+  String get tryAgain;
+
+  /// No description provided for @noImagesInCategory.
+  ///
+  /// In en, this message translates to:
+  /// **'No images found in this category'**
+  String get noImagesInCategory;
+
+  /// No description provided for @noDetailsAvailable.
+  ///
+  /// In en, this message translates to:
+  /// **'No details available for this product.'**
+  String get noDetailsAvailable;
+
+  /// No description provided for @startingStreaming.
+  ///
+  /// In en, this message translates to:
+  /// **'Starting streaming from: {url} (API Prototype)'**
+  String startingStreaming(String url);
+
+  /// No description provided for @triggeredAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Triggered action: {action}'**
+  String triggeredAction(String action);
+
+  /// No description provided for @ratingPoor.
+  ///
+  /// In en, this message translates to:
+  /// **'Poor — Not satisfied'**
+  String get ratingPoor;
+
+  /// No description provided for @ratingFair.
+  ///
+  /// In en, this message translates to:
+  /// **'Fair — Below expectations'**
+  String get ratingFair;
+
+  /// No description provided for @ratingGood.
+  ///
+  /// In en, this message translates to:
+  /// **'Good — Meets expectations'**
+  String get ratingGood;
+
+  /// No description provided for @ratingGreat.
+  ///
+  /// In en, this message translates to:
+  /// **'Great — Above expectations'**
+  String get ratingGreat;
+
+  /// No description provided for @ratingExcellent.
+  ///
+  /// In en, this message translates to:
+  /// **'Excellent — Highly recommend!'**
+  String get ratingExcellent;
+
+  /// No description provided for @tapAStarToRate.
+  ///
+  /// In en, this message translates to:
+  /// **'Tap a star to rate'**
+  String get tapAStarToRate;
+
+  /// No description provided for @adminDashboard.
+  ///
+  /// In en, this message translates to:
+  /// **'Admin Dashboard'**
+  String get adminDashboard;
+
+  /// No description provided for @platformOverview.
+  ///
+  /// In en, this message translates to:
+  /// **'Platform Overview'**
+  String get platformOverview;
+
+  /// No description provided for @todayRevenue.
+  ///
+  /// In en, this message translates to:
+  /// **'Today\'s Revenue'**
+  String get todayRevenue;
+
+  /// No description provided for @todayOrders.
+  ///
+  /// In en, this message translates to:
+  /// **'Today\'s Orders'**
+  String get todayOrders;
+
+  /// No description provided for @pendingRequest.
+  ///
+  /// In en, this message translates to:
+  /// **'Pending Request'**
+  String get pendingRequest;
+
+  /// No description provided for @pendingSellers.
+  ///
+  /// In en, this message translates to:
+  /// **'Pending Sellers ({count})'**
+  String pendingSellers(int count);
+
+  /// No description provided for @quickManagementActions.
+  ///
+  /// In en, this message translates to:
+  /// **'Quick Management Actions'**
+  String get quickManagementActions;
+
+  /// No description provided for @recentActivities.
+  ///
+  /// In en, this message translates to:
+  /// **'Recent Activities'**
+  String get recentActivities;
+
+  /// No description provided for @reject.
+  ///
+  /// In en, this message translates to:
+  /// **'Reject'**
+  String get reject;
+
+  /// No description provided for @approve.
+  ///
+  /// In en, this message translates to:
+  /// **'Approve'**
+  String get approve;
+
+  /// No description provided for @viewAllOrders.
+  ///
+  /// In en, this message translates to:
+  /// **'View All Orders'**
+  String get viewAllOrders;
+
+  /// No description provided for @manageActiveSellers.
+  ///
+  /// In en, this message translates to:
+  /// **'Manage Active Sellers'**
+  String get manageActiveSellers;
+
+  /// No description provided for @noRecentActivities.
+  ///
+  /// In en, this message translates to:
+  /// **'No recent activities'**
+  String get noRecentActivities;
+
+  /// No description provided for @orderStatusTile.
+  ///
+  /// In en, this message translates to:
+  /// **'Total: {total} | Status: {status}'**
+  String orderStatusTile(String total, String status);
+
+  /// No description provided for @orderStatusUpdated.
+  ///
+  /// In en, this message translates to:
+  /// **'Order {id} status updated to {status}'**
+  String orderStatusUpdated(String id, String status);
+
+  /// No description provided for @setPending.
+  ///
+  /// In en, this message translates to:
+  /// **'Set Pending'**
+  String get setPending;
+
+  /// No description provided for @setDispatched.
+  ///
+  /// In en, this message translates to:
+  /// **'Set Dispatched'**
+  String get setDispatched;
+
+  /// No description provided for @setDelivered.
+  ///
+  /// In en, this message translates to:
+  /// **'Set Delivered'**
+  String get setDelivered;
+
+  /// No description provided for @cancelOrder.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancel Order'**
+  String get cancelOrder;
+
+  /// No description provided for @orderManagement.
+  ///
+  /// In en, this message translates to:
+  /// **'Order Management'**
+  String get orderManagement;
+
+  /// No description provided for @activeSellers.
+  ///
+  /// In en, this message translates to:
+  /// **'Active Sellers'**
+  String get activeSellers;
+
+  /// No description provided for @statusActive.
+  ///
+  /// In en, this message translates to:
+  /// **'Status: Active'**
+  String get statusActive;
+
+  /// No description provided for @sellerSuspended.
+  ///
+  /// In en, this message translates to:
+  /// **'Seller {storeId} suspended'**
+  String sellerSuspended(String storeId);
+
+  /// No description provided for @suspend.
+  ///
+  /// In en, this message translates to:
+  /// **'Suspend'**
+  String get suspend;
+
+  /// No description provided for @adminConsole.
+  ///
+  /// In en, this message translates to:
+  /// **'Admin Console'**
+  String get adminConsole;
+
+  /// No description provided for @dashboardPanelComingSoon.
+  ///
+  /// In en, this message translates to:
+  /// **'Dashboard panel coming soon.'**
+  String get dashboardPanelComingSoon;
+
+  /// No description provided for @addHomepageSliderBanner.
+  ///
+  /// In en, this message translates to:
+  /// **'Add Homepage Slider Banner'**
+  String get addHomepageSliderBanner;
+
+  /// No description provided for @subtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Subtitle'**
+  String get subtitle;
+
+  /// No description provided for @imageLinkUnsplash.
+  ///
+  /// In en, this message translates to:
+  /// **'Image Link (Unsplash)'**
+  String get imageLinkUnsplash;
+
+  /// No description provided for @actionTag.
+  ///
+  /// In en, this message translates to:
+  /// **'Action Tag (e.g. Shop now)'**
+  String get actionTag;
+
+  /// No description provided for @homepageBannersManager.
+  ///
+  /// In en, this message translates to:
+  /// **'Homepage Banners Manager'**
+  String get homepageBannersManager;
+
+  /// No description provided for @addSliderBanner.
+  ///
+  /// In en, this message translates to:
+  /// **'Add Slider Banner'**
+  String get addSliderBanner;
+
+  /// No description provided for @addBanner.
+  ///
+  /// In en, this message translates to:
+  /// **'Add Banner'**
+  String get addBanner;
+
+  /// No description provided for @categoriesManagement.
+  ///
+  /// In en, this message translates to:
+  /// **'Categories Management'**
+  String get categoriesManagement;
+
+  /// No description provided for @egWorkstation.
+  ///
+  /// In en, this message translates to:
+  /// **'e.g. Workstation'**
+  String get egWorkstation;
+
+  /// No description provided for @icon.
+  ///
+  /// In en, this message translates to:
+  /// **'Icon'**
+  String get icon;
+
+  /// No description provided for @egComputer.
+  ///
+  /// In en, this message translates to:
+  /// **'e.g. computer'**
+  String get egComputer;
+
+  /// No description provided for @iconAndProductsCount.
+  ///
+  /// In en, this message translates to:
+  /// **'Icon: {iconName} | Products Count: {count}'**
+  String iconAndProductsCount(String iconName, int count);
+
+  /// No description provided for @brandsManagement.
+  ///
+  /// In en, this message translates to:
+  /// **'Brands Management'**
+  String get brandsManagement;
+
+  /// No description provided for @brandName.
+  ///
+  /// In en, this message translates to:
+  /// **'Brand Name'**
+  String get brandName;
+
+  /// No description provided for @egAcer.
+  ///
+  /// In en, this message translates to:
+  /// **'e.g. Acer'**
+  String get egAcer;
+
+  /// No description provided for @logoUrl.
+  ///
+  /// In en, this message translates to:
+  /// **'Logo URL'**
+  String get logoUrl;
+
+  /// No description provided for @optionalLogoLink.
+  ///
+  /// In en, this message translates to:
+  /// **'Optional logo link'**
+  String get optionalLogoLink;
+
+  /// No description provided for @productsCount.
+  ///
+  /// In en, this message translates to:
+  /// **'Products count: {count}'**
+  String productsCount(int count);
+
+  /// No description provided for @addCouponPromoCode.
+  ///
+  /// In en, this message translates to:
+  /// **'Add Coupon Promo Code'**
+  String get addCouponPromoCode;
+
+  /// No description provided for @promoCodePlaceholder.
+  ///
+  /// In en, this message translates to:
+  /// **'Promo Code (e.g. FLASH30)'**
+  String get promoCodePlaceholder;
+
+  /// No description provided for @discountValue.
+  ///
+  /// In en, this message translates to:
+  /// **'Discount Value'**
+  String get discountValue;
+
+  /// No description provided for @couponType.
+  ///
+  /// In en, this message translates to:
+  /// **'Type:'**
+  String get couponType;
+
+  /// No description provided for @percentage.
+  ///
+  /// In en, this message translates to:
+  /// **'Percentage (%)'**
+  String get percentage;
+
+  /// No description provided for @fixedAmount.
+  ///
+  /// In en, this message translates to:
+  /// **'Fixed Amount (\$)'**
+  String get fixedAmount;
+
+  /// No description provided for @generate.
+  ///
+  /// In en, this message translates to:
+  /// **'Generate'**
+  String get generate;
+
+  /// No description provided for @marketplaceCouponsCodeManager.
+  ///
+  /// In en, this message translates to:
+  /// **'Marketplace Coupons Code Manager'**
+  String get marketplaceCouponsCodeManager;
+
+  /// No description provided for @generateCoupon.
+  ///
+  /// In en, this message translates to:
+  /// **'Generate Coupon'**
+  String get generateCoupon;
+
+  /// No description provided for @promoCode.
+  ///
+  /// In en, this message translates to:
+  /// **'Promo Code'**
+  String get promoCode;
+
+  /// No description provided for @discount.
+  ///
+  /// In en, this message translates to:
+  /// **'Discount'**
+  String get discount;
+
+  /// No description provided for @couponTypeCol.
+  ///
+  /// In en, this message translates to:
+  /// **'Type'**
+  String get couponTypeCol;
+
+  /// No description provided for @statusCol.
+  ///
+  /// In en, this message translates to:
+  /// **'Status'**
+  String get statusCol;
+
+  /// No description provided for @expiryCol.
+  ///
+  /// In en, this message translates to:
+  /// **'Expiry'**
+  String get expiryCol;
+
+  /// No description provided for @actionsCol.
+  ///
+  /// In en, this message translates to:
+  /// **'Actions'**
+  String get actionsCol;
+
+  /// No description provided for @toggleStatus.
+  ///
+  /// In en, this message translates to:
+  /// **'Toggle Status'**
+  String get toggleStatus;
+
+  /// No description provided for @forceExpire.
+  ///
+  /// In en, this message translates to:
+  /// **'Force Expire'**
+  String get forceExpire;
+
+  /// No description provided for @delete.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete'**
+  String get delete;
+
+  /// No description provided for @customerReviewModeration.
+  ///
+  /// In en, this message translates to:
+  /// **'Customer Review Moderation'**
+  String get customerReviewModeration;
+
+  /// No description provided for @laptopReview.
+  ///
+  /// In en, this message translates to:
+  /// **'Laptop: {laptopName}'**
+  String laptopReview(String laptopName);
+
+  /// No description provided for @deletePermanently.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete Permanently'**
+  String get deletePermanently;
+
+  /// No description provided for @marketplaceAnalyticsReports.
+  ///
+  /// In en, this message translates to:
+  /// **'Marketplace Analytics Reports'**
+  String get marketplaceAnalyticsReports;
+
+  /// No description provided for @simulatingExport.
+  ///
+  /// In en, this message translates to:
+  /// **'Simulating export... PDF and Excel templates generated successfully.'**
+  String get simulatingExport;
+
+  /// No description provided for @exportAnalyticsToExcel.
+  ///
+  /// In en, this message translates to:
+  /// **'Export Analytics to Excel'**
+  String get exportAnalyticsToExcel;
+
+  /// No description provided for @monthlyOrderCountAnalytics.
+  ///
+  /// In en, this message translates to:
+  /// **'Monthly Order Count Analytics'**
+  String get monthlyOrderCountAnalytics;
+
+  /// No description provided for @taxesAndEscrowConfiguration.
+  ///
+  /// In en, this message translates to:
+  /// **'Taxes & Escrow Configuration'**
+  String get taxesAndEscrowConfiguration;
+
+  /// No description provided for @defaultTaxRate.
+  ///
+  /// In en, this message translates to:
+  /// **'Default Tax Rate (e.g. 0.12)'**
+  String get defaultTaxRate;
+
+  /// No description provided for @marketplaceShippingFee.
+  ///
+  /// In en, this message translates to:
+  /// **'Marketplace Shipping Fee (\$)'**
+  String get marketplaceShippingFee;
+
+  /// No description provided for @activePaymentChannels.
+  ///
+  /// In en, this message translates to:
+  /// **'Active Payment Channels'**
+  String get activePaymentChannels;
+
+  /// No description provided for @platformConfigUpdated.
+  ///
+  /// In en, this message translates to:
+  /// **'Platform configuration settings updated successfully.'**
+  String get platformConfigUpdated;
+
+  /// No description provided for @savePlatformSettings.
+  ///
+  /// In en, this message translates to:
+  /// **'Save Platform Settings'**
+  String get savePlatformSettings;
+
+  /// No description provided for @orderManagementConsole.
+  ///
+  /// In en, this message translates to:
+  /// **'Order Management Console'**
+  String get orderManagementConsole;
+
+  /// No description provided for @orderIdCol.
+  ///
+  /// In en, this message translates to:
+  /// **'Order ID'**
+  String get orderIdCol;
+
+  /// No description provided for @dateCol.
+  ///
+  /// In en, this message translates to:
+  /// **'Date'**
+  String get dateCol;
+
+  /// No description provided for @paymentCol.
+  ///
+  /// In en, this message translates to:
+  /// **'Payment'**
+  String get paymentCol;
+
+  /// No description provided for @totalCol.
+  ///
+  /// In en, this message translates to:
+  /// **'Total'**
+  String get totalCol;
+
+  /// No description provided for @changeStatusCol.
+  ///
+  /// In en, this message translates to:
+  /// **'Change Status'**
+  String get changeStatusCol;
+
+  /// No description provided for @customerAccountsList.
+  ///
+  /// In en, this message translates to:
+  /// **'Customer Accounts List'**
+  String get customerAccountsList;
+
+  /// No description provided for @avatarCol.
+  ///
+  /// In en, this message translates to:
+  /// **'Avatar'**
+  String get avatarCol;
+
+  /// No description provided for @fullNameCol.
+  ///
+  /// In en, this message translates to:
+  /// **'Full Name'**
+  String get fullNameCol;
+
+  /// No description provided for @emailAddressCol.
+  ///
+  /// In en, this message translates to:
+  /// **'Email Address'**
+  String get emailAddressCol;
+
+  /// No description provided for @phoneCol.
+  ///
+  /// In en, this message translates to:
+  /// **'Phone'**
+  String get phoneCol;
+
+  /// No description provided for @sendBroadcastAnnouncement.
+  ///
+  /// In en, this message translates to:
+  /// **'Send Broadcast Announcement'**
+  String get sendBroadcastAnnouncement;
+
+  /// No description provided for @subjectTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Subject Title'**
+  String get subjectTitle;
+
+  /// No description provided for @messageBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Message Body'**
+  String get messageBody;
+
+  /// No description provided for @audience.
+  ///
+  /// In en, this message translates to:
+  /// **'Audience:'**
+  String get audience;
+
+  /// No description provided for @allUsers.
+  ///
+  /// In en, this message translates to:
+  /// **'All Users'**
+  String get allUsers;
+
+  /// No description provided for @sellersOnly.
+  ///
+  /// In en, this message translates to:
+  /// **'Sellers Only'**
+  String get sellersOnly;
+
+  /// No description provided for @sendBroadcast.
+  ///
+  /// In en, this message translates to:
+  /// **'Send Broadcast'**
+  String get sendBroadcast;
+
+  /// No description provided for @revenueAnalyticsTrend.
+  ///
+  /// In en, this message translates to:
+  /// **'Revenue Analytics Trend'**
+  String get revenueAnalyticsTrend;
+
+  /// No description provided for @topLaptopsSalesShare.
+  ///
+  /// In en, this message translates to:
+  /// **'Top Laptops Sales Share'**
+  String get topLaptopsSalesShare;
+
+  /// No description provided for @editPriceTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Edit Price: {name}'**
+  String editPriceTitle(String name);
+
+  /// No description provided for @priceLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Price (\$)'**
+  String get priceLabel;
+
+  /// No description provided for @save.
+  ///
+  /// In en, this message translates to:
+  /// **'Save'**
+  String get save;
+
+  /// No description provided for @laptopModelName.
+  ///
+  /// In en, this message translates to:
+  /// **'Laptop Model Name'**
+  String get laptopModelName;
+
+  /// No description provided for @store.
+  ///
+  /// In en, this message translates to:
+  /// **'Store'**
+  String get store;
+
+  /// No description provided for @stock.
+  ///
+  /// In en, this message translates to:
+  /// **'Stock'**
+  String get stock;
+
+  /// No description provided for @featureHotDeal.
+  ///
+  /// In en, this message translates to:
+  /// **'Feature / Hot Deal'**
+  String get featureHotDeal;
+
+  /// No description provided for @adjustPrice.
+  ///
+  /// In en, this message translates to:
+  /// **'Adjust Price'**
+  String get adjustPrice;
+
+  /// No description provided for @deleteProduct.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete Product'**
+  String get deleteProduct;
+
+  /// No description provided for @registerNewSellerStore.
+  ///
+  /// In en, this message translates to:
+  /// **'Register New Seller Store'**
+  String get registerNewSellerStore;
+
+  /// No description provided for @storeName.
+  ///
+  /// In en, this message translates to:
+  /// **'Store Name'**
+  String get storeName;
+
+  /// No description provided for @location.
+  ///
+  /// In en, this message translates to:
+  /// **'Location'**
+  String get location;
+
+  /// No description provided for @phone.
+  ///
+  /// In en, this message translates to:
+  /// **'Phone'**
+  String get phone;
+
+  /// No description provided for @addStore.
+  ///
+  /// In en, this message translates to:
+  /// **'Add Store'**
+  String get addStore;
+
+  /// No description provided for @pendingRegistrationRequests.
+  ///
+  /// In en, this message translates to:
+  /// **'Pending Registration Requests'**
+  String get pendingRegistrationRequests;
+
+  /// No description provided for @activeSellersAndStorefronts.
+  ///
+  /// In en, this message translates to:
+  /// **'Active Sellers & Storefronts'**
+  String get activeSellersAndStorefronts;
+
+  /// No description provided for @addNewSeller.
+  ///
+  /// In en, this message translates to:
+  /// **'Add New Seller'**
+  String get addNewSeller;
+
+  /// No description provided for @statusActiveSeller.
+  ///
+  /// In en, this message translates to:
+  /// **'Status: Active Seller | Verified Marketplace Store'**
+  String get statusActiveSeller;
+
+  /// No description provided for @suspendStore.
+  ///
+  /// In en, this message translates to:
+  /// **'Suspend Store'**
+  String get suspendStore;
+
+  /// No description provided for @lowStockItems.
+  ///
+  /// In en, this message translates to:
+  /// **'Low Stock Items'**
+  String get lowStockItems;
+
+  /// No description provided for @noOrdersWaiting.
+  ///
+  /// In en, this message translates to:
+  /// **'No orders waiting for dispatch'**
+  String get noOrdersWaiting;
+
+  /// No description provided for @addressDetails.
+  ///
+  /// In en, this message translates to:
+  /// **'Address: {address}'**
+  String addressDetails(String address);
+
+  /// No description provided for @acceptAndDispatch.
+  ///
+  /// In en, this message translates to:
+  /// **'Accept & Dispatch'**
+  String get acceptAndDispatch;
+
+  /// No description provided for @allProductsWellStocked.
+  ///
+  /// In en, this message translates to:
+  /// **'All products are well stocked'**
+  String get allProductsWellStocked;
+
+  /// No description provided for @stockCountRemaining.
+  ///
+  /// In en, this message translates to:
+  /// **'Stock count: {count} units remaining'**
+  String stockCountRemaining(int count);
+
+  /// No description provided for @noProductReviewsYet.
+  ///
+  /// In en, this message translates to:
+  /// **'No product reviews yet'**
+  String get noProductReviewsYet;
+
+  /// No description provided for @reply.
+  ///
+  /// In en, this message translates to:
+  /// **'Reply'**
+  String get reply;
+
+  /// No description provided for @quickStockUpdate.
+  ///
+  /// In en, this message translates to:
+  /// **'Quick Stock Update: {name}'**
+  String quickStockUpdate(String name);
+
+  /// No description provided for @physicalStockCount.
+  ///
+  /// In en, this message translates to:
+  /// **'Physical Stock Count'**
+  String get physicalStockCount;
+
+  /// No description provided for @update.
+  ///
+  /// In en, this message translates to:
+  /// **'Update'**
+  String get update;
+
+  /// No description provided for @writeReviewReply.
+  ///
+  /// In en, this message translates to:
+  /// **'Write Review Reply'**
+  String get writeReviewReply;
+
+  /// No description provided for @storeResponseMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'Store Response Message'**
+  String get storeResponseMessage;
+
+  /// No description provided for @thankYouFeedback.
+  ///
+  /// In en, this message translates to:
+  /// **'Thank you for your feedback!'**
+  String get thankYouFeedback;
+
+  /// No description provided for @submitReply.
+  ///
+  /// In en, this message translates to:
+  /// **'Submit Reply'**
+  String get submitReply;
+
+  /// No description provided for @storeInventoryCatalog.
+  ///
+  /// In en, this message translates to:
+  /// **'Store Inventory Catalog'**
+  String get storeInventoryCatalog;
+
+  /// No description provided for @addProductToStore.
+  ///
+  /// In en, this message translates to:
+  /// **'Add Product to Store'**
+  String get addProductToStore;
+
+  /// No description provided for @editDetails.
+  ///
+  /// In en, this message translates to:
+  /// **'Edit Details'**
+  String get editDetails;
+
+  /// No description provided for @updateStock.
+  ///
+  /// In en, this message translates to:
+  /// **'Update Stock'**
+  String get updateStock;
+
+  /// No description provided for @remove.
+  ///
+  /// In en, this message translates to:
+  /// **'Remove'**
+  String get remove;
+
+  /// No description provided for @customerOrderManagement.
+  ///
+  /// In en, this message translates to:
+  /// **'Customer Order Management'**
+  String get customerOrderManagement;
+
+  /// No description provided for @method.
+  ///
+  /// In en, this message translates to:
+  /// **'Method'**
+  String get method;
+
+  /// No description provided for @acceptOrder.
+  ///
+  /// In en, this message translates to:
+  /// **'Accept Order'**
+  String get acceptOrder;
+
+  /// No description provided for @rejectOrder.
+  ///
+  /// In en, this message translates to:
+  /// **'Reject Order'**
+  String get rejectOrder;
+
+  /// No description provided for @markDelivered.
+  ///
+  /// In en, this message translates to:
+  /// **'Mark Delivered'**
+  String get markDelivered;
+
+  /// No description provided for @printInvoice.
+  ///
+  /// In en, this message translates to:
+  /// **'Print Invoice'**
+  String get printInvoice;
+
+  /// No description provided for @customerProductReviews.
+  ///
+  /// In en, this message translates to:
+  /// **'Customer Product Reviews'**
+  String get customerProductReviews;
+
+  /// No description provided for @productReview.
+  ///
+  /// In en, this message translates to:
+  /// **'Product: {name}'**
+  String productReview(String name);
+
+  /// No description provided for @myStoreResponse.
+  ///
+  /// In en, this message translates to:
+  /// **'My Store Response:'**
+  String get myStoreResponse;
+
+  /// No description provided for @respondToReview.
+  ///
+  /// In en, this message translates to:
+  /// **'Respond to Review'**
+  String get respondToReview;
+
+  /// No description provided for @discountsFlashSalesManager.
+  ///
+  /// In en, this message translates to:
+  /// **'Discounts & Flash Sales Manager'**
+  String get discountsFlashSalesManager;
+
+  /// No description provided for @createStoreCoupon.
+  ///
+  /// In en, this message translates to:
+  /// **'Create Store Coupon'**
+  String get createStoreCoupon;
+
+  /// No description provided for @couponCode.
+  ///
+  /// In en, this message translates to:
+  /// **'Coupon Code'**
+  String get couponCode;
+
+  /// No description provided for @storefrontProfileSettings.
+  ///
+  /// In en, this message translates to:
+  /// **'Storefront Profile Settings'**
+  String get storefrontProfileSettings;
+
+  /// No description provided for @contactInformation.
+  ///
+  /// In en, this message translates to:
+  /// **'Contact Information'**
+  String get contactInformation;
+
+  /// No description provided for @storeEmailAddress.
+  ///
+  /// In en, this message translates to:
+  /// **'Store Email Address'**
+  String get storeEmailAddress;
+
+  /// No description provided for @storeSupportPhone.
+  ///
+  /// In en, this message translates to:
+  /// **'Store Support Phone'**
+  String get storeSupportPhone;
+
+  /// No description provided for @operationShippingSettings.
+  ///
+  /// In en, this message translates to:
+  /// **'Operation & Shipping Settings'**
+  String get operationShippingSettings;
+
+  /// No description provided for @operatingWorkingHours.
+  ///
+  /// In en, this message translates to:
+  /// **'Operating Working Hours (e.g. 09:00 - 18:00)'**
+  String get operatingWorkingHours;
+
+  /// No description provided for @storeCourierShippingFee.
+  ///
+  /// In en, this message translates to:
+  /// **'Store Specific Courier Shipping Fee (\$)'**
+  String get storeCourierShippingFee;
+
+  /// No description provided for @coverVisuals.
+  ///
+  /// In en, this message translates to:
+  /// **'Cover Visuals'**
+  String get coverVisuals;
+
+  /// No description provided for @coverImageUrlLink.
+  ///
+  /// In en, this message translates to:
+  /// **'Cover Image URL link'**
+  String get coverImageUrlLink;
+
+  /// No description provided for @storeProfileSettingsUpdated.
+  ///
+  /// In en, this message translates to:
+  /// **'Store Profile configuration settings updated successfully.'**
+  String get storeProfileSettingsUpdated;
+
+  /// No description provided for @saveStoreSettings.
+  ///
+  /// In en, this message translates to:
+  /// **'Save Store Settings'**
+  String get saveStoreSettings;
+
+  /// No description provided for @addLaptopToStoreCatalog.
+  ///
+  /// In en, this message translates to:
+  /// **'Add Laptop to Store Catalog'**
+  String get addLaptopToStoreCatalog;
+
+  /// No description provided for @retailPrice.
+  ///
+  /// In en, this message translates to:
+  /// **'Retail Price (\$)'**
+  String get retailPrice;
+
+  /// No description provided for @initialInventoryStock.
+  ///
+  /// In en, this message translates to:
+  /// **'Initial Inventory Stock'**
+  String get initialInventoryStock;
+
+  /// No description provided for @mainProductImageLink.
+  ///
+  /// In en, this message translates to:
+  /// **'Main Product Image Link'**
+  String get mainProductImageLink;
+
+  /// No description provided for @processorCpuSpec.
+  ///
+  /// In en, this message translates to:
+  /// **'Processor (CPU) Spec'**
+  String get processorCpuSpec;
+
+  /// No description provided for @ramConfiguration.
+  ///
+  /// In en, this message translates to:
+  /// **'RAM configuration'**
+  String get ramConfiguration;
+
+  /// No description provided for @storageConfiguration.
+  ///
+  /// In en, this message translates to:
+  /// **'Storage configuration'**
+  String get storageConfiguration;
+
+  /// No description provided for @addProduct.
+  ///
+  /// In en, this message translates to:
+  /// **'Add Product'**
+  String get addProduct;
+
+  /// No description provided for @editDetailsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Edit details: {name}'**
+  String editDetailsTitle(String name);
+
+  /// No description provided for @inventoryStock.
+  ///
+  /// In en, this message translates to:
+  /// **'Inventory Stock'**
+  String get inventoryStock;
+
+  /// No description provided for @saveDetails.
+  ///
+  /// In en, this message translates to:
+  /// **'Save Details'**
+  String get saveDetails;
+
+  /// No description provided for @adjustStockTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Adjust Stock: {name}'**
+  String adjustStockTitle(String name);
+
+  /// No description provided for @availableUnitsCount.
+  ///
+  /// In en, this message translates to:
+  /// **'Available Units Count'**
+  String get availableUnitsCount;
+
+  /// No description provided for @invoiceDetails.
+  ///
+  /// In en, this message translates to:
+  /// **'Invoice details'**
+  String get invoiceDetails;
+
+  /// No description provided for @invoiceDate.
+  ///
+  /// In en, this message translates to:
+  /// **'Date: {date}'**
+  String invoiceDate(String date);
+
+  /// No description provided for @invoiceShipTo.
+  ///
+  /// In en, this message translates to:
+  /// **'Ship to: {address}'**
+  String invoiceShipTo(String address);
+
+  /// No description provided for @invoicePayment.
+  ///
+  /// In en, this message translates to:
+  /// **'Payment: {method}'**
+  String invoicePayment(String method);
+
+  /// No description provided for @storeItems.
+  ///
+  /// In en, this message translates to:
+  /// **'Store Items:'**
+  String get storeItems;
+
+  /// No description provided for @invoiceSubtotal.
+  ///
+  /// In en, this message translates to:
+  /// **'Subtotal:'**
+  String get invoiceSubtotal;
+
+  /// No description provided for @invoiceCourierShipping.
+  ///
+  /// In en, this message translates to:
+  /// **'Courier Shipping:'**
+  String get invoiceCourierShipping;
+
+  /// No description provided for @invoiceTotal.
+  ///
+  /// In en, this message translates to:
+  /// **'Invoice Total:'**
+  String get invoiceTotal;
+
+  /// No description provided for @close.
+  ///
+  /// In en, this message translates to:
+  /// **'Close'**
+  String get close;
+
+  /// No description provided for @simulatingPrintLayout.
+  ///
+  /// In en, this message translates to:
+  /// **'Simulating print layout... Document sent to printer queue.'**
+  String get simulatingPrintLayout;
+
+  /// No description provided for @printReceipt.
+  ///
+  /// In en, this message translates to:
+  /// **'Print Receipt'**
+  String get printReceipt;
+
+  /// No description provided for @submitResponseToCustomerReview.
+  ///
+  /// In en, this message translates to:
+  /// **'Submit Response to Customer Review'**
+  String get submitResponseToCustomerReview;
+
+  /// No description provided for @responseBodyText.
+  ///
+  /// In en, this message translates to:
+  /// **'Response Body text'**
+  String get responseBodyText;
+
+  /// No description provided for @postReply.
+  ///
+  /// In en, this message translates to:
+  /// **'Post Reply'**
+  String get postReply;
+
+  /// No description provided for @createStoreCouponDiscount.
+  ///
+  /// In en, this message translates to:
+  /// **'Create Store Coupon Discount'**
+  String get createStoreCouponDiscount;
+
+  /// No description provided for @couponPromoCodePlaceholder.
+  ///
+  /// In en, this message translates to:
+  /// **'Coupon Promo Code (e.g. SAVE15)'**
+  String get couponPromoCodePlaceholder;
+
+  /// No description provided for @discountPercentage.
+  ///
+  /// In en, this message translates to:
+  /// **'Discount Percentage (%)'**
+  String get discountPercentage;
+
+  /// No description provided for @createPromotion.
+  ///
+  /// In en, this message translates to:
+  /// **'Create Promotion'**
+  String get createPromotion;
+
+  /// No description provided for @dashboardOverview.
+  ///
+  /// In en, this message translates to:
+  /// **'Dashboard Overview'**
+  String get dashboardOverview;
+
+  /// No description provided for @sellerManagement.
+  ///
+  /// In en, this message translates to:
+  /// **'Seller Management'**
+  String get sellerManagement;
+
+  /// No description provided for @productManagement.
+  ///
+  /// In en, this message translates to:
+  /// **'Product Management'**
+  String get productManagement;
+
+  /// No description provided for @categoryAndBrand.
+  ///
+  /// In en, this message translates to:
+  /// **'Category & Brand'**
+  String get categoryAndBrand;
+
+  /// No description provided for @bannersSlider.
+  ///
+  /// In en, this message translates to:
+  /// **'Banners Slider'**
+  String get bannersSlider;
+
+  /// No description provided for @couponCodeManager.
+  ///
+  /// In en, this message translates to:
+  /// **'Coupon Code Manager'**
+  String get couponCodeManager;
+
+  /// No description provided for @orderManager.
+  ///
+  /// In en, this message translates to:
+  /// **'Order Manager'**
+  String get orderManager;
+
+  /// No description provided for @customerAccounts.
+  ///
+  /// In en, this message translates to:
+  /// **'Customer Accounts'**
+  String get customerAccounts;
+
+  /// No description provided for @reviewModeration.
+  ///
+  /// In en, this message translates to:
+  /// **'Review Moderation'**
+  String get reviewModeration;
+
+  /// No description provided for @financialReports.
+  ///
+  /// In en, this message translates to:
+  /// **'Financial Reports'**
+  String get financialReports;
+
+  /// No description provided for @platformSettings.
+  ///
+  /// In en, this message translates to:
+  /// **'Platform Settings'**
+  String get platformSettings;
+
+  /// No description provided for @totalRevenue.
+  ///
+  /// In en, this message translates to:
+  /// **'Total Revenue'**
+  String get totalRevenue;
+
+  /// No description provided for @monthlyRevenue.
+  ///
+  /// In en, this message translates to:
+  /// **'Monthly Revenue'**
+  String get monthlyRevenue;
+
+  /// No description provided for @todaySales.
+  ///
+  /// In en, this message translates to:
+  /// **'Today\'s Sales'**
+  String get todaySales;
+
+  /// No description provided for @totalOrders.
+  ///
+  /// In en, this message translates to:
+  /// **'Total Orders'**
+  String get totalOrders;
+
+  /// No description provided for @completedOrders.
+  ///
+  /// In en, this message translates to:
+  /// **'Completed Orders'**
+  String get completedOrders;
+
+  /// No description provided for @cancelledOrders.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancelled Orders'**
+  String get cancelledOrders;
+
+  /// No description provided for @activeCustomers.
+  ///
+  /// In en, this message translates to:
+  /// **'Active Customers'**
+  String get activeCustomers;
+
+  /// No description provided for @totalProductsCatalog.
+  ///
+  /// In en, this message translates to:
+  /// **'Total Products Catalog'**
+  String get totalProductsCatalog;
+
+  /// No description provided for @outOfStockProducts.
+  ///
+  /// In en, this message translates to:
+  /// **'Out of Stock Products'**
+  String get outOfStockProducts;
+
+  /// No description provided for @platformStatistics.
+  ///
+  /// In en, this message translates to:
+  /// **'Platform Statistics'**
+  String get platformStatistics;
+
+  /// No description provided for @platformStatisticsSub.
+  ///
+  /// In en, this message translates to:
+  /// **'Real-time overview of the VoltLuxe marketplace ecosystem.'**
+  String get platformStatisticsSub;
+
+  /// No description provided for @price.
+  ///
+  /// In en, this message translates to:
+  /// **'Price'**
+  String get price;
+
+  /// No description provided for @expired.
+  ///
+  /// In en, this message translates to:
+  /// **'Expired'**
+  String get expired;
+
+  /// No description provided for @active.
+  ///
+  /// In en, this message translates to:
+  /// **'Active'**
+  String get active;
+
+  /// No description provided for @inactive.
+  ///
+  /// In en, this message translates to:
+  /// **'Inactive'**
+  String get inactive;
+
+  /// No description provided for @activate.
+  ///
+  /// In en, this message translates to:
+  /// **'Activate'**
+  String get activate;
+
+  /// No description provided for @block.
+  ///
+  /// In en, this message translates to:
+  /// **'Block'**
+  String get block;
+
+  /// No description provided for @blocked.
+  ///
+  /// In en, this message translates to:
+  /// **'Blocked'**
+  String get blocked;
+
+  /// No description provided for @unhide.
+  ///
+  /// In en, this message translates to:
+  /// **'Unhide'**
+  String get unhide;
+
+  /// No description provided for @hideReview.
+  ///
+  /// In en, this message translates to:
+  /// **'Hide Review'**
+  String get hideReview;
+
+  /// No description provided for @dismissReport.
+  ///
+  /// In en, this message translates to:
+  /// **'Dismiss Report'**
+  String get dismissReport;
+
+  /// No description provided for @flagReport.
+  ///
+  /// In en, this message translates to:
+  /// **'Flag/Report'**
+  String get flagReport;
+
+  /// No description provided for @reportSummary.
+  ///
+  /// In en, this message translates to:
+  /// **'Ready-for-export report templates: \n• Revenue Report (aggregated sales volume, tax collections, store revenues share)\n• Sellers Performance Summary (rating scores, active product counts, orders counts)\n• Product Catalog Statistics (average price, stock level warnings, hot deals click-through)\n• Customer History Log (purchase totals, loyalty points stats, registration growth)'**
+  String get reportSummary;
+
+  /// Label for Laptop with name parameter
+  ///
+  /// In en, this message translates to:
+  /// **'Laptop: {name}'**
+  String laptopLabel(String name);
+
+  /// No description provided for @storePortal.
+  ///
+  /// In en, this message translates to:
+  /// **'{storeName} Portal'**
+  String storePortal(String storeName);
+
+  /// No description provided for @storeStatsSummary.
+  ///
+  /// In en, this message translates to:
+  /// **'Store Stats Summary'**
+  String get storeStatsSummary;
+
+  /// No description provided for @reviewsCountLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'({count} reviews)'**
+  String reviewsCountLabel(int count);
+
+  /// No description provided for @totalSalesRevenue.
+  ///
+  /// In en, this message translates to:
+  /// **'Total Sales Revenue'**
+  String get totalSalesRevenue;
+
+  /// No description provided for @orderDispatchQueue.
+  ///
+  /// In en, this message translates to:
+  /// **'Order Dispatch Queue'**
+  String get orderDispatchQueue;
+
+  /// No description provided for @inventoryAlerts.
+  ///
+  /// In en, this message translates to:
+  /// **'Inventory Alerts'**
+  String get inventoryAlerts;
+
+  /// No description provided for @customerReviewsFeed.
+  ///
+  /// In en, this message translates to:
+  /// **'Customer Reviews Feed'**
+  String get customerReviewsFeed;
+
+  /// No description provided for @storeReply.
+  ///
+  /// In en, this message translates to:
+  /// **'Store Reply: {reply}'**
+  String storeReply(String reply);
+
+  /// No description provided for @replyButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Reply'**
+  String get replyButton;
+
+  /// No description provided for @storeOverview.
+  ///
+  /// In en, this message translates to:
+  /// **'Store Overview'**
+  String get storeOverview;
+
+  /// No description provided for @myInventoryCatalog.
+  ///
+  /// In en, this message translates to:
+  /// **'My Inventory Catalog'**
+  String get myInventoryCatalog;
+
+  /// No description provided for @ordersAndInvoices.
+  ///
+  /// In en, this message translates to:
+  /// **'Orders & Invoices'**
+  String get ordersAndInvoices;
+
+  /// No description provided for @reviewsFeed.
+  ///
+  /// In en, this message translates to:
+  /// **'Reviews Feed'**
+  String get reviewsFeed;
+
+  /// No description provided for @promotionsManager.
+  ///
+  /// In en, this message translates to:
+  /// **'Promotions Manager'**
+  String get promotionsManager;
+
+  /// No description provided for @storeSettingsTab.
+  ///
+  /// In en, this message translates to:
+  /// **'Store Settings'**
+  String get storeSettingsTab;
+
+  /// No description provided for @verifiedStore.
+  ///
+  /// In en, this message translates to:
+  /// **'Verified Store'**
+  String get verifiedStore;
+
+  /// No description provided for @panelComingSoon.
+  ///
+  /// In en, this message translates to:
+  /// **'Panel implementation coming soon.'**
+  String get panelComingSoon;
+
+  /// No description provided for @storeAnalytics.
+  ///
+  /// In en, this message translates to:
+  /// **'{storeName} Analytics'**
+  String storeAnalytics(String storeName);
+
+  /// No description provided for @monitorStoreStatsSub.
+  ///
+  /// In en, this message translates to:
+  /// **'Monitor store sales volumes, customer ratings, and inventory warning levels.'**
+  String get monitorStoreStatsSub;
+
+  /// No description provided for @storeRating.
+  ///
+  /// In en, this message translates to:
+  /// **'Store Rating'**
+  String get storeRating;
+
+  /// No description provided for @verifiedReviewsLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} verified reviews'**
+  String verifiedReviewsLabel(int count);
+
+  /// No description provided for @lowStockAlerts.
+  ///
+  /// In en, this message translates to:
+  /// **'Low Stock Alerts'**
+  String get lowStockAlerts;
+
+  /// No description provided for @lowStockSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Items < 3 units in stock'**
+  String get lowStockSubtitle;
+
+  /// No description provided for @monthlySalesRevenueGraph.
+  ///
+  /// In en, this message translates to:
+  /// **'Monthly Sales Revenue Graph'**
+  String get monthlySalesRevenueGraph;
+
+  /// No description provided for @orderStatusSplits.
+  ///
+  /// In en, this message translates to:
+  /// **'Order Status Splits'**
+  String get orderStatusSplits;
+
+  /// No description provided for @outOfStock.
+  ///
+  /// In en, this message translates to:
+  /// **'Out of Stock'**
+  String get outOfStock;
+
+  /// No description provided for @lowStock.
+  ///
+  /// In en, this message translates to:
+  /// **'Low Stock'**
+  String get lowStock;
+
+  /// No description provided for @inStock.
+  ///
+  /// In en, this message translates to:
+  /// **'In Stock'**
+  String get inStock;
+
+  /// No description provided for @pendingOrders.
+  ///
+  /// In en, this message translates to:
+  /// **'Pending Orders'**
+  String get pendingOrders;
 }
 
 class _AppLocalizationsDelegate

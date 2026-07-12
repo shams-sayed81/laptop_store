@@ -3,6 +3,7 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import '../../../../core/theme/design_system.dart';
 import '../../../../core/widgets/custom_app_bar.dart';
 import '../../../../core/widgets/dashboard_kpi_card.dart';
+import '../../../../l10n/app_localizations.dart';
 import '../cubit/seller_cubit.dart';
 import '../cubit/seller_state.dart';
 
@@ -18,7 +19,7 @@ class SellerMobileView extends StatelessWidget {
 
     return Scaffold(
       appBar: CustomAppBar(
-        titleText: '${state.storeName} Portal',
+        titleText: AppLocalizations.of(context)!.storePortal(state.storeName),
         showBackButton: false,
       ),
       body: ListView(
@@ -29,7 +30,7 @@ class SellerMobileView extends StatelessWidget {
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
             children: [
               Text(
-                'Store Stats Summary',
+                AppLocalizations.of(context)!.storeStatsSummary,
                 style: theme.textTheme.titleMedium?.copyWith(
                   fontWeight: FontWeight.bold,
                   color: isDark ? DesignSystem.darkTextPrimary : DesignSystem.lightTextPrimary,
@@ -40,7 +41,7 @@ class SellerMobileView extends StatelessWidget {
                   const Icon(Icons.star, color: Colors.amber, size: 18),
                   const SizedBox(width: 4),
                   Text(
-                    '${state.rating} (${state.reviewsCount} reviews)',
+                    '${state.rating} ${AppLocalizations.of(context)!.reviewsCountLabel(state.reviewsCount)}',
                     style: const TextStyle(fontWeight: FontWeight.bold),
                   ),
                 ],
@@ -59,25 +60,25 @@ class SellerMobileView extends StatelessWidget {
             childAspectRatio: 1.45,
             children: [
               DashboardKpiCard(
-                title: "Today's Revenue",
+                title: AppLocalizations.of(context)!.todayRevenue,
                 value: '\$${state.todayRevenue.toStringAsFixed(0)}',
                 icon: Icons.attach_money_rounded,
                 color: DesignSystem.success,
               ),
               DashboardKpiCard(
-                title: 'Total Sales Revenue',
+                title: AppLocalizations.of(context)!.totalSalesRevenue,
                 value: '\$${state.totalRevenue.toStringAsFixed(0)}',
                 icon: Icons.wallet_rounded,
                 color: isDark ? DesignSystem.darkPrimary : DesignSystem.lightAccent,
               ),
               DashboardKpiCard(
-                title: 'Pending Orders',
+                title: AppLocalizations.of(context)!.pendingOrders,
                 value: '${state.pendingOrdersCount}',
                 icon: Icons.shopping_bag_outlined,
                 color: DesignSystem.warning,
               ),
               DashboardKpiCard(
-                title: 'Low Stock Items',
+                title: AppLocalizations.of(context)!.lowStockItems,
                 value: '${state.lowStockProductsCount}',
                 icon: Icons.warning_amber_rounded,
                 color: DesignSystem.error,
@@ -88,7 +89,7 @@ class SellerMobileView extends StatelessWidget {
 
           // Store Pending Orders Section
           Text(
-            'Order Dispatch Queue',
+            AppLocalizations.of(context)!.orderDispatchQueue,
             style: theme.textTheme.titleMedium?.copyWith(
               fontWeight: FontWeight.bold,
               color: isDark ? DesignSystem.darkTextPrimary : DesignSystem.lightTextPrimary,
@@ -100,7 +101,7 @@ class SellerMobileView extends StatelessWidget {
 
           // Low Stock Alerts & Quick Stock updates
           Text(
-            'Inventory Alerts',
+            AppLocalizations.of(context)!.inventoryAlerts,
             style: theme.textTheme.titleMedium?.copyWith(
               fontWeight: FontWeight.bold,
               color: isDark ? DesignSystem.darkTextPrimary : DesignSystem.lightTextPrimary,
@@ -112,7 +113,7 @@ class SellerMobileView extends StatelessWidget {
 
           // Customer Review replies
           Text(
-            'Customer Reviews Feed',
+            AppLocalizations.of(context)!.customerReviewsFeed,
             style: theme.textTheme.titleMedium?.copyWith(
               fontWeight: FontWeight.bold,
               color: isDark ? DesignSystem.darkTextPrimary : DesignSystem.lightTextPrimary,
@@ -128,10 +129,10 @@ class SellerMobileView extends StatelessWidget {
   Widget _buildOrdersList(BuildContext context, bool isDark, ThemeData theme) {
     final pendingOrders = state.orders.where((o) => o.status == 'Pending').toList();
     if (pendingOrders.isEmpty) {
-      return const Card(
+      return Card(
         child: Padding(
-          padding: EdgeInsets.symmetric(vertical: 24.0),
-          child: Center(child: Text('No orders waiting for dispatch', style: TextStyle(fontSize: 13))),
+          padding: const EdgeInsets.symmetric(vertical: 24.0),
+          child: Center(child: Text(AppLocalizations.of(context)!.noOrdersWaiting, style: const TextStyle(fontSize: 13))),
         ),
       );
     }
@@ -156,7 +157,7 @@ class SellerMobileView extends StatelessWidget {
                   ],
                 ),
                 const SizedBox(height: 8),
-                Text('Address: ${order.address}', maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 13)),
+                Text(AppLocalizations.of(context)!.addressDetails(order.address), maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 13)),
                 const SizedBox(height: 12),
                 Row(
                   mainAxisAlignment: MainAxisAlignment.end,
@@ -164,7 +165,7 @@ class SellerMobileView extends StatelessWidget {
                     TextButton(
                       onPressed: () => context.read<SellerCubit>().rejectOrder(order.id),
                       style: TextButton.styleFrom(foregroundColor: DesignSystem.error),
-                      child: const Text('Reject'),
+                      child: Text(AppLocalizations.of(context)!.reject),
                     ),
                     const SizedBox(width: 8),
                     ElevatedButton(
@@ -174,7 +175,7 @@ class SellerMobileView extends StatelessWidget {
                         foregroundColor: Colors.white,
                         padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
                       ),
-                      child: const Text('Accept & Dispatch'),
+                      child: Text(AppLocalizations.of(context)!.acceptAndDispatch),
                     ),
                   ],
                 ),
@@ -189,10 +190,10 @@ class SellerMobileView extends StatelessWidget {
   Widget _buildStockList(BuildContext context, bool isDark, ThemeData theme) {
     final lowStockItems = state.products.where((p) => p.stockCount < 5).toList();
     if (lowStockItems.isEmpty) {
-      return const Card(
+      return Card(
         child: Padding(
-          padding: EdgeInsets.symmetric(vertical: 24.0),
-          child: Center(child: Text('All products are well stocked', style: TextStyle(fontSize: 13))),
+          padding: const EdgeInsets.symmetric(vertical: 24.0),
+          child: Center(child: Text(AppLocalizations.of(context)!.allProductsWellStocked, style: const TextStyle(fontSize: 13))),
         ),
       );
     }
@@ -204,7 +205,7 @@ class SellerMobileView extends StatelessWidget {
           child: ListTile(
             leading: Image.network(laptop.imageUrl, width: 45, height: 45, fit: BoxFit.cover),
             title: Text(laptop.name, style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 13.5)),
-            subtitle: Text('Stock count: ${laptop.stockCount} units remaining', style: const TextStyle(color: DesignSystem.error, fontSize: 12)),
+            subtitle: Text(AppLocalizations.of(context)!.stockCountRemaining(laptop.stockCount), style: const TextStyle(color: DesignSystem.error, fontSize: 12)),
             trailing: IconButton.filledTonal(
               onPressed: () => _showUpdateStockDialog(context, laptop),
               icon: const Icon(Icons.edit, size: 16),
@@ -217,10 +218,10 @@ class SellerMobileView extends StatelessWidget {
 
   Widget _buildReviewsFeed(BuildContext context, bool isDark, ThemeData theme) {
     if (state.reviews.isEmpty) {
-      return const Card(
+      return Card(
         child: Padding(
-          padding: EdgeInsets.symmetric(vertical: 24.0),
-          child: Center(child: Text('No product reviews yet', style: TextStyle(fontSize: 13))),
+          padding: const EdgeInsets.symmetric(vertical: 24.0),
+          child: Center(child: Text(AppLocalizations.of(context)!.noProductReviewsYet, style: const TextStyle(fontSize: 13))),
         ),
       );
     }
@@ -264,7 +265,7 @@ class SellerMobileView extends StatelessWidget {
                       borderRadius: BorderRadius.circular(8),
                     ),
                     child: Text(
-                      'Store Reply: ${review['reply']}',
+                      AppLocalizations.of(context)!.storeReply(review['reply'] ?? ''),
                       style: const TextStyle(fontSize: 12, fontStyle: FontStyle.italic),
                     ),
                   ),
@@ -275,7 +276,7 @@ class SellerMobileView extends StatelessWidget {
                     child: TextButton.icon(
                       onPressed: () => _showReviewReplyDialog(context, reviewId),
                       icon: const Icon(Icons.reply, size: 14),
-                      label: const Text('Reply', style: TextStyle(fontSize: 12)),
+                      label: Text(AppLocalizations.of(context)!.reply, style: const TextStyle(fontSize: 12)),
                     ),
                   ),
                 ],
@@ -294,14 +295,14 @@ class SellerMobileView extends StatelessWidget {
       context: context,
       builder: (dialogCtx) {
         return AlertDialog(
-          title: Text('Quick Stock Update: ${laptop.name}'),
+          title: Text(AppLocalizations.of(context)!.quickStockUpdate(laptop.name)),
           content: TextField(
             controller: stockCtrl,
             keyboardType: TextInputType.number,
-            decoration: const InputDecoration(labelText: 'Physical Stock Count'),
+            decoration: InputDecoration(labelText: AppLocalizations.of(context)!.physicalStockCount),
           ),
           actions: [
-            TextButton(onPressed: () => Navigator.pop(dialogCtx), child: const Text('Cancel')),
+            TextButton(onPressed: () => Navigator.pop(dialogCtx), child: Text(AppLocalizations.of(context)!.cancel)),
             ElevatedButton(
               onPressed: () {
                 final stock = int.tryParse(stockCtrl.text);
@@ -310,7 +311,7 @@ class SellerMobileView extends StatelessWidget {
                   Navigator.pop(dialogCtx);
                 }
               },
-              child: const Text('Update'),
+              child: Text(AppLocalizations.of(context)!.update),
             ),
           ],
         );
@@ -325,14 +326,17 @@ class SellerMobileView extends StatelessWidget {
       context: context,
       builder: (dialogCtx) {
         return AlertDialog(
-          title: const Text('Write Review Reply'),
+          title: Text(AppLocalizations.of(context)!.writeReviewReply),
           content: TextField(
             controller: replyCtrl,
             maxLines: 3,
-            decoration: const InputDecoration(labelText: 'Store Response Message', hintText: 'Thank you for your feedback!'),
+            decoration: InputDecoration(
+              labelText: AppLocalizations.of(context)!.storeResponseMessage,
+              hintText: AppLocalizations.of(context)!.thankYouFeedback,
+            ),
           ),
           actions: [
-            TextButton(onPressed: () => Navigator.pop(dialogCtx), child: const Text('Cancel')),
+            TextButton(onPressed: () => Navigator.pop(dialogCtx), child: Text(AppLocalizations.of(context)!.cancel)),
             ElevatedButton(
               onPressed: () {
                 if (replyCtrl.text.isNotEmpty) {
@@ -340,7 +344,7 @@ class SellerMobileView extends StatelessWidget {
                   Navigator.pop(dialogCtx);
                 }
               },
-              child: const Text('Submit Reply'),
+              child: Text(AppLocalizations.of(context)!.submitReply),
             ),
           ],
         );

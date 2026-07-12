@@ -947,7 +947,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get shippingInformation => 'معلومات الشحن';
 
   @override
-  String get deliveryAddress => 'عنوان التسليم';
+  String get deliveryAddress => 'عنوان التوصيل';
 
   @override
   String get contactPhoneNumber => 'رقم هاتف التواصل';
@@ -1232,4 +1232,856 @@ class AppLocalizationsAr extends AppLocalizations {
   String reviewDueInDays(int days) {
     return 'مستحق خلال $days يوم';
   }
+
+  @override
+  String get noDataAvailable => 'لا توجد بيانات متاحة';
+
+  @override
+  String get tryAgain => 'إعادة المحاولة';
+
+  @override
+  String get noImagesInCategory => 'لم يتم العثور على صور في هذه الفئة';
+
+  @override
+  String get noDetailsAvailable => 'لا تتوفر تفاصيل لهذا المنتج.';
+
+  @override
+  String startingStreaming(String url) {
+    return 'بدء البث من: $url (النموذج الأولي للواجهة البرمجية)';
+  }
+
+  @override
+  String triggeredAction(String action) {
+    return 'الإجراء المشغل: $action';
+  }
+
+  @override
+  String get ratingPoor => 'ضعيف — غير راضٍ';
+
+  @override
+  String get ratingFair => 'مقبول — أقل من التوقعات';
+
+  @override
+  String get ratingGood => 'جيد — يلبي التوقعات';
+
+  @override
+  String get ratingGreat => 'رائع — يفوق التوقعات';
+
+  @override
+  String get ratingExcellent => 'ممتاز — نوصي به بشدة!';
+
+  @override
+  String get tapAStarToRate => 'اضغط على نجمة للتقييم';
+
+  @override
+  String get adminDashboard => 'لوحة تحكم المسؤول';
+
+  @override
+  String get platformOverview => 'نظرة عامة على المنصة';
+
+  @override
+  String get todayRevenue => 'إيرادات اليوم';
+
+  @override
+  String get todayOrders => 'طلبات اليوم';
+
+  @override
+  String get pendingRequest => 'الطلبات المعلقة';
+
+  @override
+  String pendingSellers(int count) {
+    return 'البائعين المعلقين ($count)';
+  }
+
+  @override
+  String get quickManagementActions => 'إجراءات الإدارة السريعة';
+
+  @override
+  String get recentActivities => 'الأنشطة الأخيرة';
+
+  @override
+  String get reject => 'رفض';
+
+  @override
+  String get approve => 'موافقة';
+
+  @override
+  String get viewAllOrders => 'عرض جميع الطلبات';
+
+  @override
+  String get manageActiveSellers => 'إدارة البائعين النشطين';
+
+  @override
+  String get noRecentActivities => 'لا توجد أنشطة مؤخراً';
+
+  @override
+  String orderStatusTile(String total, String status) {
+    return 'الإجمالي: $total | الحالة: $status';
+  }
+
+  @override
+  String orderStatusUpdated(String id, String status) {
+    return 'تم تحديث حالة الطلب $id إلى $status';
+  }
+
+  @override
+  String get setPending => 'تعيين كمعلق';
+
+  @override
+  String get setDispatched => 'تعيين كمشحون';
+
+  @override
+  String get setDelivered => 'تعيين كمستلم';
+
+  @override
+  String get cancelOrder => 'إلغاء الطلب';
+
+  @override
+  String get orderManagement => 'إدارة الطلبات';
+
+  @override
+  String get activeSellers => 'البائعون النشطون';
+
+  @override
+  String get statusActive => 'الحالة: نشط';
+
+  @override
+  String sellerSuspended(String storeId) {
+    return 'تم إيقاف البائع $storeId';
+  }
+
+  @override
+  String get suspend => 'إيقاف';
+
+  @override
+  String get adminConsole => 'وحدة تحكم المسؤول';
+
+  @override
+  String get dashboardPanelComingSoon => 'لوحة التحكم قادمة قريباً.';
+
+  @override
+  String get addHomepageSliderBanner => 'إضافة بنر متحرك للصفحة الرئيسية';
+
+  @override
+  String get subtitle => 'العنوان الفرعي';
+
+  @override
+  String get imageLinkUnsplash => 'رابط الصورة (Unsplash)';
+
+  @override
+  String get actionTag => 'علامة الإجراء (مثال: تسوق الآن)';
+
+  @override
+  String get homepageBannersManager => 'مدير بنرات الصفحة الرئيسية';
+
+  @override
+  String get addSliderBanner => 'إضافة بنر متحرك';
+
+  @override
+  String get addBanner => 'إضافة بنر';
+
+  @override
+  String get categoriesManagement => 'إدارة الفئات';
+
+  @override
+  String get egWorkstation => 'مثال: محطة عمل';
+
+  @override
+  String get icon => 'أيقونة';
+
+  @override
+  String get egComputer => 'مثال: كمبيوتر';
+
+  @override
+  String iconAndProductsCount(String iconName, int count) {
+    return 'الأيقونة: $iconName | عدد المنتجات: $count';
+  }
+
+  @override
+  String get brandsManagement => 'إدارة العلامات التجارية';
+
+  @override
+  String get brandName => 'اسم العلامة التجارية';
+
+  @override
+  String get egAcer => 'مثال: أيسر';
+
+  @override
+  String get logoUrl => 'رابط الشعار';
+
+  @override
+  String get optionalLogoLink => 'رابط شعار اختياري';
+
+  @override
+  String productsCount(int count) {
+    return 'عدد المنتجات: $count';
+  }
+
+  @override
+  String get addCouponPromoCode => 'إضافة رمز قسيمة ترويجي';
+
+  @override
+  String get promoCodePlaceholder => 'رمز القسيمة (مثال: FLASH30)';
+
+  @override
+  String get discountValue => 'قيمة الخصم';
+
+  @override
+  String get couponType => 'النوع:';
+
+  @override
+  String get percentage => 'نسبة مئوية (%)';
+
+  @override
+  String get fixedAmount => 'مبلغ ثابت (\$)';
+
+  @override
+  String get generate => 'إنشاء';
+
+  @override
+  String get marketplaceCouponsCodeManager => 'مدير رموز القسائم للمتجر';
+
+  @override
+  String get generateCoupon => 'إنشاء قسيمة';
+
+  @override
+  String get promoCode => 'رمز القسيمة';
+
+  @override
+  String get discount => 'الخصم';
+
+  @override
+  String get couponTypeCol => 'النوع';
+
+  @override
+  String get statusCol => 'الحالة';
+
+  @override
+  String get expiryCol => 'تاريخ الانتهاء';
+
+  @override
+  String get actionsCol => 'الإجراءات';
+
+  @override
+  String get toggleStatus => 'تبديل الحالة';
+
+  @override
+  String get forceExpire => 'إنهاء الصلاحية فوراً';
+
+  @override
+  String get delete => 'حذف';
+
+  @override
+  String get customerReviewModeration => 'الإشراف على تقييمات العملاء';
+
+  @override
+  String laptopReview(String laptopName) {
+    return 'الجهاز: $laptopName';
+  }
+
+  @override
+  String get deletePermanently => 'حذف نهائي';
+
+  @override
+  String get marketplaceAnalyticsReports => 'تقارير تحليلات المتجر';
+
+  @override
+  String get simulatingExport =>
+      'جاري محاكاة التصدير... تم إنشاء قوالب PDF و Excel بنجاح.';
+
+  @override
+  String get exportAnalyticsToExcel => 'تصدير التحليلات إلى Excel';
+
+  @override
+  String get monthlyOrderCountAnalytics => 'تحليلات عدد الطلبات الشهري';
+
+  @override
+  String get taxesAndEscrowConfiguration => 'تكوين الضرائب والضمان';
+
+  @override
+  String get defaultTaxRate => 'معدل الضريبة الافتراضي (مثال: 0.12)';
+
+  @override
+  String get marketplaceShippingFee => 'رسوم شحن المتجر (\$)';
+
+  @override
+  String get activePaymentChannels => 'قنوات الدفع النشطة';
+
+  @override
+  String get platformConfigUpdated => 'تم تحديث إعدادات تكوين المنصة بنجاح.';
+
+  @override
+  String get savePlatformSettings => 'حفظ إعدادات المنصة';
+
+  @override
+  String get orderManagementConsole => 'لوحة تحكم إدارة الطلبات';
+
+  @override
+  String get orderIdCol => 'رقم الطلب';
+
+  @override
+  String get dateCol => 'التاريخ';
+
+  @override
+  String get paymentCol => 'الدفع';
+
+  @override
+  String get totalCol => 'الإجمالي';
+
+  @override
+  String get changeStatusCol => 'تغيير الحالة';
+
+  @override
+  String get customerAccountsList => 'قائمة حسابات العملاء';
+
+  @override
+  String get avatarCol => 'الصورة الشخصية';
+
+  @override
+  String get fullNameCol => 'الاسم الكامل';
+
+  @override
+  String get emailAddressCol => 'البريد الإلكتروني';
+
+  @override
+  String get phoneCol => 'الهاتف';
+
+  @override
+  String get sendBroadcastAnnouncement => 'إرسال إعلان عام';
+
+  @override
+  String get subjectTitle => 'العنوان الرئيسي';
+
+  @override
+  String get messageBody => 'محتوى الرسالة';
+
+  @override
+  String get audience => 'الجمهور المستهدف:';
+
+  @override
+  String get allUsers => 'جميع المستخدمين';
+
+  @override
+  String get sellersOnly => 'البائعين فقط';
+
+  @override
+  String get sendBroadcast => 'إرسال الإعلان';
+
+  @override
+  String get revenueAnalyticsTrend => 'اتجاه تحليلات الإيرادات';
+
+  @override
+  String get topLaptopsSalesShare => 'حصة مبيعات أفضل الأجهزة المحمولة';
+
+  @override
+  String editPriceTitle(String name) {
+    return 'تعديل السعر: $name';
+  }
+
+  @override
+  String get priceLabel => 'السعر (\$)';
+
+  @override
+  String get save => 'حفظ';
+
+  @override
+  String get laptopModelName => 'اسم طراز الجهاز';
+
+  @override
+  String get store => 'المتجر';
+
+  @override
+  String get stock => 'المخزون';
+
+  @override
+  String get featureHotDeal => 'تمييز / عرض ساخن';
+
+  @override
+  String get adjustPrice => 'تعديل السعر';
+
+  @override
+  String get deleteProduct => 'حذف المنتج';
+
+  @override
+  String get registerNewSellerStore => 'تسجيل متجر بائع جديد';
+
+  @override
+  String get storeName => 'اسم المتجر';
+
+  @override
+  String get location => 'الموقع';
+
+  @override
+  String get phone => 'الهاتف';
+
+  @override
+  String get addStore => 'إضافة المتجر';
+
+  @override
+  String get pendingRegistrationRequests => 'طلبات التسجيل المعلقة';
+
+  @override
+  String get activeSellersAndStorefronts => 'البائعون والمتاجر النشطة';
+
+  @override
+  String get addNewSeller => 'إضافة بائع جديد';
+
+  @override
+  String get statusActiveSeller => 'الحالة: بائع نشط | متجر موثق في السوق';
+
+  @override
+  String get suspendStore => 'إيقاف المتجر';
+
+  @override
+  String get lowStockItems => 'المنتجات منخفضة المخزون';
+
+  @override
+  String get noOrdersWaiting => 'لا توجد طلبات بانتظار الشحن';
+
+  @override
+  String addressDetails(String address) {
+    return 'العنوان: $address';
+  }
+
+  @override
+  String get acceptAndDispatch => 'قبول وشحن';
+
+  @override
+  String get allProductsWellStocked => 'جميع المنتجات متوفرة بمخزون جيد';
+
+  @override
+  String stockCountRemaining(int count) {
+    return 'المتبقي في المخزون: $count وحدات';
+  }
+
+  @override
+  String get noProductReviewsYet => 'لا توجد تقييمات للمنتجات بعد';
+
+  @override
+  String get reply => 'رد';
+
+  @override
+  String quickStockUpdate(String name) {
+    return 'تحديث سريع للمخزون: $name';
+  }
+
+  @override
+  String get physicalStockCount => 'عدد المخزون الفعلي';
+
+  @override
+  String get update => 'تحديث';
+
+  @override
+  String get writeReviewReply => 'كتابة رد على التقييم';
+
+  @override
+  String get storeResponseMessage => 'رسالة رد المتجر';
+
+  @override
+  String get thankYouFeedback => 'شكراً لك على تقييمك!';
+
+  @override
+  String get submitReply => 'إرسال الرد';
+
+  @override
+  String get storeInventoryCatalog => 'كتالوج مخزون المتجر';
+
+  @override
+  String get addProductToStore => 'إضافة منتج للمتجر';
+
+  @override
+  String get editDetails => 'تعديل التفاصيل';
+
+  @override
+  String get updateStock => 'تحديث المخزون';
+
+  @override
+  String get remove => 'إزالة';
+
+  @override
+  String get customerOrderManagement => 'إدارة طلبات العملاء';
+
+  @override
+  String get method => 'طريقة الدفع';
+
+  @override
+  String get acceptOrder => 'قبول الطلب';
+
+  @override
+  String get rejectOrder => 'رفض الطلب';
+
+  @override
+  String get markDelivered => 'تعيين كمستلم';
+
+  @override
+  String get printInvoice => 'طباعة الفاتورة';
+
+  @override
+  String get customerProductReviews => 'تقييمات العملاء للمنتجات';
+
+  @override
+  String productReview(String name) {
+    return 'المنتج: $name';
+  }
+
+  @override
+  String get myStoreResponse => 'رد متجري:';
+
+  @override
+  String get respondToReview => 'الرد على التقييم';
+
+  @override
+  String get discountsFlashSalesManager => 'مدير الخصومات والعروض السريعة';
+
+  @override
+  String get createStoreCoupon => 'إنشاء قسيمة للمتجر';
+
+  @override
+  String get couponCode => 'رمز القسيمة';
+
+  @override
+  String get storefrontProfileSettings => 'إعدادات الملف الشخصي للمتجر';
+
+  @override
+  String get contactInformation => 'معلومات الاتصال';
+
+  @override
+  String get storeEmailAddress => 'البريد الإلكتروني للمتجر';
+
+  @override
+  String get storeSupportPhone => 'هاتف دعم المتجر';
+
+  @override
+  String get operationShippingSettings => 'إعدادات التشغيل والشحن';
+
+  @override
+  String get operatingWorkingHours =>
+      'ساعات العمل والتشغيل (مثال: 09:00 - 18:00)';
+
+  @override
+  String get storeCourierShippingFee => 'رسوم شحن خدمة التوصيل للمتجر (\$)';
+
+  @override
+  String get coverVisuals => 'الصور الغلافية للمتجر';
+
+  @override
+  String get coverImageUrlLink => 'رابط صورة الغلاف';
+
+  @override
+  String get storeProfileSettingsUpdated =>
+      'تم تحديث إعدادات الملف الشخصي للمتجر بنجاح.';
+
+  @override
+  String get saveStoreSettings => 'حفظ إعدادات المتجر';
+
+  @override
+  String get addLaptopToStoreCatalog => 'إضافة جهاز لكتالوج المتجر';
+
+  @override
+  String get retailPrice => 'سعر التجزئة (\$)';
+
+  @override
+  String get initialInventoryStock => 'المخزون الأولي المتاح';
+
+  @override
+  String get mainProductImageLink => 'رابط الصورة الرئيسية للمنتج';
+
+  @override
+  String get processorCpuSpec => 'مواصفات المعالج (CPU)';
+
+  @override
+  String get ramConfiguration => 'تهيئة الذاكرة العشوائية (RAM)';
+
+  @override
+  String get storageConfiguration => 'تهيئة مساحة التخزين';
+
+  @override
+  String get addProduct => 'إضافة المنتج';
+
+  @override
+  String editDetailsTitle(String name) {
+    return 'تعديل التفاصيل: $name';
+  }
+
+  @override
+  String get inventoryStock => 'مخزون المستودع';
+
+  @override
+  String get saveDetails => 'حفظ التفاصيل';
+
+  @override
+  String adjustStockTitle(String name) {
+    return 'تعديل المخزون: $name';
+  }
+
+  @override
+  String get availableUnitsCount => 'عدد الوحدات المتوفرة';
+
+  @override
+  String get invoiceDetails => 'تفاصيل الفاتورة';
+
+  @override
+  String invoiceDate(String date) {
+    return 'التاريخ: $date';
+  }
+
+  @override
+  String invoiceShipTo(String address) {
+    return 'شحن إلى: $address';
+  }
+
+  @override
+  String invoicePayment(String method) {
+    return 'طريقة الدفع: $method';
+  }
+
+  @override
+  String get storeItems => 'عناصر المتجر:';
+
+  @override
+  String get invoiceSubtotal => 'المجموع الفرعي:';
+
+  @override
+  String get invoiceCourierShipping => 'الشحن السريع:';
+
+  @override
+  String get invoiceTotal => 'إجمالي الفاتورة:';
+
+  @override
+  String get close => 'إغلاق';
+
+  @override
+  String get simulatingPrintLayout =>
+      'جاري محاكاة الطباعة... تم إرسال المستند إلى صف الطباعة.';
+
+  @override
+  String get printReceipt => 'طباعة الإيصال';
+
+  @override
+  String get submitResponseToCustomerReview => 'تقديم الرد على تقييم العميل';
+
+  @override
+  String get responseBodyText => 'نص الرد على التقييم';
+
+  @override
+  String get postReply => 'نشر الرد';
+
+  @override
+  String get createStoreCouponDiscount => 'إنشاء قسيمة خصم للمتجر';
+
+  @override
+  String get couponPromoCodePlaceholder => 'رمز قسيمة الخصم (مثال: SAVE15)';
+
+  @override
+  String get discountPercentage => 'نسبة الخصم المئوية (%)';
+
+  @override
+  String get createPromotion => 'إنشاء العرض الترويجي';
+
+  @override
+  String get dashboardOverview => 'نظرة عامة على لوحة التحكم';
+
+  @override
+  String get sellerManagement => 'إدارة البائعين';
+
+  @override
+  String get productManagement => 'إدارة المنتجات';
+
+  @override
+  String get categoryAndBrand => 'الفئة والعلامة التجارية';
+
+  @override
+  String get bannersSlider => 'متحرك البنرات';
+
+  @override
+  String get couponCodeManager => 'مدير رموز القسائم';
+
+  @override
+  String get orderManager => 'مدير الطلبات';
+
+  @override
+  String get customerAccounts => 'حسابات العملاء';
+
+  @override
+  String get reviewModeration => 'الإشراف على التقييمات';
+
+  @override
+  String get financialReports => 'التقارير المالية';
+
+  @override
+  String get platformSettings => 'إعدادات المنصة';
+
+  @override
+  String get totalRevenue => 'إجمالي الإيرادات';
+
+  @override
+  String get monthlyRevenue => 'الإيرادات الشهرية';
+
+  @override
+  String get todaySales => 'مبيعات اليوم';
+
+  @override
+  String get totalOrders => 'إجمالي الطلبات';
+
+  @override
+  String get completedOrders => 'الطلبات المكتملة';
+
+  @override
+  String get cancelledOrders => 'الطلبات الملغاة';
+
+  @override
+  String get activeCustomers => 'العملاء النشطون';
+
+  @override
+  String get totalProductsCatalog => 'إجمالي كتالوج المنتجات';
+
+  @override
+  String get outOfStockProducts => 'منتجات غير متوفرة بالمخزون';
+
+  @override
+  String get platformStatistics => 'إحصائيات المنصة';
+
+  @override
+  String get platformStatisticsSub =>
+      'نظرة عامة في الوقت الفعلي على نظام متجر VoltLuxe البيئي.';
+
+  @override
+  String get price => 'السعر';
+
+  @override
+  String get expired => 'منتهي الصلاحية';
+
+  @override
+  String get active => 'نشط';
+
+  @override
+  String get inactive => 'غير نشط';
+
+  @override
+  String get activate => 'تفعيل';
+
+  @override
+  String get block => 'حظر';
+
+  @override
+  String get blocked => 'محظور';
+
+  @override
+  String get unhide => 'إلغاء إخفاء';
+
+  @override
+  String get hideReview => 'إخفاء التقييم';
+
+  @override
+  String get dismissReport => 'رفض البلاغ';
+
+  @override
+  String get flagReport => 'الإبلاغ/تعليم كغير لائق';
+
+  @override
+  String get reportSummary =>
+      'قوالب التقارير الجاهزة للتصدير: \n• تقرير الإيرادات (إجمالي حجم المبيعات، تحصيلات الضرائب، حصة إيرادات المتاجر)\n• ملخص أداء البائعين (درجات التقييم، عدد المنتجات النشطة، عدد الطلبات)\n• إحصائيات كتالوج المنتجات (متوسط السعر، تحذيرات مستوى المخزون، نسبة النقر إلى الظهور للعروض الساخنة)\n• سجل تاريخ العملاء (إجمالي المشتريات، إحصائيات نقاط الولاء، نمو التسجيل)';
+
+  @override
+  String laptopLabel(String name) {
+    return 'المحمول: $name';
+  }
+
+  @override
+  String storePortal(String storeName) {
+    return 'بوابة $storeName';
+  }
+
+  @override
+  String get storeStatsSummary => 'ملخص إحصائيات المتجر';
+
+  @override
+  String reviewsCountLabel(int count) {
+    return '($count تقييمات)';
+  }
+
+  @override
+  String get totalSalesRevenue => 'إجمالي إيرادات المبيعات';
+
+  @override
+  String get orderDispatchQueue => 'طابور شحن الطلبات';
+
+  @override
+  String get inventoryAlerts => 'تنبيهات المخزون';
+
+  @override
+  String get customerReviewsFeed => 'خلاصة تقييمات العملاء';
+
+  @override
+  String storeReply(String reply) {
+    return 'رد المتجر: $reply';
+  }
+
+  @override
+  String get replyButton => 'رد';
+
+  @override
+  String get storeOverview => 'نظرة عامة على المتجر';
+
+  @override
+  String get myInventoryCatalog => 'كتالوج المخزون الخاص بي';
+
+  @override
+  String get ordersAndInvoices => 'الطلب والشحن';
+
+  @override
+  String get reviewsFeed => 'خلاصة التقييمات';
+
+  @override
+  String get promotionsManager => 'مدير العروض الترويجية';
+
+  @override
+  String get storeSettingsTab => 'إعدادات المتجر';
+
+  @override
+  String get verifiedStore => 'متجر موثق';
+
+  @override
+  String get panelComingSoon => 'سيتم توفير لوحة التحكم قريباً.';
+
+  @override
+  String storeAnalytics(String storeName) {
+    return 'تحليلات $storeName';
+  }
+
+  @override
+  String get monitorStoreStatsSub =>
+      'مراقبة حجم مبيعات المتجر، تقييمات العملاء، ومستويات تحذير المخزون.';
+
+  @override
+  String get storeRating => 'تقييم المتجر';
+
+  @override
+  String verifiedReviewsLabel(int count) {
+    return '$count تقييمات موثقة';
+  }
+
+  @override
+  String get lowStockAlerts => 'تنبيهات انخفاض المخزون';
+
+  @override
+  String get lowStockSubtitle => 'السلع أقل من 3 وحدات في المخزون';
+
+  @override
+  String get monthlySalesRevenueGraph => 'مخطط إيرادات المبيعات الشهرية';
+
+  @override
+  String get orderStatusSplits => 'تقسيمات حالة الطلب';
+
+  @override
+  String get outOfStock => 'غير متوفر بالمخزون';
+
+  @override
+  String get lowStock => 'مخزون منخفض';
+
+  @override
+  String get inStock => 'متوفر';
+
+  @override
+  String get pendingOrders => 'الطلبات المعلقة';
 }

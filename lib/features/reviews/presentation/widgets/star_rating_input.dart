@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import '../../../../core/theme/design_system.dart';
+import '../../../../l10n/app_localizations.dart';
 
 /// Interactive 1–5 star rating input with animated feedback.
 class StarRatingInput extends StatelessWidget {
@@ -50,7 +51,7 @@ class StarRatingInput extends StatelessWidget {
           duration: const Duration(milliseconds: 200),
           child: Text(
             key: ValueKey(rating),
-            _label(rating.toInt()),
+            _label(context, rating.toInt()),
             style: TextStyle(
               fontSize: 12,
               fontWeight: FontWeight.w600,
@@ -64,14 +65,15 @@ class StarRatingInput extends StatelessWidget {
     );
   }
 
-  String _label(int r) {
+  String _label(BuildContext context, int r) {
+    final l10n = AppLocalizations.of(context)!;
     switch (r) {
-      case 1: return 'Poor — Not satisfied';
-      case 2: return 'Fair — Below expectations';
-      case 3: return 'Good — Meets expectations';
-      case 4: return 'Great — Above expectations';
-      case 5: return 'Excellent — Highly recommend!';
-      default: return 'Tap a star to rate';
+      case 1: return l10n.ratingPoor;
+      case 2: return l10n.ratingFair;
+      case 3: return l10n.ratingGood;
+      case 4: return l10n.ratingGreat;
+      case 5: return l10n.ratingExcellent;
+      default: return l10n.tapAStarToRate;
     }
   }
 }

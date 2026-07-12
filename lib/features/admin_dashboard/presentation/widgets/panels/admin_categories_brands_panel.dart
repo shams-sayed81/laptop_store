@@ -3,6 +3,7 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:laptop_store/core/theme/design_system.dart';
 import 'package:laptop_store/features/admin_dashboard/presentation/cubit/admin_cubit.dart';
 import 'package:laptop_store/features/admin_dashboard/presentation/cubit/admin_state.dart';
+import 'package:laptop_store/l10n/app_localizations.dart';
 
 class AdminCategoriesBrandsPanel extends StatefulWidget {
   final AdminLoaded state;
@@ -45,21 +46,21 @@ class _AdminCategoriesBrandsPanelState extends State<AdminCategoriesBrandsPanel>
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    const Text('Categories Management', style: TextStyle(fontWeight: FontWeight.bold, fontSize: 18)),
+                    Text(AppLocalizations.of(context)!.categoriesManagement, style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 18)),
                     const SizedBox(height: 16),
                     Row(
                       children: [
                         Expanded(
                           child: TextField(
                             controller: _catNameController,
-                            decoration: const InputDecoration(labelText: 'Name', hintText: 'e.g. Workstation'),
+                            decoration: InputDecoration(labelText: AppLocalizations.of(context)!.name, hintText: AppLocalizations.of(context)!.egWorkstation),
                           ),
                         ),
                         const SizedBox(width: 8),
                         Expanded(
                           child: TextField(
                             controller: _catIconController,
-                            decoration: const InputDecoration(labelText: 'Icon', hintText: 'e.g. computer'),
+                            decoration: InputDecoration(labelText: AppLocalizations.of(context)!.icon, hintText: AppLocalizations.of(context)!.egComputer),
                           ),
                         ),
                         const SizedBox(width: 12),
@@ -84,7 +85,7 @@ class _AdminCategoriesBrandsPanelState extends State<AdminCategoriesBrandsPanel>
                         final cat = widget.state.categories[idx];
                         return ListTile(
                           title: Text(cat.name),
-                          subtitle: Text('Icon: ${cat.iconName} | Products Count: ${cat.laptopCount}'),
+                          subtitle: Text(AppLocalizations.of(context)!.iconAndProductsCount(cat.iconName, cat.laptopCount)),
                           trailing: IconButton(
                             icon: const Icon(Icons.delete_outline, color: DesignSystem.error),
                             onPressed: () => context.read<AdminCubit>().deleteCategory(cat.id),
@@ -107,21 +108,21 @@ class _AdminCategoriesBrandsPanelState extends State<AdminCategoriesBrandsPanel>
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    const Text('Brands Management', style: TextStyle(fontWeight: FontWeight.bold, fontSize: 18)),
+                    Text(AppLocalizations.of(context)!.brandsManagement, style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 18)),
                     const SizedBox(height: 16),
                     Row(
                       children: [
                         Expanded(
                           child: TextField(
                             controller: _brandNameController,
-                            decoration: const InputDecoration(labelText: 'Brand Name', hintText: 'e.g. Acer'),
+                            decoration: InputDecoration(labelText: AppLocalizations.of(context)!.brandName, hintText: AppLocalizations.of(context)!.egAcer),
                           ),
                         ),
                         const SizedBox(width: 8),
                         Expanded(
                           child: TextField(
                             controller: _brandLogoController,
-                            decoration: const InputDecoration(labelText: 'Logo URL', hintText: 'Optional logo link'),
+                            decoration: InputDecoration(labelText: AppLocalizations.of(context)!.logoUrl, hintText: AppLocalizations.of(context)!.optionalLogoLink),
                           ),
                         ),
                         const SizedBox(width: 12),
@@ -150,7 +151,7 @@ class _AdminCategoriesBrandsPanelState extends State<AdminCategoriesBrandsPanel>
                             radius: 18,
                           ),
                           title: Text(b.name),
-                          subtitle: Text('Products count: ${b.laptopCount}'),
+                          subtitle: Text(AppLocalizations.of(context)!.productsCount(b.laptopCount)),
                           trailing: IconButton(
                             icon: const Icon(Icons.delete_outline, color: DesignSystem.error),
                             onPressed: () => context.read<AdminCubit>().deleteBrand(b.id),

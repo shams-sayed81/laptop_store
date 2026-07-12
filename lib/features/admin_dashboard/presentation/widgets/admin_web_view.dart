@@ -3,6 +3,7 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
 import 'package:laptop_store/features/authentication/presentation/cubit/auth_cubit.dart';
 import '../../../../core/theme/design_system.dart';
+import '../../../../l10n/app_localizations.dart';
 import '../cubit/admin_state.dart';
 import 'panels/admin_overview_panel.dart';
 import 'panels/admin_sellers_panel.dart';
@@ -35,17 +36,17 @@ class _AdminWebViewState extends State<AdminWebView> {
     final borderColor = isDark ? DesignSystem.darkBorder : DesignSystem.lightBorder;
 
     final tabs = [
-      {'label': 'Dashboard Overview', 'icon': Icons.dashboard_rounded},
-      {'label': 'Seller Management', 'icon': Icons.storefront_rounded},
-      {'label': 'Product Management', 'icon': Icons.laptop_chromebook_rounded},
-      {'label': 'Category & Brand', 'icon': Icons.category_rounded},
-      {'label': 'Banners Slider', 'icon': Icons.view_carousel_rounded},
-      {'label': 'Coupon Code Manager', 'icon': Icons.local_offer_rounded},
-      {'label': 'Order Manager', 'icon': Icons.receipt_long_rounded},
-      {'label': 'Customer Accounts', 'icon': Icons.people_outline_rounded},
-      {'label': 'Review Moderation', 'icon': Icons.rate_review_outlined},
-      {'label': 'Financial Reports', 'icon': Icons.analytics_outlined},
-      {'label': 'Platform Settings', 'icon': Icons.settings_rounded},
+      {'label': AppLocalizations.of(context)!.dashboardOverview, 'icon': Icons.dashboard_rounded},
+      {'label': AppLocalizations.of(context)!.sellerManagement, 'icon': Icons.storefront_rounded},
+      {'label': AppLocalizations.of(context)!.productManagement, 'icon': Icons.laptop_chromebook_rounded},
+      {'label': AppLocalizations.of(context)!.categoryAndBrand, 'icon': Icons.category_rounded},
+      {'label': AppLocalizations.of(context)!.bannersSlider, 'icon': Icons.view_carousel_rounded},
+      {'label': AppLocalizations.of(context)!.couponCodeManager, 'icon': Icons.local_offer_rounded},
+      {'label': AppLocalizations.of(context)!.orderManager, 'icon': Icons.receipt_long_rounded},
+      {'label': AppLocalizations.of(context)!.customerAccounts, 'icon': Icons.people_outline_rounded},
+      {'label': AppLocalizations.of(context)!.reviewModeration, 'icon': Icons.rate_review_outlined},
+      {'label': AppLocalizations.of(context)!.financialReports, 'icon': Icons.analytics_outlined},
+      {'label': AppLocalizations.of(context)!.platformSettings, 'icon': Icons.settings_rounded},
     ];
 
     return Scaffold(
@@ -78,8 +79,8 @@ class _AdminWebViewState extends State<AdminWebView> {
                       Column(
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
-                          const Text('VoltLuxe', style: TextStyle(fontWeight: FontWeight.bold, fontSize: 16, letterSpacing: 0.5)),
-                          Text('Admin Console', style: TextStyle(color: isDark ? DesignSystem.darkTextSecondary : DesignSystem.lightTextSecondary, fontSize: 11, fontWeight: FontWeight.bold)),
+                          Text(AppLocalizations.of(context)!.appTitle, style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 16, letterSpacing: 0.5)),
+                          Text(AppLocalizations.of(context)!.adminConsole, style: TextStyle(color: isDark ? DesignSystem.darkTextSecondary : DesignSystem.lightTextSecondary, fontSize: 11, fontWeight: FontWeight.bold)),
                         ],
                       ),
                     ],
@@ -137,7 +138,7 @@ class _AdminWebViewState extends State<AdminWebView> {
                 Divider(height: 1, color: borderColor),
                 ListTile(
                   leading: const Icon(Icons.logout_rounded, color: DesignSystem.error),
-                  title: const Text('Logout', style: TextStyle(fontSize: 13, fontWeight: FontWeight.bold, color: DesignSystem.error)),
+                  title: Text(AppLocalizations.of(context)!.logout, style: const TextStyle(fontSize: 13, fontWeight: FontWeight.bold, color: DesignSystem.error)),
                   onTap: () => context.read<AuthCubit>().logout(),
                 ),
                 const SizedBox(height: 16),
@@ -183,7 +184,7 @@ class _AdminWebViewState extends State<AdminWebView> {
       case 10:
         return AdminSettingsPanel(state: widget.state);
       default:
-        return const Center(child: Text('Dashboard panel coming soon.'));
+        return Center(child: Text(AppLocalizations.of(context)!.dashboardPanelComingSoon));
     }
   }
 }

@@ -48,7 +48,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get register => 'Register';
 
   @override
-  String get email => 'Email Address';
+  String get email => 'Email';
 
   @override
   String get password => 'Password';
@@ -1242,4 +1242,861 @@ class AppLocalizationsEn extends AppLocalizations {
   String reviewDueInDays(int days) {
     return 'REVIEW DUE IN ${days}D';
   }
+
+  @override
+  String get noDataAvailable => 'No data available';
+
+  @override
+  String get tryAgain => 'Try Again';
+
+  @override
+  String get noImagesInCategory => 'No images found in this category';
+
+  @override
+  String get noDetailsAvailable => 'No details available for this product.';
+
+  @override
+  String startingStreaming(String url) {
+    return 'Starting streaming from: $url (API Prototype)';
+  }
+
+  @override
+  String triggeredAction(String action) {
+    return 'Triggered action: $action';
+  }
+
+  @override
+  String get ratingPoor => 'Poor — Not satisfied';
+
+  @override
+  String get ratingFair => 'Fair — Below expectations';
+
+  @override
+  String get ratingGood => 'Good — Meets expectations';
+
+  @override
+  String get ratingGreat => 'Great — Above expectations';
+
+  @override
+  String get ratingExcellent => 'Excellent — Highly recommend!';
+
+  @override
+  String get tapAStarToRate => 'Tap a star to rate';
+
+  @override
+  String get adminDashboard => 'Admin Dashboard';
+
+  @override
+  String get platformOverview => 'Platform Overview';
+
+  @override
+  String get todayRevenue => 'Today\'s Revenue';
+
+  @override
+  String get todayOrders => 'Today\'s Orders';
+
+  @override
+  String get pendingRequest => 'Pending Request';
+
+  @override
+  String pendingSellers(int count) {
+    return 'Pending Sellers ($count)';
+  }
+
+  @override
+  String get quickManagementActions => 'Quick Management Actions';
+
+  @override
+  String get recentActivities => 'Recent Activities';
+
+  @override
+  String get reject => 'Reject';
+
+  @override
+  String get approve => 'Approve';
+
+  @override
+  String get viewAllOrders => 'View All Orders';
+
+  @override
+  String get manageActiveSellers => 'Manage Active Sellers';
+
+  @override
+  String get noRecentActivities => 'No recent activities';
+
+  @override
+  String orderStatusTile(String total, String status) {
+    return 'Total: $total | Status: $status';
+  }
+
+  @override
+  String orderStatusUpdated(String id, String status) {
+    return 'Order $id status updated to $status';
+  }
+
+  @override
+  String get setPending => 'Set Pending';
+
+  @override
+  String get setDispatched => 'Set Dispatched';
+
+  @override
+  String get setDelivered => 'Set Delivered';
+
+  @override
+  String get cancelOrder => 'Cancel Order';
+
+  @override
+  String get orderManagement => 'Order Management';
+
+  @override
+  String get activeSellers => 'Active Sellers';
+
+  @override
+  String get statusActive => 'Status: Active';
+
+  @override
+  String sellerSuspended(String storeId) {
+    return 'Seller $storeId suspended';
+  }
+
+  @override
+  String get suspend => 'Suspend';
+
+  @override
+  String get adminConsole => 'Admin Console';
+
+  @override
+  String get dashboardPanelComingSoon => 'Dashboard panel coming soon.';
+
+  @override
+  String get addHomepageSliderBanner => 'Add Homepage Slider Banner';
+
+  @override
+  String get subtitle => 'Subtitle';
+
+  @override
+  String get imageLinkUnsplash => 'Image Link (Unsplash)';
+
+  @override
+  String get actionTag => 'Action Tag (e.g. Shop now)';
+
+  @override
+  String get homepageBannersManager => 'Homepage Banners Manager';
+
+  @override
+  String get addSliderBanner => 'Add Slider Banner';
+
+  @override
+  String get addBanner => 'Add Banner';
+
+  @override
+  String get categoriesManagement => 'Categories Management';
+
+  @override
+  String get egWorkstation => 'e.g. Workstation';
+
+  @override
+  String get icon => 'Icon';
+
+  @override
+  String get egComputer => 'e.g. computer';
+
+  @override
+  String iconAndProductsCount(String iconName, int count) {
+    return 'Icon: $iconName | Products Count: $count';
+  }
+
+  @override
+  String get brandsManagement => 'Brands Management';
+
+  @override
+  String get brandName => 'Brand Name';
+
+  @override
+  String get egAcer => 'e.g. Acer';
+
+  @override
+  String get logoUrl => 'Logo URL';
+
+  @override
+  String get optionalLogoLink => 'Optional logo link';
+
+  @override
+  String productsCount(int count) {
+    return 'Products count: $count';
+  }
+
+  @override
+  String get addCouponPromoCode => 'Add Coupon Promo Code';
+
+  @override
+  String get promoCodePlaceholder => 'Promo Code (e.g. FLASH30)';
+
+  @override
+  String get discountValue => 'Discount Value';
+
+  @override
+  String get couponType => 'Type:';
+
+  @override
+  String get percentage => 'Percentage (%)';
+
+  @override
+  String get fixedAmount => 'Fixed Amount (\$)';
+
+  @override
+  String get generate => 'Generate';
+
+  @override
+  String get marketplaceCouponsCodeManager =>
+      'Marketplace Coupons Code Manager';
+
+  @override
+  String get generateCoupon => 'Generate Coupon';
+
+  @override
+  String get promoCode => 'Promo Code';
+
+  @override
+  String get discount => 'Discount';
+
+  @override
+  String get couponTypeCol => 'Type';
+
+  @override
+  String get statusCol => 'Status';
+
+  @override
+  String get expiryCol => 'Expiry';
+
+  @override
+  String get actionsCol => 'Actions';
+
+  @override
+  String get toggleStatus => 'Toggle Status';
+
+  @override
+  String get forceExpire => 'Force Expire';
+
+  @override
+  String get delete => 'Delete';
+
+  @override
+  String get customerReviewModeration => 'Customer Review Moderation';
+
+  @override
+  String laptopReview(String laptopName) {
+    return 'Laptop: $laptopName';
+  }
+
+  @override
+  String get deletePermanently => 'Delete Permanently';
+
+  @override
+  String get marketplaceAnalyticsReports => 'Marketplace Analytics Reports';
+
+  @override
+  String get simulatingExport =>
+      'Simulating export... PDF and Excel templates generated successfully.';
+
+  @override
+  String get exportAnalyticsToExcel => 'Export Analytics to Excel';
+
+  @override
+  String get monthlyOrderCountAnalytics => 'Monthly Order Count Analytics';
+
+  @override
+  String get taxesAndEscrowConfiguration => 'Taxes & Escrow Configuration';
+
+  @override
+  String get defaultTaxRate => 'Default Tax Rate (e.g. 0.12)';
+
+  @override
+  String get marketplaceShippingFee => 'Marketplace Shipping Fee (\$)';
+
+  @override
+  String get activePaymentChannels => 'Active Payment Channels';
+
+  @override
+  String get platformConfigUpdated =>
+      'Platform configuration settings updated successfully.';
+
+  @override
+  String get savePlatformSettings => 'Save Platform Settings';
+
+  @override
+  String get orderManagementConsole => 'Order Management Console';
+
+  @override
+  String get orderIdCol => 'Order ID';
+
+  @override
+  String get dateCol => 'Date';
+
+  @override
+  String get paymentCol => 'Payment';
+
+  @override
+  String get totalCol => 'Total';
+
+  @override
+  String get changeStatusCol => 'Change Status';
+
+  @override
+  String get customerAccountsList => 'Customer Accounts List';
+
+  @override
+  String get avatarCol => 'Avatar';
+
+  @override
+  String get fullNameCol => 'Full Name';
+
+  @override
+  String get emailAddressCol => 'Email Address';
+
+  @override
+  String get phoneCol => 'Phone';
+
+  @override
+  String get sendBroadcastAnnouncement => 'Send Broadcast Announcement';
+
+  @override
+  String get subjectTitle => 'Subject Title';
+
+  @override
+  String get messageBody => 'Message Body';
+
+  @override
+  String get audience => 'Audience:';
+
+  @override
+  String get allUsers => 'All Users';
+
+  @override
+  String get sellersOnly => 'Sellers Only';
+
+  @override
+  String get sendBroadcast => 'Send Broadcast';
+
+  @override
+  String get revenueAnalyticsTrend => 'Revenue Analytics Trend';
+
+  @override
+  String get topLaptopsSalesShare => 'Top Laptops Sales Share';
+
+  @override
+  String editPriceTitle(String name) {
+    return 'Edit Price: $name';
+  }
+
+  @override
+  String get priceLabel => 'Price (\$)';
+
+  @override
+  String get save => 'Save';
+
+  @override
+  String get laptopModelName => 'Laptop Model Name';
+
+  @override
+  String get store => 'Store';
+
+  @override
+  String get stock => 'Stock';
+
+  @override
+  String get featureHotDeal => 'Feature / Hot Deal';
+
+  @override
+  String get adjustPrice => 'Adjust Price';
+
+  @override
+  String get deleteProduct => 'Delete Product';
+
+  @override
+  String get registerNewSellerStore => 'Register New Seller Store';
+
+  @override
+  String get storeName => 'Store Name';
+
+  @override
+  String get location => 'Location';
+
+  @override
+  String get phone => 'Phone';
+
+  @override
+  String get addStore => 'Add Store';
+
+  @override
+  String get pendingRegistrationRequests => 'Pending Registration Requests';
+
+  @override
+  String get activeSellersAndStorefronts => 'Active Sellers & Storefronts';
+
+  @override
+  String get addNewSeller => 'Add New Seller';
+
+  @override
+  String get statusActiveSeller =>
+      'Status: Active Seller | Verified Marketplace Store';
+
+  @override
+  String get suspendStore => 'Suspend Store';
+
+  @override
+  String get lowStockItems => 'Low Stock Items';
+
+  @override
+  String get noOrdersWaiting => 'No orders waiting for dispatch';
+
+  @override
+  String addressDetails(String address) {
+    return 'Address: $address';
+  }
+
+  @override
+  String get acceptAndDispatch => 'Accept & Dispatch';
+
+  @override
+  String get allProductsWellStocked => 'All products are well stocked';
+
+  @override
+  String stockCountRemaining(int count) {
+    return 'Stock count: $count units remaining';
+  }
+
+  @override
+  String get noProductReviewsYet => 'No product reviews yet';
+
+  @override
+  String get reply => 'Reply';
+
+  @override
+  String quickStockUpdate(String name) {
+    return 'Quick Stock Update: $name';
+  }
+
+  @override
+  String get physicalStockCount => 'Physical Stock Count';
+
+  @override
+  String get update => 'Update';
+
+  @override
+  String get writeReviewReply => 'Write Review Reply';
+
+  @override
+  String get storeResponseMessage => 'Store Response Message';
+
+  @override
+  String get thankYouFeedback => 'Thank you for your feedback!';
+
+  @override
+  String get submitReply => 'Submit Reply';
+
+  @override
+  String get storeInventoryCatalog => 'Store Inventory Catalog';
+
+  @override
+  String get addProductToStore => 'Add Product to Store';
+
+  @override
+  String get editDetails => 'Edit Details';
+
+  @override
+  String get updateStock => 'Update Stock';
+
+  @override
+  String get remove => 'Remove';
+
+  @override
+  String get customerOrderManagement => 'Customer Order Management';
+
+  @override
+  String get method => 'Method';
+
+  @override
+  String get acceptOrder => 'Accept Order';
+
+  @override
+  String get rejectOrder => 'Reject Order';
+
+  @override
+  String get markDelivered => 'Mark Delivered';
+
+  @override
+  String get printInvoice => 'Print Invoice';
+
+  @override
+  String get customerProductReviews => 'Customer Product Reviews';
+
+  @override
+  String productReview(String name) {
+    return 'Product: $name';
+  }
+
+  @override
+  String get myStoreResponse => 'My Store Response:';
+
+  @override
+  String get respondToReview => 'Respond to Review';
+
+  @override
+  String get discountsFlashSalesManager => 'Discounts & Flash Sales Manager';
+
+  @override
+  String get createStoreCoupon => 'Create Store Coupon';
+
+  @override
+  String get couponCode => 'Coupon Code';
+
+  @override
+  String get storefrontProfileSettings => 'Storefront Profile Settings';
+
+  @override
+  String get contactInformation => 'Contact Information';
+
+  @override
+  String get storeEmailAddress => 'Store Email Address';
+
+  @override
+  String get storeSupportPhone => 'Store Support Phone';
+
+  @override
+  String get operationShippingSettings => 'Operation & Shipping Settings';
+
+  @override
+  String get operatingWorkingHours =>
+      'Operating Working Hours (e.g. 09:00 - 18:00)';
+
+  @override
+  String get storeCourierShippingFee =>
+      'Store Specific Courier Shipping Fee (\$)';
+
+  @override
+  String get coverVisuals => 'Cover Visuals';
+
+  @override
+  String get coverImageUrlLink => 'Cover Image URL link';
+
+  @override
+  String get storeProfileSettingsUpdated =>
+      'Store Profile configuration settings updated successfully.';
+
+  @override
+  String get saveStoreSettings => 'Save Store Settings';
+
+  @override
+  String get addLaptopToStoreCatalog => 'Add Laptop to Store Catalog';
+
+  @override
+  String get retailPrice => 'Retail Price (\$)';
+
+  @override
+  String get initialInventoryStock => 'Initial Inventory Stock';
+
+  @override
+  String get mainProductImageLink => 'Main Product Image Link';
+
+  @override
+  String get processorCpuSpec => 'Processor (CPU) Spec';
+
+  @override
+  String get ramConfiguration => 'RAM configuration';
+
+  @override
+  String get storageConfiguration => 'Storage configuration';
+
+  @override
+  String get addProduct => 'Add Product';
+
+  @override
+  String editDetailsTitle(String name) {
+    return 'Edit details: $name';
+  }
+
+  @override
+  String get inventoryStock => 'Inventory Stock';
+
+  @override
+  String get saveDetails => 'Save Details';
+
+  @override
+  String adjustStockTitle(String name) {
+    return 'Adjust Stock: $name';
+  }
+
+  @override
+  String get availableUnitsCount => 'Available Units Count';
+
+  @override
+  String get invoiceDetails => 'Invoice details';
+
+  @override
+  String invoiceDate(String date) {
+    return 'Date: $date';
+  }
+
+  @override
+  String invoiceShipTo(String address) {
+    return 'Ship to: $address';
+  }
+
+  @override
+  String invoicePayment(String method) {
+    return 'Payment: $method';
+  }
+
+  @override
+  String get storeItems => 'Store Items:';
+
+  @override
+  String get invoiceSubtotal => 'Subtotal:';
+
+  @override
+  String get invoiceCourierShipping => 'Courier Shipping:';
+
+  @override
+  String get invoiceTotal => 'Invoice Total:';
+
+  @override
+  String get close => 'Close';
+
+  @override
+  String get simulatingPrintLayout =>
+      'Simulating print layout... Document sent to printer queue.';
+
+  @override
+  String get printReceipt => 'Print Receipt';
+
+  @override
+  String get submitResponseToCustomerReview =>
+      'Submit Response to Customer Review';
+
+  @override
+  String get responseBodyText => 'Response Body text';
+
+  @override
+  String get postReply => 'Post Reply';
+
+  @override
+  String get createStoreCouponDiscount => 'Create Store Coupon Discount';
+
+  @override
+  String get couponPromoCodePlaceholder => 'Coupon Promo Code (e.g. SAVE15)';
+
+  @override
+  String get discountPercentage => 'Discount Percentage (%)';
+
+  @override
+  String get createPromotion => 'Create Promotion';
+
+  @override
+  String get dashboardOverview => 'Dashboard Overview';
+
+  @override
+  String get sellerManagement => 'Seller Management';
+
+  @override
+  String get productManagement => 'Product Management';
+
+  @override
+  String get categoryAndBrand => 'Category & Brand';
+
+  @override
+  String get bannersSlider => 'Banners Slider';
+
+  @override
+  String get couponCodeManager => 'Coupon Code Manager';
+
+  @override
+  String get orderManager => 'Order Manager';
+
+  @override
+  String get customerAccounts => 'Customer Accounts';
+
+  @override
+  String get reviewModeration => 'Review Moderation';
+
+  @override
+  String get financialReports => 'Financial Reports';
+
+  @override
+  String get platformSettings => 'Platform Settings';
+
+  @override
+  String get totalRevenue => 'Total Revenue';
+
+  @override
+  String get monthlyRevenue => 'Monthly Revenue';
+
+  @override
+  String get todaySales => 'Today\'s Sales';
+
+  @override
+  String get totalOrders => 'Total Orders';
+
+  @override
+  String get completedOrders => 'Completed Orders';
+
+  @override
+  String get cancelledOrders => 'Cancelled Orders';
+
+  @override
+  String get activeCustomers => 'Active Customers';
+
+  @override
+  String get totalProductsCatalog => 'Total Products Catalog';
+
+  @override
+  String get outOfStockProducts => 'Out of Stock Products';
+
+  @override
+  String get platformStatistics => 'Platform Statistics';
+
+  @override
+  String get platformStatisticsSub =>
+      'Real-time overview of the VoltLuxe marketplace ecosystem.';
+
+  @override
+  String get price => 'Price';
+
+  @override
+  String get expired => 'Expired';
+
+  @override
+  String get active => 'Active';
+
+  @override
+  String get inactive => 'Inactive';
+
+  @override
+  String get activate => 'Activate';
+
+  @override
+  String get block => 'Block';
+
+  @override
+  String get blocked => 'Blocked';
+
+  @override
+  String get unhide => 'Unhide';
+
+  @override
+  String get hideReview => 'Hide Review';
+
+  @override
+  String get dismissReport => 'Dismiss Report';
+
+  @override
+  String get flagReport => 'Flag/Report';
+
+  @override
+  String get reportSummary =>
+      'Ready-for-export report templates: \n• Revenue Report (aggregated sales volume, tax collections, store revenues share)\n• Sellers Performance Summary (rating scores, active product counts, orders counts)\n• Product Catalog Statistics (average price, stock level warnings, hot deals click-through)\n• Customer History Log (purchase totals, loyalty points stats, registration growth)';
+
+  @override
+  String laptopLabel(String name) {
+    return 'Laptop: $name';
+  }
+
+  @override
+  String storePortal(String storeName) {
+    return '$storeName Portal';
+  }
+
+  @override
+  String get storeStatsSummary => 'Store Stats Summary';
+
+  @override
+  String reviewsCountLabel(int count) {
+    return '($count reviews)';
+  }
+
+  @override
+  String get totalSalesRevenue => 'Total Sales Revenue';
+
+  @override
+  String get orderDispatchQueue => 'Order Dispatch Queue';
+
+  @override
+  String get inventoryAlerts => 'Inventory Alerts';
+
+  @override
+  String get customerReviewsFeed => 'Customer Reviews Feed';
+
+  @override
+  String storeReply(String reply) {
+    return 'Store Reply: $reply';
+  }
+
+  @override
+  String get replyButton => 'Reply';
+
+  @override
+  String get storeOverview => 'Store Overview';
+
+  @override
+  String get myInventoryCatalog => 'My Inventory Catalog';
+
+  @override
+  String get ordersAndInvoices => 'Orders & Invoices';
+
+  @override
+  String get reviewsFeed => 'Reviews Feed';
+
+  @override
+  String get promotionsManager => 'Promotions Manager';
+
+  @override
+  String get storeSettingsTab => 'Store Settings';
+
+  @override
+  String get verifiedStore => 'Verified Store';
+
+  @override
+  String get panelComingSoon => 'Panel implementation coming soon.';
+
+  @override
+  String storeAnalytics(String storeName) {
+    return '$storeName Analytics';
+  }
+
+  @override
+  String get monitorStoreStatsSub =>
+      'Monitor store sales volumes, customer ratings, and inventory warning levels.';
+
+  @override
+  String get storeRating => 'Store Rating';
+
+  @override
+  String verifiedReviewsLabel(int count) {
+    return '$count verified reviews';
+  }
+
+  @override
+  String get lowStockAlerts => 'Low Stock Alerts';
+
+  @override
+  String get lowStockSubtitle => 'Items < 3 units in stock';
+
+  @override
+  String get monthlySalesRevenueGraph => 'Monthly Sales Revenue Graph';
+
+  @override
+  String get orderStatusSplits => 'Order Status Splits';
+
+  @override
+  String get outOfStock => 'Out of Stock';
+
+  @override
+  String get lowStock => 'Low Stock';
+
+  @override
+  String get inStock => 'In Stock';
+
+  @override
+  String get pendingOrders => 'Pending Orders';
 }

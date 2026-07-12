@@ -3,6 +3,7 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:laptop_store/core/theme/design_system.dart';
 import 'package:laptop_store/features/admin_dashboard/presentation/cubit/admin_cubit.dart';
 import 'package:laptop_store/features/admin_dashboard/presentation/cubit/admin_state.dart';
+import 'package:laptop_store/l10n/app_localizations.dart';
 
 class AdminBannersPanel extends StatefulWidget {
   final AdminLoaded state;
@@ -38,20 +39,20 @@ class _AdminBannersPanelState extends State<AdminBannersPanel> {
       context: context,
       builder: (dialogCtx) {
         return AlertDialog(
-          title: const Text('Add Homepage Slider Banner'),
+          title: Text(AppLocalizations.of(context)!.addHomepageSliderBanner),
           content: SingleChildScrollView(
             child: Column(
               mainAxisSize: MainAxisSize.min,
               children: [
-                TextField(controller: _bannerTitleController, decoration: const InputDecoration(labelText: 'Title')),
-                TextField(controller: _bannerSubtitleController, decoration: const InputDecoration(labelText: 'Subtitle')),
-                TextField(controller: _bannerImageController, decoration: const InputDecoration(labelText: 'Image Link (Unsplash)')),
-                TextField(controller: _bannerTagController, decoration: const InputDecoration(labelText: 'Action Tag (e.g. Shop now)')),
+                TextField(controller: _bannerTitleController, decoration: InputDecoration(labelText: AppLocalizations.of(context)!.title)),
+                TextField(controller: _bannerSubtitleController, decoration: InputDecoration(labelText: AppLocalizations.of(context)!.subtitle)),
+                TextField(controller: _bannerImageController, decoration: InputDecoration(labelText: AppLocalizations.of(context)!.imageLinkUnsplash)),
+                TextField(controller: _bannerTagController, decoration: InputDecoration(labelText: AppLocalizations.of(context)!.actionTag)),
               ],
             ),
           ),
           actions: [
-            TextButton(onPressed: () => Navigator.pop(dialogCtx), child: const Text('Cancel')),
+            TextButton(onPressed: () => Navigator.pop(dialogCtx), child: Text(AppLocalizations.of(context)!.cancel)),
             ElevatedButton(
               onPressed: () {
                 if (_bannerTitleController.text.isNotEmpty) {
@@ -66,7 +67,7 @@ class _AdminBannersPanelState extends State<AdminBannersPanel> {
                   Navigator.pop(dialogCtx);
                 }
               },
-              child: const Text('Add Banner'),
+              child: Text(AppLocalizations.of(context)!.addBanner),
             ),
           ],
         );
@@ -86,11 +87,11 @@ class _AdminBannersPanelState extends State<AdminBannersPanel> {
           Row(
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
             children: [
-              const Text('Homepage Banners Manager', style: TextStyle(fontWeight: FontWeight.bold, fontSize: 24)),
+              Text(AppLocalizations.of(context)!.homepageBannersManager, style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 24)),
               ElevatedButton.icon(
                 onPressed: () => _showAddBannerDialog(context, isDark),
                 icon: const Icon(Icons.add, size: 16),
-                label: const Text('Add Slider Banner'),
+                label: Text(AppLocalizations.of(context)!.addSliderBanner),
               ),
             ],
           ),

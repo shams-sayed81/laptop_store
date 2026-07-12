@@ -5,6 +5,7 @@ import 'package:laptop_store/core/widgets/dashboard_chart.dart';
 import 'package:laptop_store/core/widgets/dashboard_kpi_card.dart';
 import 'package:laptop_store/features/admin_dashboard/presentation/cubit/admin_cubit.dart';
 import 'package:laptop_store/features/admin_dashboard/presentation/cubit/admin_state.dart';
+import 'package:laptop_store/l10n/app_localizations.dart';
 
 class AdminOverviewPanel extends StatefulWidget {
   final AdminLoaded state;
@@ -36,27 +37,27 @@ class _AdminOverviewPanelState extends State<AdminOverviewPanel> {
       context: context,
       builder: (dialogCtx) {
         return AlertDialog(
-          title: const Text('Send Broadcast Announcement'),
+          title: Text(AppLocalizations.of(context)!.sendBroadcastAnnouncement),
           content: StatefulBuilder(
             builder: (ctx, setState) {
               return Column(
                 mainAxisSize: MainAxisSize.min,
                 children: [
-                  TextField(controller: _announcementTitleController, decoration: const InputDecoration(labelText: 'Subject Title')),
+                  TextField(controller: _announcementTitleController, decoration: InputDecoration(labelText: AppLocalizations.of(context)!.subjectTitle)),
                   const SizedBox(height: 8),
-                  TextField(controller: _announcementMsgController, decoration: const InputDecoration(labelText: 'Message Body')),
+                  TextField(controller: _announcementMsgController, decoration: InputDecoration(labelText: AppLocalizations.of(context)!.messageBody)),
                   const SizedBox(height: 12),
                   Row(
                     mainAxisAlignment: MainAxisAlignment.spaceAround,
                     children: [
-                      const Text('Audience:'),
+                      Text(AppLocalizations.of(context)!.audience),
                       ChoiceChip(
-                        label: const Text('All Users'),
+                        label: Text(AppLocalizations.of(context)!.allUsers),
                         selected: _announcementAudience == 'all',
                         onSelected: (sel) => setState(() => _announcementAudience = 'all'),
                       ),
                       ChoiceChip(
-                        label: const Text('Sellers Only'),
+                        label: Text(AppLocalizations.of(context)!.sellersOnly),
                         selected: _announcementAudience == 'sellers',
                         onSelected: (sel) => setState(() => _announcementAudience = 'sellers'),
                       ),
@@ -67,7 +68,7 @@ class _AdminOverviewPanelState extends State<AdminOverviewPanel> {
             },
           ),
           actions: [
-            TextButton(onPressed: () => Navigator.pop(dialogCtx), child: const Text('Cancel')),
+            TextButton(onPressed: () => Navigator.pop(dialogCtx), child: Text(AppLocalizations.of(context)!.cancel)),
             ElevatedButton(
               onPressed: () {
                 if (_announcementTitleController.text.isNotEmpty) {
@@ -79,7 +80,7 @@ class _AdminOverviewPanelState extends State<AdminOverviewPanel> {
                   Navigator.pop(dialogCtx);
                 }
               },
-              child: const Text('Send Broadcast'),
+              child: Text(AppLocalizations.of(context)!.sendBroadcast),
             ),
           ],
         );
@@ -105,9 +106,9 @@ class _AdminOverviewPanelState extends State<AdminOverviewPanel> {
                 Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    const Text('Platform Statistics', style: TextStyle(fontWeight: FontWeight.bold, fontSize: 24)),
+                    Text(AppLocalizations.of(context)!.platformStatistics, style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 24)),
                     Text(
-                      'Real-time overview of the VoltLuxe marketplace ecosystem.',
+                      AppLocalizations.of(context)!.platformStatisticsSub,
                       style: TextStyle(color: isDark ? DesignSystem.darkTextSecondary : DesignSystem.lightTextSecondary),
                     ),
                   ],
@@ -115,7 +116,7 @@ class _AdminOverviewPanelState extends State<AdminOverviewPanel> {
                 ElevatedButton.icon(
                   onPressed: () => _showAnnouncementDialog(context, isDark),
                   icon: const Icon(Icons.campaign_rounded, size: 18),
-                  label: const Text('Send Broadcast Announcement'),
+                  label: Text(AppLocalizations.of(context)!.sendBroadcastAnnouncement),
                   style: ElevatedButton.styleFrom(
                     backgroundColor: accentColor,
                     foregroundColor: Colors.white,
@@ -136,76 +137,76 @@ class _AdminOverviewPanelState extends State<AdminOverviewPanel> {
               childAspectRatio: 1.3,
               children: [
                 DashboardKpiCard(
-                  title: 'Total Revenue',
+                  title: AppLocalizations.of(context)!.totalRevenue,
                   value: '\$${widget.state.totalRevenue.toStringAsFixed(2)}',
                   icon: Icons.monetization_on_outlined,
                   color: DesignSystem.success,
                   trend: '+18.4%',
                 ),
                 DashboardKpiCard(
-                  title: 'Monthly Revenue',
+                  title: AppLocalizations.of(context)!.monthlyRevenue,
                   value: '\$${widget.state.monthlyRevenue.toStringAsFixed(2)}',
                   icon: Icons.calendar_month_outlined,
                   color: DesignSystem.success,
                   trend: '+12.5%',
                 ),
                 DashboardKpiCard(
-                  title: 'Today\'s Sales',
+                  title: AppLocalizations.of(context)!.todaySales,
                   value: '\$${widget.state.todaySales.toStringAsFixed(2)}',
                   icon: Icons.trending_up_rounded,
                   color: accentColor,
                   trend: '+8.1%',
                 ),
                 DashboardKpiCard(
-                  title: 'Total Orders',
+                  title: AppLocalizations.of(context)!.totalOrders,
                   value: '${widget.state.totalOrdersCount}',
                   icon: Icons.shopping_cart_checkout_outlined,
                   color: accentColor,
                 ),
                 DashboardKpiCard(
-                  title: 'Pending Orders',
+                  title: AppLocalizations.of(context)!.pendingOrders,
                   value: '${widget.state.pendingOrdersCount}',
                   icon: Icons.hourglass_empty_rounded,
                   color: DesignSystem.warning,
                 ),
                 DashboardKpiCard(
-                  title: 'Completed Orders',
+                  title: AppLocalizations.of(context)!.completedOrders,
                   value: '${widget.state.completedOrdersCount}',
                   icon: Icons.done_all_rounded,
                   color: DesignSystem.success,
                 ),
                 DashboardKpiCard(
-                  title: 'Cancelled Orders',
+                  title: AppLocalizations.of(context)!.cancelledOrders,
                   value: '${widget.state.cancelledOrdersCount}',
                   icon: Icons.cancel_outlined,
                   color: DesignSystem.error,
                 ),
                 DashboardKpiCard(
-                  title: 'Active Customers',
+                  title: AppLocalizations.of(context)!.activeCustomers,
                   value: '${widget.state.activeCustomersCount}',
                   icon: Icons.people_outline_rounded,
                   color: Colors.blueAccent,
                 ),
                 DashboardKpiCard(
-                  title: 'Active Sellers',
+                  title: AppLocalizations.of(context)!.activeSellers,
                   value: '${widget.state.activeSellersCount}',
                   icon: Icons.storefront_outlined,
                   color: Colors.purpleAccent,
                 ),
                 DashboardKpiCard(
-                  title: 'Pending Seller Request',
+                  title: AppLocalizations.of(context)!.pendingRequest,
                   value: '${widget.state.pendingSellersCount}',
                   icon: Icons.rate_review_outlined,
                   color: DesignSystem.warning,
                 ),
                 DashboardKpiCard(
-                  title: 'Total Products Catalog',
+                  title: AppLocalizations.of(context)!.totalProductsCatalog,
                   value: '${widget.state.totalProductsCount}',
                   icon: Icons.computer_rounded,
                   color: Colors.teal,
                 ),
                 DashboardKpiCard(
-                  title: 'Out of Stock Products',
+                  title: AppLocalizations.of(context)!.outOfStockProducts,
                   value: '${widget.state.outOfStockProductsCount}',
                   icon: Icons.error_outline_rounded,
                   color: DesignSystem.error,
@@ -220,7 +221,7 @@ class _AdminOverviewPanelState extends State<AdminOverviewPanel> {
                 Expanded(
                   flex: 2,
                   child: DashboardChart(
-                    title: 'Revenue Analytics Trend',
+                    title: AppLocalizations.of(context)!.revenueAnalyticsTrend,
                     type: DashboardChartType.line,
                     valuePrefix: '\$',
                     primaryColor: accentColor,
@@ -239,7 +240,7 @@ class _AdminOverviewPanelState extends State<AdminOverviewPanel> {
                 Expanded(
                   flex: 1,
                   child: DashboardChart(
-                    title: 'Top Laptops Sales Share',
+                    title: AppLocalizations.of(context)!.topLaptopsSalesShare,
                     type: DashboardChartType.pie,
                     primaryColor: accentColor,
                     items: [

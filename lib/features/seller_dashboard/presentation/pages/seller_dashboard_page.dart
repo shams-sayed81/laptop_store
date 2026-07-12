@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import '../../../../core/di/injection.dart';
 import '../../../../core/widgets/custom_scaffold.dart';
+import '../../../../l10n/app_localizations.dart';
 import '../cubit/seller_cubit.dart';
 import '../cubit/seller_state.dart';
 import '../widgets/seller_mobile_view.dart';
@@ -28,7 +29,7 @@ class SellerDashboardPage extends StatelessWidget {
             } else if (state is SellerError) {
               return Scaffold(
                 body: Center(
-                  child: Text('Error: ${state.message}'),
+                  child: Text(AppLocalizations.of(context)!.errorMsg(state.message)),
                 ),
               );
             } else if (state is SellerLoaded) {

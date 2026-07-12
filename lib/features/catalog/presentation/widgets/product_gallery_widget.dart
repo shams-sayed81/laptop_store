@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import '../../../../core/theme/design_system.dart';
 import '../../../../core/widgets/glow_container.dart';
+import '../../../../l10n/app_localizations.dart';
 import '../../domain/entities/description_block.dart';
 
 class ProductGalleryWidget extends StatefulWidget {
@@ -179,8 +180,8 @@ class _ProductGalleryWidgetState extends State<ProductGalleryWidget> {
                 else
                   Container(
                     color: isDark ? DesignSystem.darkSurface : Colors.grey.shade100,
-                    child: const Center(
-                      child: Text('No images found in this category'),
+                    child: Center(
+                      child: Text(AppLocalizations.of(context)!.noImagesInCategory),
                     ),
                   ),
                 

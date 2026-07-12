@@ -3,6 +3,7 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:laptop_store/core/theme/design_system.dart';
 import 'package:laptop_store/features/admin_dashboard/presentation/cubit/admin_cubit.dart';
 import 'package:laptop_store/features/admin_dashboard/presentation/cubit/admin_state.dart';
+import 'package:laptop_store/l10n/app_localizations.dart';
 
 class AdminSellersPanel extends StatelessWidget {
   final AdminLoaded state;
@@ -20,21 +21,21 @@ class AdminSellersPanel extends StatelessWidget {
       context: context,
       builder: (dialogCtx) {
         return AlertDialog(
-          title: const Text('Register New Seller Store'),
+          title: Text(AppLocalizations.of(context)!.registerNewSellerStore),
           content: SingleChildScrollView(
             child: Column(
               mainAxisSize: MainAxisSize.min,
               children: [
-                TextField(controller: nameCtrl, decoration: const InputDecoration(labelText: 'Store Name')),
-                TextField(controller: descCtrl, decoration: const InputDecoration(labelText: 'Description')),
-                TextField(controller: locCtrl, decoration: const InputDecoration(labelText: 'Location')),
-                TextField(controller: emailCtrl, decoration: const InputDecoration(labelText: 'Email')),
-                TextField(controller: phoneCtrl, decoration: const InputDecoration(labelText: 'Phone')),
+                TextField(controller: nameCtrl, decoration: InputDecoration(labelText: AppLocalizations.of(context)!.storeName)),
+                TextField(controller: descCtrl, decoration: InputDecoration(labelText: AppLocalizations.of(context)!.description)),
+                TextField(controller: locCtrl, decoration: InputDecoration(labelText: AppLocalizations.of(context)!.location)),
+                TextField(controller: emailCtrl, decoration: InputDecoration(labelText: AppLocalizations.of(context)!.email)),
+                TextField(controller: phoneCtrl, decoration: InputDecoration(labelText: AppLocalizations.of(context)!.phone)),
               ],
             ),
           ),
           actions: [
-            TextButton(onPressed: () => Navigator.pop(dialogCtx), child: const Text('Cancel')),
+            TextButton(onPressed: () => Navigator.pop(dialogCtx), child: Text(AppLocalizations.of(context)!.cancel)),
             ElevatedButton(
               onPressed: () {
                 if (nameCtrl.text.isNotEmpty) {
@@ -49,7 +50,7 @@ class AdminSellersPanel extends StatelessWidget {
                   Navigator.pop(dialogCtx);
                 }
               },
-              child: const Text('Add Store'),
+              child: Text(AppLocalizations.of(context)!.addStore),
             ),
           ],
         );
@@ -67,12 +68,12 @@ class AdminSellersPanel extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          const Text('Seller Management', style: TextStyle(fontWeight: FontWeight.bold, fontSize: 24)),
+          Text(AppLocalizations.of(context)!.sellerManagement, style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 24)),
           const SizedBox(height: 20),
           
           // Pending Seller Requests table
           if (state.sellerRequests.isNotEmpty) ...[
-            const Text('Pending Registration Requests', style: TextStyle(fontWeight: FontWeight.bold, fontSize: 16, color: DesignSystem.warning)),
+            Text(AppLocalizations.of(context)!.pendingRegistrationRequests, style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 16, color: DesignSystem.warning)),
             const SizedBox(height: 10),
             Table(
               border: TableBorder.all(color: isDark ? DesignSystem.darkBorder : DesignSystem.lightBorder, width: 1, borderRadius: BorderRadius.circular(8)),
@@ -86,12 +87,12 @@ class AdminSellersPanel extends StatelessWidget {
               children: [
                 TableRow(
                   decoration: BoxDecoration(color: isDark ? DesignSystem.darkCard : Colors.grey.shade200),
-                  children: const [
-                    TableCell(child: Padding(padding: EdgeInsets.all(12), child: Text('Store Name', style: TextStyle(fontWeight: FontWeight.bold)))),
-                    TableCell(child: Padding(padding: EdgeInsets.all(12), child: Text('Description', style: TextStyle(fontWeight: FontWeight.bold)))),
-                    TableCell(child: Padding(padding: EdgeInsets.all(12), child: Text('Email', style: TextStyle(fontWeight: FontWeight.bold)))),
-                    TableCell(child: Padding(padding: EdgeInsets.all(12), child: Text('Location', style: TextStyle(fontWeight: FontWeight.bold)))),
-                    TableCell(child: Padding(padding: EdgeInsets.all(12), child: Text('Actions', style: TextStyle(fontWeight: FontWeight.bold)))),
+                  children: [
+                    TableCell(child: Padding(padding: const EdgeInsets.all(12), child: Text(AppLocalizations.of(context)!.storeName, style: const TextStyle(fontWeight: FontWeight.bold)))),
+                    TableCell(child: Padding(padding: const EdgeInsets.all(12), child: Text(AppLocalizations.of(context)!.description, style: const TextStyle(fontWeight: FontWeight.bold)))),
+                    TableCell(child: Padding(padding: const EdgeInsets.all(12), child: Text(AppLocalizations.of(context)!.email, style: const TextStyle(fontWeight: FontWeight.bold)))),
+                    TableCell(child: Padding(padding: const EdgeInsets.all(12), child: Text(AppLocalizations.of(context)!.location, style: const TextStyle(fontWeight: FontWeight.bold)))),
+                    TableCell(child: Padding(padding: const EdgeInsets.all(12), child: Text(AppLocalizations.of(context)!.actionsCol, style: const TextStyle(fontWeight: FontWeight.bold)))),
                   ],
                 ),
                 ...state.sellerRequests.map((req) {
@@ -130,11 +131,11 @@ class AdminSellersPanel extends StatelessWidget {
           Row(
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
             children: [
-              const Text('Active Sellers & Storefronts', style: TextStyle(fontWeight: FontWeight.bold, fontSize: 16)),
+              Text(AppLocalizations.of(context)!.activeSellersAndStorefronts, style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 16)),
               ElevatedButton.icon(
                 onPressed: () => _showAddSellerDialog(context, isDark),
                 icon: const Icon(Icons.add, size: 16),
-                label: const Text('Add New Seller'),
+                label: Text(AppLocalizations.of(context)!.addNewSeller),
               ),
             ],
           ),
@@ -165,14 +166,14 @@ class AdminSellersPanel extends StatelessWidget {
                               storeId.toUpperCase().replaceAll('_', ' '),
                               style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 16),
                             ),
-                            const Text('Status: Active Seller | Verified Marketplace Store'),
+                            Text(AppLocalizations.of(context)!.statusActiveSeller),
                           ],
                         ),
                       ),
                       TextButton.icon(
                         onPressed: () => context.read<AdminCubit>().suspendSeller(storeId),
                         icon: const Icon(Icons.block, color: DesignSystem.error, size: 16),
-                        label: const Text('Suspend Store', style: TextStyle(color: DesignSystem.error)),
+                        label: Text(AppLocalizations.of(context)!.suspendStore, style: const TextStyle(color: DesignSystem.error)),
                       ),
                     ],
                   ),

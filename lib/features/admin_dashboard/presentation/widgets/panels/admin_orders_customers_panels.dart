@@ -3,6 +3,7 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:laptop_store/core/theme/design_system.dart';
 import 'package:laptop_store/features/admin_dashboard/presentation/cubit/admin_cubit.dart';
 import 'package:laptop_store/features/admin_dashboard/presentation/cubit/admin_state.dart';
+import 'package:laptop_store/l10n/app_localizations.dart';
 
 class AdminOrdersPanel extends StatelessWidget {
   final AdminLoaded state;
@@ -18,7 +19,7 @@ class AdminOrdersPanel extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          const Text('Order Management Console', style: TextStyle(fontWeight: FontWeight.bold, fontSize: 24)),
+          Text(AppLocalizations.of(context)!.orderManagementConsole, style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 24)),
           const SizedBox(height: 20),
           Table(
             border: TableBorder.all(color: isDark ? DesignSystem.darkBorder : DesignSystem.lightBorder, width: 1, borderRadius: BorderRadius.circular(8)),
@@ -33,13 +34,13 @@ class AdminOrdersPanel extends StatelessWidget {
             children: [
               TableRow(
                 decoration: BoxDecoration(color: isDark ? DesignSystem.darkCard : Colors.grey.shade200),
-                children: const [
-                  TableCell(child: Padding(padding: EdgeInsets.all(12), child: Text('Order ID', style: TextStyle(fontWeight: FontWeight.bold)))),
-                  TableCell(child: Padding(padding: EdgeInsets.all(12), child: Text('Date', style: TextStyle(fontWeight: FontWeight.bold)))),
-                  TableCell(child: Padding(padding: EdgeInsets.all(12), child: Text('Payment', style: TextStyle(fontWeight: FontWeight.bold)))),
-                  TableCell(child: Padding(padding: EdgeInsets.all(12), child: Text('Total', style: TextStyle(fontWeight: FontWeight.bold)))),
-                  TableCell(child: Padding(padding: EdgeInsets.all(12), child: Text('Status', style: TextStyle(fontWeight: FontWeight.bold)))),
-                  TableCell(child: Padding(padding: EdgeInsets.all(12), child: Text('Change Status', style: TextStyle(fontWeight: FontWeight.bold)))),
+                children: [
+                  TableCell(child: Padding(padding: const EdgeInsets.all(12), child: Text(AppLocalizations.of(context)!.orderIdCol, style: const TextStyle(fontWeight: FontWeight.bold)))),
+                  TableCell(child: Padding(padding: const EdgeInsets.all(12), child: Text(AppLocalizations.of(context)!.dateCol, style: const TextStyle(fontWeight: FontWeight.bold)))),
+                  TableCell(child: Padding(padding: const EdgeInsets.all(12), child: Text(AppLocalizations.of(context)!.paymentCol, style: const TextStyle(fontWeight: FontWeight.bold)))),
+                  TableCell(child: Padding(padding: const EdgeInsets.all(12), child: Text(AppLocalizations.of(context)!.totalCol, style: const TextStyle(fontWeight: FontWeight.bold)))),
+                  TableCell(child: Padding(padding: const EdgeInsets.all(12), child: Text(AppLocalizations.of(context)!.statusCol, style: const TextStyle(fontWeight: FontWeight.bold)))),
+                  TableCell(child: Padding(padding: const EdgeInsets.all(12), child: Text(AppLocalizations.of(context)!.changeStatusCol, style: const TextStyle(fontWeight: FontWeight.bold)))),
                 ],
               ),
               ...state.orders.map((order) {
@@ -53,7 +54,15 @@ class AdminOrdersPanel extends StatelessWidget {
                       child: Padding(
                         padding: const EdgeInsets.all(12),
                         child: Text(
-                          order.status,
+                          order.status == 'Pending'
+                              ? AppLocalizations.of(context)!.setPending
+                              : (order.status == 'Dispatched'
+                                  ? AppLocalizations.of(context)!.setDispatched
+                                  : (order.status == 'Delivered'
+                                      ? AppLocalizations.of(context)!.setDelivered
+                                      : (order.status == 'Cancelled'
+                                          ? AppLocalizations.of(context)!.cancelOrder
+                                          : order.status))),
                           style: TextStyle(
                             fontWeight: FontWeight.bold,
                             color: order.status == 'Delivered'
@@ -74,11 +83,11 @@ class AdminOrdersPanel extends StatelessWidget {
                               context.read<AdminCubit>().updateOrderStatus(order.id, val);
                             }
                           },
-                          items: const [
-                            DropdownMenuItem(value: 'Pending', child: Text('Pending')),
-                            DropdownMenuItem(value: 'Dispatched', child: Text('Dispatched')),
-                            DropdownMenuItem(value: 'Delivered', child: Text('Delivered')),
-                            DropdownMenuItem(value: 'Cancelled', child: Text('Cancelled')),
+                          items: [
+                            DropdownMenuItem(value: 'Pending', child: Text(AppLocalizations.of(context)!.setPending)),
+                            DropdownMenuItem(value: 'Dispatched', child: Text(AppLocalizations.of(context)!.setDispatched)),
+                            DropdownMenuItem(value: 'Delivered', child: Text(AppLocalizations.of(context)!.setDelivered)),
+                            DropdownMenuItem(value: 'Cancelled', child: Text(AppLocalizations.of(context)!.cancelOrder)),
                           ],
                         ),
                       ),
@@ -108,7 +117,7 @@ class AdminCustomersPanel extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          const Text('Customer Accounts List', style: TextStyle(fontWeight: FontWeight.bold, fontSize: 24)),
+          Text(AppLocalizations.of(context)!.customerAccountsList, style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 24)),
           const SizedBox(height: 20),
           Table(
             border: TableBorder.all(color: isDark ? DesignSystem.darkBorder : DesignSystem.lightBorder, width: 1, borderRadius: BorderRadius.circular(8)),
@@ -123,13 +132,13 @@ class AdminCustomersPanel extends StatelessWidget {
             children: [
               TableRow(
                 decoration: BoxDecoration(color: isDark ? DesignSystem.darkCard : Colors.grey.shade200),
-                children: const [
-                  TableCell(child: Padding(padding: EdgeInsets.all(12), child: Text('Avatar', style: TextStyle(fontWeight: FontWeight.bold)))),
-                  TableCell(child: Padding(padding: EdgeInsets.all(12), child: Text('Full Name', style: TextStyle(fontWeight: FontWeight.bold)))),
-                  TableCell(child: Padding(padding: EdgeInsets.all(12), child: Text('Email Address', style: TextStyle(fontWeight: FontWeight.bold)))),
-                  TableCell(child: Padding(padding: EdgeInsets.all(12), child: Text('Phone', style: TextStyle(fontWeight: FontWeight.bold)))),
-                  TableCell(child: Padding(padding: EdgeInsets.all(12), child: Text('Status', style: TextStyle(fontWeight: FontWeight.bold)))),
-                  TableCell(child: Padding(padding: EdgeInsets.all(12), child: Text('Actions', style: TextStyle(fontWeight: FontWeight.bold)))),
+                children: [
+                  TableCell(child: Padding(padding: const EdgeInsets.all(12), child: Text(AppLocalizations.of(context)!.avatarCol, style: const TextStyle(fontWeight: FontWeight.bold)))),
+                  TableCell(child: Padding(padding: const EdgeInsets.all(12), child: Text(AppLocalizations.of(context)!.fullNameCol, style: const TextStyle(fontWeight: FontWeight.bold)))),
+                  TableCell(child: Padding(padding: const EdgeInsets.all(12), child: Text(AppLocalizations.of(context)!.emailAddressCol, style: const TextStyle(fontWeight: FontWeight.bold)))),
+                  TableCell(child: Padding(padding: const EdgeInsets.all(12), child: Text(AppLocalizations.of(context)!.phoneCol, style: const TextStyle(fontWeight: FontWeight.bold)))),
+                  TableCell(child: Padding(padding: const EdgeInsets.all(12), child: Text(AppLocalizations.of(context)!.statusCol, style: const TextStyle(fontWeight: FontWeight.bold)))),
+                  TableCell(child: Padding(padding: const EdgeInsets.all(12), child: Text(AppLocalizations.of(context)!.actionsCol, style: const TextStyle(fontWeight: FontWeight.bold)))),
                 ],
               ),
               ...state.customers.map((c) {
@@ -149,7 +158,7 @@ class AdminCustomersPanel extends StatelessWidget {
                       child: Padding(
                         padding: const EdgeInsets.all(12),
                         child: Text(
-                          c['status'],
+                          isBlocked ? AppLocalizations.of(context)!.blocked : AppLocalizations.of(context)!.active,
                           style: TextStyle(
                             fontWeight: FontWeight.bold,
                             color: isBlocked ? DesignSystem.error : DesignSystem.success,
@@ -167,7 +176,7 @@ class AdminCustomersPanel extends StatelessWidget {
                             foregroundColor: Colors.white,
                             padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
                           ),
-                          child: Text(isBlocked ? 'Activate' : 'Block'),
+                          child: Text(isBlocked ? AppLocalizations.of(context)!.activate : AppLocalizations.of(context)!.block),
                         ),
                       ),
                     ),

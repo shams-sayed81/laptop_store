@@ -5,6 +5,7 @@ import '../../../../core/theme/design_system.dart';
 import '../../../../core/widgets/custom_app_bar.dart';
 import '../../../../core/widgets/dashboard_kpi_card.dart';
 import '../../../../features/orders/domain/entities/order.dart';
+import '../../../../l10n/app_localizations.dart';
 import '../cubit/admin_cubit.dart';
 import '../cubit/admin_state.dart';
 
@@ -18,9 +19,9 @@ class AdminMobileView extends StatelessWidget {
     final theme = Theme.of(context);
     final isDark = theme.brightness == Brightness.dark;
 
-    return const Scaffold(
+    return Scaffold(
       appBar: CustomAppBar(
-        titleText: 'Admin Dashboard',
+        titleText: AppLocalizations.of(context)!.adminDashboard,
         showBackButton: false,
       ),
       body: ListView(
@@ -28,7 +29,7 @@ class AdminMobileView extends StatelessWidget {
         children: [
           // Platform Overview Title
           Text(
-            'Platform Overview',
+            AppLocalizations.of(context)!.platformOverview,
             style: theme.textTheme.titleMedium?.copyWith(
               fontWeight: FontWeight.bold,
               color: isDark ? DesignSystem.darkTextPrimary : DesignSystem.lightTextPrimary,
@@ -46,13 +47,13 @@ class AdminMobileView extends StatelessWidget {
             childAspectRatio: 1.45,
             children: [
               DashboardKpiCard(
-                title: "Today's Revenue",
+                title: AppLocalizations.of(context)!.todayRevenue,
                 value: '\$${state.todaySales.toStringAsFixed(0)}',
                 icon: Icons.attach_money_rounded,
                 color: DesignSystem.success,
               ),
               DashboardKpiCard(
-                title: "Today's Orders",
+                title: AppLocalizations.of(context)!.todayOrders,
                 value: '${state.orders.where((o) {
                   final now = DateTime.now();
                   return o.createdAt.year == now.year && o.createdAt.month == now.month && o.createdAt.day == now.day;
@@ -61,13 +62,13 @@ class AdminMobileView extends StatelessWidget {
                 color: isDark ? DesignSystem.darkPrimary : DesignSystem.lightAccent,
               ),
               DashboardKpiCard(
-                title: 'Pending Orders',
+                title: AppLocalizations.of(context)!.pendingOrders,
                 value: '${state.pendingOrdersCount}',
                 icon: Icons.hourglass_empty_rounded,
                 color: DesignSystem.warning,
               ),
               DashboardKpiCard(
-                title: 'Pending Request',
+                title: AppLocalizations.of(context)!.pendingRequest,
                 value: '${state.pendingSellersCount}',
                 icon: Icons.store_mall_directory_outlined,
                 color: isDark ? DesignSystem.darkSecondary : Colors.deepOrange,
@@ -82,7 +83,7 @@ class AdminMobileView extends StatelessWidget {
               mainAxisAlignment: MainAxisAlignment.spaceBetween,
               children: [
                 Text(
-                  'Pending Sellers (${state.sellerRequests.length})',
+                  AppLocalizations.of(context)!.pendingSellers(state.sellerRequests.length),
                   style: theme.textTheme.titleMedium?.copyWith(
                     fontWeight: FontWeight.bold,
                     color: isDark ? DesignSystem.darkTextPrimary : DesignSystem.lightTextPrimary,
@@ -97,7 +98,7 @@ class AdminMobileView extends StatelessWidget {
 
           // Quick Actions
           Text(
-            'Quick Management Actions',
+            AppLocalizations.of(context)!.quickManagementActions,
             style: theme.textTheme.titleMedium?.copyWith(
               fontWeight: FontWeight.bold,
               color: isDark ? DesignSystem.darkTextPrimary : DesignSystem.lightTextPrimary,
@@ -109,7 +110,7 @@ class AdminMobileView extends StatelessWidget {
 
           // Recent Activities
           Text(
-            'Recent Activities',
+            AppLocalizations.of(context)!.recentActivities,
             style: theme.textTheme.titleMedium?.copyWith(
               fontWeight: FontWeight.bold,
               color: isDark ? DesignSystem.darkTextPrimary : DesignSystem.lightTextPrimary,
@@ -174,7 +175,7 @@ class AdminMobileView extends StatelessWidget {
                 TextButton(
                   onPressed: () => context.read<AdminCubit>().rejectSeller(req['id']),
                   style: TextButton.styleFrom(foregroundColor: DesignSystem.error),
-                  child: const Text('Reject'),
+                  child: Text(AppLocalizations.of(context)!.reject),
                 ),
                 const SizedBox(width: 8),
                 ElevatedButton(
@@ -184,7 +185,7 @@ class AdminMobileView extends StatelessWidget {
                     foregroundColor: Colors.white,
                     padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
                   ),
-                  child: const Text('Approve'),
+                  child: Text(AppLocalizations.of(context)!.approve),
                 ),
               ],
             ),
@@ -205,14 +206,14 @@ class AdminMobileView extends StatelessWidget {
         children: [
           ListTile(
             leading: const Icon(Icons.shopping_bag_outlined, color: DesignSystem.success),
-            title: const Text('View All Orders', style: TextStyle(fontSize: 14, fontWeight: FontWeight.w500)),
+            title: Text(AppLocalizations.of(context)!.viewAllOrders, style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w500)),
             trailing: const Icon(Icons.chevron_right_rounded),
             onTap: () => _showOrdersModal(context, isDark),
           ),
           Divider(height: 1, color: isDark ? DesignSystem.darkBorder : DesignSystem.lightBorder),
           ListTile(
             leading: const Icon(Icons.storefront_outlined, color: DesignSystem.warning),
-            title: const Text('Manage Active Sellers', style: TextStyle(fontSize: 14, fontWeight: FontWeight.w500)),
+            title: Text(AppLocalizations.of(context)!.manageActiveSellers, style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w500)),
             trailing: const Icon(Icons.chevron_right_rounded),
             onTap: () => _showSellersModal(context, isDark),
           ),
@@ -223,9 +224,9 @@ class AdminMobileView extends StatelessWidget {
 
   Widget _buildActivitiesList(List<Map<String, dynamic>> activities, bool isDark, ThemeData theme) {
     if (activities.isEmpty) {
-      return const Padding(
-        padding: EdgeInsets.symmetric(vertical: 20.0),
-        child: Center(child: Text('No recent activities')),
+      return Padding(
+        padding: const EdgeInsets.symmetric(vertical: 20.0),
+        child: Center(child: Text(AppLocalizations.of(context)!.noRecentActivities)),
       );
     }
 
@@ -306,9 +307,9 @@ class AdminMobileView extends StatelessWidget {
                     ),
                   ),
                   const SizedBox(height: 16),
-                  const Text(
-                    'Order Management',
-                    style: TextStyle(fontWeight: FontWeight.bold, fontSize: 18),
+                  Text(
+                    AppLocalizations.of(context)!.orderManagement,
+                    style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 18),
                   ),
                   const SizedBox(height: 16),
                   Expanded(
@@ -339,7 +340,7 @@ class AdminMobileView extends StatelessWidget {
           style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 14),
         ),
         subtitle: Text(
-          'Total: \$${order.total.toStringAsFixed(2)} | Status: ${order.status}',
+          AppLocalizations.of(context)!.orderStatusTile('\$${order.total.toStringAsFixed(2)}', order.status),
           style: TextStyle(
             fontSize: 12,
             color: isDark ? DesignSystem.darkTextSecondary : DesignSystem.lightTextSecondary,
@@ -349,14 +350,14 @@ class AdminMobileView extends StatelessWidget {
           onSelected: (status) {
             context.read<AdminCubit>().updateOrderStatus(order.id, status);
             ScaffoldMessenger.of(context).showSnackBar(
-              SnackBar(content: Text('Order ${order.id} status updated to $status')),
+              SnackBar(content: Text(AppLocalizations.of(context)!.orderStatusUpdated(order.id, status))),
             );
           },
           itemBuilder: (ctx) => [
-            const PopupMenuItem(value: 'Pending', child: Text('Set Pending')),
-            const PopupMenuItem(value: 'Dispatched', child: Text('Set Dispatched')),
-            const PopupMenuItem(value: 'Delivered', child: Text('Set Delivered')),
-            const PopupMenuItem(value: 'Cancelled', child: Text('Cancel Order')),
+            PopupMenuItem(value: 'Pending', child: Text(AppLocalizations.of(context)!.setPending)),
+            PopupMenuItem(value: 'Dispatched', child: Text(AppLocalizations.of(context)!.setDispatched)),
+            PopupMenuItem(value: 'Delivered', child: Text(AppLocalizations.of(context)!.setDelivered)),
+            PopupMenuItem(value: 'Cancelled', child: Text(AppLocalizations.of(context)!.cancelOrder)),
           ],
         ),
       ),
@@ -390,9 +391,9 @@ class AdminMobileView extends StatelessWidget {
                     ),
                   ),
                   const SizedBox(height: 16),
-                  const Text(
-                    'Active Sellers',
-                    style: TextStyle(fontWeight: FontWeight.bold, fontSize: 18),
+                  Text(
+                    AppLocalizations.of(context)!.activeSellers,
+                    style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 18),
                   ),
                   const SizedBox(height: 16),
                   Expanded(
@@ -415,17 +416,17 @@ class AdminMobileView extends StatelessWidget {
                               storeId.toUpperCase().replaceAll('_', ' '),
                               style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 14),
                             ),
-                            subtitle: const Text('Status: Active'),
+                            subtitle: Text(AppLocalizations.of(context)!.statusActive),
                             trailing: TextButton(
                               onPressed: () {
                                 context.read<AdminCubit>().suspendSeller(storeId);
                                 Navigator.pop(ctx);
                                 ScaffoldMessenger.of(context).showSnackBar(
-                                  SnackBar(content: Text('Seller suspended: $storeId')),
+                                  SnackBar(content: Text(AppLocalizations.of(context)!.sellerSuspended(storeId))),
                                 );
                               },
                               style: TextButton.styleFrom(foregroundColor: DesignSystem.error),
-                              child: const Text('Suspend'),
+                              child: Text(AppLocalizations.of(context)!.suspend),
                             ),
                           ),
                         );

@@ -6,6 +6,7 @@ import '../../../../core/widgets/dashboard_kpi_card.dart';
 import '../../../../features/catalog/domain/entities/laptop.dart';
 import '../../../../features/orders/domain/entities/order.dart';
 import '../../../../features/authentication/presentation/cubit/auth_cubit.dart';
+import '../../../../l10n/app_localizations.dart';
 import '../cubit/seller_cubit.dart';
 import '../cubit/seller_state.dart';
 
@@ -59,12 +60,12 @@ class _SellerWebViewState extends State<SellerWebView> {
     final borderColor = isDark ? DesignSystem.darkBorder : DesignSystem.lightBorder;
 
     final tabs = [
-      {'label': 'Store Overview', 'icon': Icons.dashboard_outlined},
-      {'label': 'My Inventory Catalog', 'icon': Icons.inventory_2_outlined},
-      {'label': 'Orders & Invoices', 'icon': Icons.shopping_basket_outlined},
-      {'label': 'Reviews Feed', 'icon': Icons.rate_review_outlined},
-      {'label': 'Promotions Manager', 'icon': Icons.local_offer_outlined},
-      {'label': 'Store Settings', 'icon': Icons.storefront_outlined},
+      {'label': AppLocalizations.of(context)!.storeOverview, 'icon': Icons.dashboard_outlined},
+      {'label': AppLocalizations.of(context)!.myInventoryCatalog, 'icon': Icons.inventory_2_outlined},
+      {'label': AppLocalizations.of(context)!.ordersAndInvoices, 'icon': Icons.shopping_basket_outlined},
+      {'label': AppLocalizations.of(context)!.reviewsFeed, 'icon': Icons.rate_review_outlined},
+      {'label': AppLocalizations.of(context)!.promotionsManager, 'icon': Icons.local_offer_outlined},
+      {'label': AppLocalizations.of(context)!.storeSettingsTab, 'icon': Icons.storefront_outlined},
     ];
 
     return Scaffold(
@@ -99,7 +100,7 @@ class _SellerWebViewState extends State<SellerWebView> {
                               overflow: TextOverflow.ellipsis,
                             ),
                             Text(
-                              'Verified Store',
+                              AppLocalizations.of(context)!.verifiedStore,
                               style: TextStyle(
                                 fontSize: 11,
                                 color: isDark ? DesignSystem.darkPrimary : DesignSystem.lightAccent,
@@ -164,7 +165,7 @@ class _SellerWebViewState extends State<SellerWebView> {
                 Divider(height: 1, color: borderColor),
                 ListTile(
                   leading: const Icon(Icons.logout_rounded, color: DesignSystem.error),
-                  title: const Text('Logout', style: TextStyle(fontSize: 13, fontWeight: FontWeight.bold, color: DesignSystem.error)),
+                  title: Text(AppLocalizations.of(context)!.logout, style: const TextStyle(fontSize: 13, fontWeight: FontWeight.bold, color: DesignSystem.error)),
                   onTap: () => context.read<AuthCubit>().logout(),
                 ),
                 const SizedBox(height: 16),
@@ -200,7 +201,7 @@ class _SellerWebViewState extends State<SellerWebView> {
       case 5:
         return _buildSettingsPanel(isDark, theme);
       default:
-        return const Center(child: Text('Panel implementation coming soon.'));
+        return Center(child: Text(AppLocalizations.of(context)!.panelComingSoon));
     }
   }
 
@@ -220,9 +221,9 @@ class _SellerWebViewState extends State<SellerWebView> {
                 Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    Text('${widget.state.storeName} Analytics', style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 24)),
+                    Text(AppLocalizations.of(context)!.storeAnalytics(widget.state.storeName), style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 24)),
                     Text(
-                      'Monitor store sales volumes, customer ratings, and inventory warning levels.',
+                      AppLocalizations.of(context)!.monitorStoreStatsSub,
                       style: TextStyle(color: isDark ? DesignSystem.darkTextSecondary : DesignSystem.lightTextSecondary),
                     ),
                   ],
@@ -248,32 +249,32 @@ class _SellerWebViewState extends State<SellerWebView> {
               childAspectRatio: 1.3,
               children: [
                 DashboardKpiCard(
-                  title: "Today's Revenue",
+                  title: AppLocalizations.of(context)!.todayRevenue,
                   value: '\$${widget.state.todayRevenue.toStringAsFixed(2)}',
                   icon: Icons.monetization_on_outlined,
                   color: DesignSystem.success,
                   trend: '+22%',
                 ),
                 DashboardKpiCard(
-                  title: 'Total Sales Volume',
+                  title: AppLocalizations.of(context)!.totalSalesRevenue,
                   value: '\$${widget.state.totalRevenue.toStringAsFixed(2)}',
                   icon: Icons.calendar_month_outlined,
                   color: activeColor,
                   trend: '+15%',
                 ),
                 DashboardKpiCard(
-                  title: 'Store Rating',
+                  title: AppLocalizations.of(context)!.storeRating,
                   value: '${widget.state.rating} / 5.0',
                   icon: Icons.star_rounded,
                   color: Colors.amber,
-                  subtitle: '${widget.state.reviewsCount} verified reviews',
+                  subtitle: AppLocalizations.of(context)!.verifiedReviewsLabel(widget.state.reviewsCount),
                 ),
                 DashboardKpiCard(
-                  title: 'Low Stock Alerts',
+                  title: AppLocalizations.of(context)!.lowStockAlerts,
                   value: '${widget.state.lowStockProductsCount}',
                   icon: Icons.warning_amber_rounded,
                   color: widget.state.lowStockProductsCount > 0 ? DesignSystem.error : DesignSystem.success,
-                  subtitle: 'Items < 3 units in stock',
+                  subtitle: AppLocalizations.of(context)!.lowStockSubtitle,
                 ),
               ],
             ),
@@ -285,7 +286,7 @@ class _SellerWebViewState extends State<SellerWebView> {
                 Expanded(
                   flex: 2,
                   child: DashboardChart(
-                    title: 'Monthly Sales Revenue Graph',
+                    title: AppLocalizations.of(context)!.monthlySalesRevenueGraph,
                     type: DashboardChartType.line,
                     valuePrefix: '\$',
                     primaryColor: activeColor,
@@ -303,13 +304,13 @@ class _SellerWebViewState extends State<SellerWebView> {
                 Expanded(
                   flex: 1,
                   child: DashboardChart(
-                    title: 'Order Status Splits',
+                    title: AppLocalizations.of(context)!.orderStatusSplits,
                     type: DashboardChartType.pie,
                     primaryColor: activeColor,
                     items: [
-                      DashboardChartItem(label: 'Delivered', value: 60, color: DesignSystem.success),
-                      DashboardChartItem(label: 'Dispatched', value: 25, color: activeColor),
-                      DashboardChartItem(label: 'Pending', value: 15, color: DesignSystem.warning),
+                      DashboardChartItem(label: AppLocalizations.of(context)!.setDelivered, value: 60, color: DesignSystem.success),
+                      DashboardChartItem(label: AppLocalizations.of(context)!.setDispatched, value: 25, color: activeColor),
+                      DashboardChartItem(label: AppLocalizations.of(context)!.setPending, value: 15, color: DesignSystem.warning),
                     ],
                   ),
                 ),
@@ -330,11 +331,11 @@ class _SellerWebViewState extends State<SellerWebView> {
           Row(
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
             children: [
-              const Text('Store Inventory Catalog', style: TextStyle(fontWeight: FontWeight.bold, fontSize: 24)),
+              Text(AppLocalizations.of(context)!.storeInventoryCatalog, style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 24)),
               ElevatedButton.icon(
                 onPressed: () => _showAddProductDialog(context, isDark),
                 icon: const Icon(Icons.add),
-                label: const Text('Add Product to Store'),
+                label: Text(AppLocalizations.of(context)!.addProductToStore),
               ),
             ],
           ),
@@ -352,18 +353,18 @@ class _SellerWebViewState extends State<SellerWebView> {
             children: [
               TableRow(
                 decoration: BoxDecoration(color: isDark ? DesignSystem.darkCard : Colors.grey.shade200),
-                children: const [
-                  TableCell(child: Padding(padding: EdgeInsets.all(12), child: Text('Brand', style: TextStyle(fontWeight: FontWeight.bold)))),
-                  TableCell(child: Padding(padding: EdgeInsets.all(12), child: Text('Laptop Model Name', style: TextStyle(fontWeight: FontWeight.bold)))),
-                  TableCell(child: Padding(padding: EdgeInsets.all(12), child: Text('Price', style: TextStyle(fontWeight: FontWeight.bold)))),
-                  TableCell(child: Padding(padding: EdgeInsets.all(12), child: Text('Stock', style: TextStyle(fontWeight: FontWeight.bold)))),
-                  TableCell(child: Padding(padding: EdgeInsets.all(12), child: Text('Status', style: TextStyle(fontWeight: FontWeight.bold)))),
-                  TableCell(child: Padding(padding: EdgeInsets.all(12), child: Text('Actions', style: TextStyle(fontWeight: FontWeight.bold)))),
+                children: [
+                  TableCell(child: Padding(padding: const EdgeInsets.all(12), child: Text(AppLocalizations.of(context)!.brandName, style: const TextStyle(fontWeight: FontWeight.bold)))),
+                  TableCell(child: Padding(padding: const EdgeInsets.all(12), child: Text(AppLocalizations.of(context)!.laptopModelName, style: const TextStyle(fontWeight: FontWeight.bold)))),
+                  TableCell(child: Padding(padding: const EdgeInsets.all(12), child: Text(AppLocalizations.of(context)!.price, style: const TextStyle(fontWeight: FontWeight.bold)))),
+                  TableCell(child: Padding(padding: const EdgeInsets.all(12), child: Text(AppLocalizations.of(context)!.stock, style: const TextStyle(fontWeight: FontWeight.bold)))),
+                  TableCell(child: Padding(padding: const EdgeInsets.all(12), child: Text(AppLocalizations.of(context)!.statusCol, style: const TextStyle(fontWeight: FontWeight.bold)))),
+                  TableCell(child: Padding(padding: const EdgeInsets.all(12), child: Text(AppLocalizations.of(context)!.actionsCol, style: const TextStyle(fontWeight: FontWeight.bold)))),
                 ],
               ),
               ...widget.state.products.map((laptop) {
                 final isLowStock = laptop.stockCount < 5;
-                final statusText = laptop.stockCount == 0 ? 'Out of Stock' : (isLowStock ? 'Low Stock' : 'In Stock');
+                final statusText = laptop.stockCount == 0 ? AppLocalizations.of(context)!.outOfStock : (isLowStock ? AppLocalizations.of(context)!.lowStock : AppLocalizations.of(context)!.inStock);
                 final statusColor = laptop.stockCount == 0 ? DesignSystem.error : (isLowStock ? DesignSystem.warning : DesignSystem.success);
 
                 return TableRow(
@@ -384,17 +385,17 @@ class _SellerWebViewState extends State<SellerWebView> {
                         child: Row(
                           children: [
                             IconButton(
-                              tooltip: 'Edit Details',
+                              tooltip: AppLocalizations.of(context)!.editDetails,
                               icon: const Icon(Icons.edit, color: Colors.blue),
                               onPressed: () => _showEditProductDialog(context, laptop, isDark),
                             ),
                             IconButton(
-                              tooltip: 'Update Stock',
+                              tooltip: AppLocalizations.of(context)!.updateStock,
                               icon: const Icon(Icons.warehouse_rounded, color: Colors.amber),
                               onPressed: () => _showUpdateStockDialog(context, laptop),
                             ),
                             IconButton(
-                              tooltip: 'Remove',
+                              tooltip: AppLocalizations.of(context)!.remove,
                               icon: const Icon(Icons.delete_outline, color: DesignSystem.error),
                               onPressed: () => context.read<SellerCubit>().deleteProduct(laptop.id),
                             ),
@@ -418,7 +419,7 @@ class _SellerWebViewState extends State<SellerWebView> {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          const Text('Customer Order Management', style: TextStyle(fontWeight: FontWeight.bold, fontSize: 24)),
+          Text(AppLocalizations.of(context)!.customerOrderManagement, style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 24)),
           const SizedBox(height: 20),
           Table(
             border: TableBorder.all(color: isDark ? DesignSystem.darkBorder : DesignSystem.lightBorder, width: 1, borderRadius: BorderRadius.circular(8)),
@@ -433,13 +434,13 @@ class _SellerWebViewState extends State<SellerWebView> {
             children: [
               TableRow(
                 decoration: BoxDecoration(color: isDark ? DesignSystem.darkCard : Colors.grey.shade200),
-                children: const [
-                  TableCell(child: Padding(padding: EdgeInsets.all(12), child: Text('Order ID', style: TextStyle(fontWeight: FontWeight.bold)))),
-                  TableCell(child: Padding(padding: EdgeInsets.all(12), child: Text('Date', style: TextStyle(fontWeight: FontWeight.bold)))),
-                  TableCell(child: Padding(padding: EdgeInsets.all(12), child: Text('Delivery Address', style: TextStyle(fontWeight: FontWeight.bold)))),
-                  TableCell(child: Padding(padding: EdgeInsets.all(12), child: Text('Status', style: TextStyle(fontWeight: FontWeight.bold)))),
-                  TableCell(child: Padding(padding: EdgeInsets.all(12), child: Text('Method', style: TextStyle(fontWeight: FontWeight.bold)))),
-                  TableCell(child: Padding(padding: EdgeInsets.all(12), child: Text('Actions', style: TextStyle(fontWeight: FontWeight.bold)))),
+                children: [
+                  TableCell(child: Padding(padding: const EdgeInsets.all(12), child: Text(AppLocalizations.of(context)!.orderIdCol, style: const TextStyle(fontWeight: FontWeight.bold)))),
+                  TableCell(child: Padding(padding: const EdgeInsets.all(12), child: Text(AppLocalizations.of(context)!.dateCol, style: const TextStyle(fontWeight: FontWeight.bold)))),
+                  TableCell(child: Padding(padding: const EdgeInsets.all(12), child: Text(AppLocalizations.of(context)!.shippingAddress, style: const TextStyle(fontWeight: FontWeight.bold)))),
+                  TableCell(child: Padding(padding: const EdgeInsets.all(12), child: Text(AppLocalizations.of(context)!.statusCol, style: const TextStyle(fontWeight: FontWeight.bold)))),
+                  TableCell(child: Padding(padding: const EdgeInsets.all(12), child: Text(AppLocalizations.of(context)!.method, style: const TextStyle(fontWeight: FontWeight.bold)))),
+                  TableCell(child: Padding(padding: const EdgeInsets.all(12), child: Text(AppLocalizations.of(context)!.actionsCol, style: const TextStyle(fontWeight: FontWeight.bold)))),
                 ],
               ),
               ...widget.state.orders.map((order) {
@@ -453,7 +454,15 @@ class _SellerWebViewState extends State<SellerWebView> {
                       child: Padding(
                         padding: const EdgeInsets.all(12),
                         child: Text(
-                          order.status,
+                          order.status == 'Pending'
+                              ? AppLocalizations.of(context)!.setPending
+                              : (order.status == 'Dispatched'
+                                  ? AppLocalizations.of(context)!.setDispatched
+                                  : (order.status == 'Delivered'
+                                      ? AppLocalizations.of(context)!.setDelivered
+                                      : (order.status == 'Cancelled'
+                                          ? AppLocalizations.of(context)!.cancelOrder
+                                          : order.status))),
                           style: TextStyle(
                             fontWeight: FontWeight.bold,
                             color: order.status == 'Delivered'
@@ -471,23 +480,23 @@ class _SellerWebViewState extends State<SellerWebView> {
                           children: [
                             if (isPending) ...[
                               IconButton(
-                                tooltip: 'Accept Order',
+                                tooltip: AppLocalizations.of(context)!.acceptOrder,
                                 icon: const Icon(Icons.check_circle_outline, color: DesignSystem.success),
                                 onPressed: () => context.read<SellerCubit>().acceptOrder(order.id),
                               ),
                               IconButton(
-                                tooltip: 'Reject Order',
+                                tooltip: AppLocalizations.of(context)!.rejectOrder,
                                 icon: const Icon(Icons.cancel_outlined, color: DesignSystem.error),
                                 onPressed: () => context.read<SellerCubit>().rejectOrder(order.id),
                               ),
                             ] else if (order.status == 'Dispatched') ...[
                               TextButton(
                                 onPressed: () => context.read<SellerCubit>().updateOrderStatus(order.id, 'Delivered'),
-                                child: const Text('Mark Delivered', style: TextStyle(fontSize: 11)),
+                                child: Text(AppLocalizations.of(context)!.markDelivered, style: const TextStyle(fontSize: 11)),
                               ),
                             ],
                             IconButton(
-                              tooltip: 'Print Invoice',
+                              tooltip: AppLocalizations.of(context)!.printInvoice,
                               icon: const Icon(Icons.print_outlined, color: Colors.blueAccent),
                               onPressed: () => _showInvoiceDialog(context, order, isDark),
                             ),
@@ -511,7 +520,7 @@ class _SellerWebViewState extends State<SellerWebView> {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          const Text('Customer Product Reviews', style: TextStyle(fontWeight: FontWeight.bold, fontSize: 24)),
+          Text(AppLocalizations.of(context)!.customerProductReviews, style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 24)),
           const SizedBox(height: 20),
           ListView.builder(
             shrinkWrap: true,
@@ -540,7 +549,7 @@ class _SellerWebViewState extends State<SellerWebView> {
                                 crossAxisAlignment: CrossAxisAlignment.start,
                                 children: [
                                   Text(review['userName'] ?? '', style: const TextStyle(fontWeight: FontWeight.bold)),
-                                  Text('Product: ${review['laptopName']}', style: const TextStyle(fontSize: 12, color: Colors.grey)),
+                                  Text(AppLocalizations.of(context)!.productReview(review['laptopName'] ?? ''), style: const TextStyle(fontSize: 12, color: Colors.grey)),
                                 ],
                               ),
                             ],
@@ -572,7 +581,7 @@ class _SellerWebViewState extends State<SellerWebView> {
                           child: Column(
                             crossAxisAlignment: CrossAxisAlignment.start,
                             children: [
-                              const Text('My Store Response:', style: TextStyle(fontWeight: FontWeight.bold, fontSize: 12, color: Colors.blueAccent)),
+                              Text(AppLocalizations.of(context)!.myStoreResponse, style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 12, color: Colors.blueAccent)),
                               const SizedBox(height: 4),
                               Text(review['reply'] ?? '', style: const TextStyle(fontStyle: FontStyle.italic)),
                             ],
@@ -585,7 +594,7 @@ class _SellerWebViewState extends State<SellerWebView> {
                             ElevatedButton.icon(
                               onPressed: () => _showReviewReplyDialog(context, reviewId),
                               icon: const Icon(Icons.reply, size: 16),
-                              label: const Text('Respond to Review'),
+                              label: Text(AppLocalizations.of(context)!.respondToReview),
                             ),
                           ],
                         ),
@@ -609,11 +618,11 @@ class _SellerWebViewState extends State<SellerWebView> {
           Row(
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
             children: [
-              const Text('Discounts & Flash Sales Manager', style: TextStyle(fontWeight: FontWeight.bold, fontSize: 24)),
+              Text(AppLocalizations.of(context)!.discountsFlashSalesManager, style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 24)),
               ElevatedButton.icon(
                 onPressed: () => _showAddPromotionDialog(context, isDark),
                 icon: const Icon(Icons.add),
-                label: const Text('Create Store Coupon'),
+                label: Text(AppLocalizations.of(context)!.createStoreCoupon),
               ),
             ],
           ),
@@ -630,12 +639,12 @@ class _SellerWebViewState extends State<SellerWebView> {
             children: [
               TableRow(
                 decoration: BoxDecoration(color: isDark ? DesignSystem.darkCard : Colors.grey.shade200),
-                children: const [
-                  TableCell(child: Padding(padding: EdgeInsets.all(12), child: Text('Coupon Code', style: TextStyle(fontWeight: FontWeight.bold)))),
-                  TableCell(child: Padding(padding: EdgeInsets.all(12), child: Text('Discount', style: TextStyle(fontWeight: FontWeight.bold)))),
-                  TableCell(child: Padding(padding: EdgeInsets.all(12), child: Text('Type', style: TextStyle(fontWeight: FontWeight.bold)))),
-                  TableCell(child: Padding(padding: EdgeInsets.all(12), child: Text('Expiry', style: TextStyle(fontWeight: FontWeight.bold)))),
-                  TableCell(child: Padding(padding: EdgeInsets.all(12), child: Text('Status', style: TextStyle(fontWeight: FontWeight.bold)))),
+                children: [
+                  TableCell(child: Padding(padding: const EdgeInsets.all(12), child: Text(AppLocalizations.of(context)!.couponCode, style: const TextStyle(fontWeight: FontWeight.bold)))),
+                  TableCell(child: Padding(padding: const EdgeInsets.all(12), child: Text(AppLocalizations.of(context)!.discount, style: const TextStyle(fontWeight: FontWeight.bold)))),
+                  TableCell(child: Padding(padding: const EdgeInsets.all(12), child: Text(AppLocalizations.of(context)!.couponTypeCol, style: const TextStyle(fontWeight: FontWeight.bold)))),
+                  TableCell(child: Padding(padding: const EdgeInsets.all(12), child: Text(AppLocalizations.of(context)!.expiryCol, style: const TextStyle(fontWeight: FontWeight.bold)))),
+                  TableCell(child: Padding(padding: const EdgeInsets.all(12), child: Text(AppLocalizations.of(context)!.statusCol, style: const TextStyle(fontWeight: FontWeight.bold)))),
                 ],
               ),
               ...widget.state.promotions.map((promo) {
@@ -650,7 +659,7 @@ class _SellerWebViewState extends State<SellerWebView> {
                       child: Padding(
                         padding: const EdgeInsets.all(12),
                         child: Text(
-                          isExpired ? 'Expired' : (promo['isActive'] ? 'Active' : 'Inactive'),
+                          isExpired ? AppLocalizations.of(context)!.expired : (promo['isActive'] ? AppLocalizations.of(context)!.active : AppLocalizations.of(context)!.inactive),
                           style: TextStyle(
                             color: isExpired ? DesignSystem.error : (promo['isActive'] ? DesignSystem.success : DesignSystem.warning),
                             fontWeight: FontWeight.bold,
@@ -680,7 +689,7 @@ class _SellerWebViewState extends State<SellerWebView> {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          const Text('Storefront Profile Settings', style: TextStyle(fontWeight: FontWeight.bold, fontSize: 24)),
+          Text(AppLocalizations.of(context)!.storefrontProfileSettings, style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 24)),
           const SizedBox(height: 20),
           Card(
             child: Padding(
@@ -688,37 +697,37 @@ class _SellerWebViewState extends State<SellerWebView> {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  const Text('Contact Information', style: TextStyle(fontWeight: FontWeight.bold, fontSize: 16)),
+                  Text(AppLocalizations.of(context)!.contactInformation, style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 16)),
                   const SizedBox(height: 16),
                   Row(
                     children: [
                       Expanded(
-                        child: TextField(controller: emailCtrl, decoration: const InputDecoration(labelText: 'Store Email Address')),
+                        child: TextField(controller: emailCtrl, decoration: InputDecoration(labelText: AppLocalizations.of(context)!.storeEmailAddress)),
                       ),
                       const SizedBox(width: 20),
                       Expanded(
-                        child: TextField(controller: phoneCtrl, decoration: const InputDecoration(labelText: 'Store Support Phone')),
+                        child: TextField(controller: phoneCtrl, decoration: InputDecoration(labelText: AppLocalizations.of(context)!.storeSupportPhone)),
                       ),
                     ],
                   ),
                   const SizedBox(height: 24),
-                  const Text('Operation & Shipping Settings', style: TextStyle(fontWeight: FontWeight.bold, fontSize: 16)),
+                  Text(AppLocalizations.of(context)!.operationShippingSettings, style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 16)),
                   const SizedBox(height: 16),
                   Row(
                     children: [
                       Expanded(
-                        child: TextField(controller: hoursCtrl, decoration: const InputDecoration(labelText: 'Operating Working Hours (e.g. 09:00 - 18:00)')),
+                        child: TextField(controller: hoursCtrl, decoration: InputDecoration(labelText: AppLocalizations.of(context)!.operatingWorkingHours)),
                       ),
                       const SizedBox(width: 20),
                       Expanded(
-                        child: TextField(controller: shippingCtrl, keyboardType: TextInputType.number, decoration: const InputDecoration(labelText: 'Store Specific Courier Shipping Fee (\$)')),
+                        child: TextField(controller: shippingCtrl, keyboardType: TextInputType.number, decoration: InputDecoration(labelText: AppLocalizations.of(context)!.storeCourierShippingFee)),
                       ),
                     ],
                   ),
                   const SizedBox(height: 24),
-                  const Text('Cover Visuals', style: TextStyle(fontWeight: FontWeight.bold, fontSize: 16)),
+                  Text(AppLocalizations.of(context)!.coverVisuals, style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 16)),
                   const SizedBox(height: 12),
-                  TextField(controller: coverCtrl, decoration: const InputDecoration(labelText: 'Cover Image URL link')),
+                  TextField(controller: coverCtrl, decoration: InputDecoration(labelText: AppLocalizations.of(context)!.coverImageUrlLink)),
                   const SizedBox(height: 32),
                   ElevatedButton(
                     onPressed: () {
@@ -731,10 +740,10 @@ class _SellerWebViewState extends State<SellerWebView> {
                             shippingFee: fee,
                           );
                       ScaffoldMessenger.of(context).showSnackBar(
-                        const SnackBar(content: Text('Store Profile configuration settings updated successfully.')),
+                        SnackBar(content: Text(AppLocalizations.of(context)!.storeProfileSettingsUpdated)),
                       );
                     },
-                    child: const Text('Save Store Settings'),
+                    child: Text(AppLocalizations.of(context)!.saveStoreSettings),
                   ),
                 ],
               ),
@@ -761,24 +770,24 @@ class _SellerWebViewState extends State<SellerWebView> {
       context: context,
       builder: (dialogCtx) {
         return AlertDialog(
-          title: const Text('Add Laptop to Store Catalog'),
+          title: Text(AppLocalizations.of(context)!.addLaptopToStoreCatalog),
           content: SingleChildScrollView(
             child: Column(
               mainAxisSize: MainAxisSize.min,
               children: [
-                TextField(controller: _prodNameCtrl, decoration: const InputDecoration(labelText: 'Laptop Model Name')),
-                TextField(controller: _prodBrandCtrl, decoration: const InputDecoration(labelText: 'Brand')),
-                TextField(controller: _prodPriceCtrl, keyboardType: TextInputType.number, decoration: const InputDecoration(labelText: 'Retail Price (\$)')),
-                TextField(controller: _prodStockCtrl, keyboardType: TextInputType.number, decoration: const InputDecoration(labelText: 'Initial Inventory Stock')),
-                TextField(controller: _prodImageCtrl, decoration: const InputDecoration(labelText: 'Main Product Image Link')),
-                TextField(controller: _prodCpuCtrl, decoration: const InputDecoration(labelText: 'Processor (CPU) Spec')),
-                TextField(controller: _prodRamCtrl, decoration: const InputDecoration(labelText: 'RAM configuration')),
-                TextField(controller: _prodSsdCtrl, decoration: const InputDecoration(labelText: 'Storage configuration')),
+                TextField(controller: _prodNameCtrl, decoration: InputDecoration(labelText: AppLocalizations.of(context)!.laptopModelName)),
+                TextField(controller: _prodBrandCtrl, decoration: InputDecoration(labelText: AppLocalizations.of(context)!.brandName)),
+                TextField(controller: _prodPriceCtrl, keyboardType: TextInputType.number, decoration: InputDecoration(labelText: AppLocalizations.of(context)!.retailPrice)),
+                TextField(controller: _prodStockCtrl, keyboardType: TextInputType.number, decoration: InputDecoration(labelText: AppLocalizations.of(context)!.initialInventoryStock)),
+                TextField(controller: _prodImageCtrl, decoration: InputDecoration(labelText: AppLocalizations.of(context)!.mainProductImageLink)),
+                TextField(controller: _prodCpuCtrl, decoration: InputDecoration(labelText: AppLocalizations.of(context)!.processorCpuSpec)),
+                TextField(controller: _prodRamCtrl, decoration: InputDecoration(labelText: AppLocalizations.of(context)!.ramConfiguration)),
+                TextField(controller: _prodSsdCtrl, decoration: InputDecoration(labelText: AppLocalizations.of(context)!.storageConfiguration)),
               ],
             ),
           ),
           actions: [
-            TextButton(onPressed: () => Navigator.pop(dialogCtx), child: const Text('Cancel')),
+            TextButton(onPressed: () => Navigator.pop(dialogCtx), child: Text(AppLocalizations.of(context)!.cancel)),
             ElevatedButton(
               onPressed: () {
                 final price = double.tryParse(_prodPriceCtrl.text);
@@ -801,7 +810,7 @@ class _SellerWebViewState extends State<SellerWebView> {
                   Navigator.pop(dialogCtx);
                 }
               },
-              child: const Text('Add Product'),
+              child: Text(AppLocalizations.of(context)!.addProduct),
             ),
           ],
         );
@@ -823,24 +832,24 @@ class _SellerWebViewState extends State<SellerWebView> {
       context: context,
       builder: (dialogCtx) {
         return AlertDialog(
-          title: Text('Edit details: ${laptop.name}'),
+          title: Text(AppLocalizations.of(context)!.editDetailsTitle(laptop.name)),
           content: SingleChildScrollView(
             child: Column(
               mainAxisSize: MainAxisSize.min,
               children: [
-                TextField(controller: _prodNameCtrl, decoration: const InputDecoration(labelText: 'Laptop Model Name')),
-                TextField(controller: _prodBrandCtrl, decoration: const InputDecoration(labelText: 'Brand')),
-                TextField(controller: _prodPriceCtrl, keyboardType: TextInputType.number, decoration: const InputDecoration(labelText: 'Retail Price (\$)')),
-                TextField(controller: _prodStockCtrl, keyboardType: TextInputType.number, decoration: const InputDecoration(labelText: 'Inventory Stock')),
-                TextField(controller: _prodImageCtrl, decoration: const InputDecoration(labelText: 'Main Product Image Link')),
-                TextField(controller: _prodCpuCtrl, decoration: const InputDecoration(labelText: 'Processor (CPU) Spec')),
-                TextField(controller: _prodRamCtrl, decoration: const InputDecoration(labelText: 'RAM configuration')),
-                TextField(controller: _prodSsdCtrl, decoration: const InputDecoration(labelText: 'Storage configuration')),
+                TextField(controller: _prodNameCtrl, decoration: InputDecoration(labelText: AppLocalizations.of(context)!.laptopModelName)),
+                TextField(controller: _prodBrandCtrl, decoration: InputDecoration(labelText: AppLocalizations.of(context)!.brandName)),
+                TextField(controller: _prodPriceCtrl, keyboardType: TextInputType.number, decoration: InputDecoration(labelText: AppLocalizations.of(context)!.retailPrice)),
+                TextField(controller: _prodStockCtrl, keyboardType: TextInputType.number, decoration: InputDecoration(labelText: AppLocalizations.of(context)!.inventoryStock)),
+                TextField(controller: _prodImageCtrl, decoration: InputDecoration(labelText: AppLocalizations.of(context)!.mainProductImageLink)),
+                TextField(controller: _prodCpuCtrl, decoration: InputDecoration(labelText: AppLocalizations.of(context)!.processorCpuSpec)),
+                TextField(controller: _prodRamCtrl, decoration: InputDecoration(labelText: AppLocalizations.of(context)!.ramConfiguration)),
+                TextField(controller: _prodSsdCtrl, decoration: InputDecoration(labelText: AppLocalizations.of(context)!.storageConfiguration)),
               ],
             ),
           ),
           actions: [
-            TextButton(onPressed: () => Navigator.pop(dialogCtx), child: const Text('Cancel')),
+            TextButton(onPressed: () => Navigator.pop(dialogCtx), child: Text(AppLocalizations.of(context)!.cancel)),
             ElevatedButton(
               onPressed: () {
                 final price = double.tryParse(_prodPriceCtrl.text);
@@ -864,7 +873,7 @@ class _SellerWebViewState extends State<SellerWebView> {
                   Navigator.pop(dialogCtx);
                 }
               },
-              child: const Text('Save Details'),
+              child: Text(AppLocalizations.of(context)!.saveDetails),
             ),
           ],
         );
@@ -879,14 +888,14 @@ class _SellerWebViewState extends State<SellerWebView> {
       context: context,
       builder: (dialogCtx) {
         return AlertDialog(
-          title: Text('Adjust Stock: ${laptop.name}'),
+          title: Text(AppLocalizations.of(context)!.adjustStockTitle(laptop.name)),
           content: TextField(
             controller: stockCtrl,
             keyboardType: TextInputType.number,
-            decoration: const InputDecoration(labelText: 'Available Units Count'),
+            decoration: InputDecoration(labelText: AppLocalizations.of(context)!.availableUnitsCount),
           ),
           actions: [
-            TextButton(onPressed: () => Navigator.pop(dialogCtx), child: const Text('Cancel')),
+            TextButton(onPressed: () => Navigator.pop(dialogCtx), child: Text(AppLocalizations.of(context)!.cancel)),
             ElevatedButton(
               onPressed: () {
                 final stock = int.tryParse(stockCtrl.text);
@@ -895,7 +904,7 @@ class _SellerWebViewState extends State<SellerWebView> {
                   Navigator.pop(dialogCtx);
                 }
               },
-              child: const Text('Update'),
+              child: Text(AppLocalizations.of(context)!.update),
             ),
           ],
         );
@@ -911,7 +920,7 @@ class _SellerWebViewState extends State<SellerWebView> {
           title: Row(
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
             children: [
-              const Text('Invoice details'),
+              Text(AppLocalizations.of(context)!.invoiceDetails),
               Text(order.id, style: const TextStyle(fontSize: 14, fontWeight: FontWeight.bold, color: Colors.grey)),
             ],
           ),
@@ -922,11 +931,11 @@ class _SellerWebViewState extends State<SellerWebView> {
               mainAxisSize: MainAxisSize.min,
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text('Date: ${order.createdAt.toString().substring(0, 19)}'),
-                Text('Ship to: ${order.address}'),
-                Text('Payment: ${order.paymentMethod}'),
+                Text(AppLocalizations.of(context)!.invoiceDate(order.createdAt.toString().substring(0, 19))),
+                Text(AppLocalizations.of(context)!.invoiceShipTo(order.address)),
+                Text(AppLocalizations.of(context)!.invoicePayment(order.paymentMethod)),
                 const Divider(height: 24),
-                const Text('Store Items:', style: TextStyle(fontWeight: FontWeight.bold)),
+                Text(AppLocalizations.of(context)!.storeItems, style: const TextStyle(fontWeight: FontWeight.bold)),
                 const SizedBox(height: 8),
                 ...order.items.where((i) => i.laptop.storeId == widget.state.storeId).map((i) {
                   return Padding(
@@ -944,21 +953,21 @@ class _SellerWebViewState extends State<SellerWebView> {
                 Row(
                   mainAxisAlignment: MainAxisAlignment.spaceBetween,
                   children: [
-                    const Text('Subtotal:', style: TextStyle(fontWeight: FontWeight.w600)),
+                    Text(AppLocalizations.of(context)!.invoiceSubtotal, style: const TextStyle(fontWeight: FontWeight.w600)),
                     Text('\$${order.subtotal.toStringAsFixed(2)}'),
                   ],
                 ),
                 Row(
                   mainAxisAlignment: MainAxisAlignment.spaceBetween,
                   children: [
-                    const Text('Courier Shipping:', style: TextStyle(fontWeight: FontWeight.w600)),
+                    Text(AppLocalizations.of(context)!.invoiceCourierShipping, style: const TextStyle(fontWeight: FontWeight.w600)),
                     Text('\$${order.shipping.toStringAsFixed(2)}'),
                   ],
                 ),
                 Row(
                   mainAxisAlignment: MainAxisAlignment.spaceBetween,
                   children: [
-                    const Text('Invoice Total:', style: TextStyle(fontWeight: FontWeight.bold, fontSize: 16)),
+                    Text(AppLocalizations.of(context)!.invoiceTotal, style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 16)),
                     Text('\$${order.total.toStringAsFixed(2)}', style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 16, color: DesignSystem.success)),
                   ],
                 ),
@@ -966,16 +975,16 @@ class _SellerWebViewState extends State<SellerWebView> {
             ),
           ),
           actions: [
-            TextButton(onPressed: () => Navigator.pop(dialogCtx), child: const Text('Close')),
+            TextButton(onPressed: () => Navigator.pop(dialogCtx), child: Text(AppLocalizations.of(context)!.close)),
             ElevatedButton.icon(
               onPressed: () {
                 Navigator.pop(dialogCtx);
                 ScaffoldMessenger.of(context).showSnackBar(
-                  const SnackBar(content: Text('Simulating print layout... Document sent to printer queue.')),
+                  SnackBar(content: Text(AppLocalizations.of(context)!.simulatingPrintLayout)),
                 );
               },
               icon: const Icon(Icons.print),
-              label: const Text('Print Receipt'),
+              label: Text(AppLocalizations.of(context)!.printReceipt),
             ),
           ],
         );
@@ -990,14 +999,14 @@ class _SellerWebViewState extends State<SellerWebView> {
       context: context,
       builder: (dialogCtx) {
         return AlertDialog(
-          title: const Text('Submit Response to Customer Review'),
+          title: Text(AppLocalizations.of(context)!.submitResponseToCustomerReview),
           content: TextField(
             controller: replyCtrl,
             maxLines: 3,
-            decoration: const InputDecoration(labelText: 'Response Body text'),
+            decoration: InputDecoration(labelText: AppLocalizations.of(context)!.responseBodyText),
           ),
           actions: [
-            TextButton(onPressed: () => Navigator.pop(dialogCtx), child: const Text('Cancel')),
+            TextButton(onPressed: () => Navigator.pop(dialogCtx), child: Text(AppLocalizations.of(context)!.cancel)),
             ElevatedButton(
               onPressed: () {
                 if (replyCtrl.text.isNotEmpty) {
@@ -1005,7 +1014,7 @@ class _SellerWebViewState extends State<SellerWebView> {
                   Navigator.pop(dialogCtx);
                 }
               },
-              child: const Text('Post Reply'),
+              child: Text(AppLocalizations.of(context)!.postReply),
             ),
           ],
         );
@@ -1021,16 +1030,16 @@ class _SellerWebViewState extends State<SellerWebView> {
       context: context,
       builder: (dialogCtx) {
         return AlertDialog(
-          title: const Text('Create Store Coupon Discount'),
+          title: Text(AppLocalizations.of(context)!.createStoreCouponDiscount),
           content: Column(
             mainAxisSize: MainAxisSize.min,
             children: [
-              TextField(controller: _promoCodeCtrl, decoration: const InputDecoration(labelText: 'Coupon Promo Code (e.g. SAVE15)')),
-              TextField(controller: _promoDiscountCtrl, keyboardType: TextInputType.number, decoration: const InputDecoration(labelText: 'Discount Percentage (%)')),
+              TextField(controller: _promoCodeCtrl, decoration: InputDecoration(labelText: AppLocalizations.of(context)!.couponPromoCodePlaceholder)),
+              TextField(controller: _promoDiscountCtrl, keyboardType: TextInputType.number, decoration: InputDecoration(labelText: AppLocalizations.of(context)!.discountPercentage)),
             ],
           ),
           actions: [
-            TextButton(onPressed: () => Navigator.pop(dialogCtx), child: const Text('Cancel')),
+            TextButton(onPressed: () => Navigator.pop(dialogCtx), child: Text(AppLocalizations.of(context)!.cancel)),
             ElevatedButton(
               onPressed: () {
                 final d = double.tryParse(_promoDiscountCtrl.text);
@@ -1044,7 +1053,7 @@ class _SellerWebViewState extends State<SellerWebView> {
                   Navigator.pop(dialogCtx);
                 }
               },
-              child: const Text('Create Promotion'),
+              child: Text(AppLocalizations.of(context)!.createPromotion),
             ),
           ],
         );
