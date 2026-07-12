@@ -113,7 +113,7 @@ class DashboardChart extends StatelessWidget {
                 final index = value.toInt();
                 if (index < 0 || index >= items.length) return const SizedBox.shrink();
                 return SideTitleWidget(
-                  axisSide: meta.axisSide,
+                  meta: meta,
                   child: Text(
                     items[index].label,
                     style: TextStyle(
@@ -132,7 +132,7 @@ class DashboardChart extends StatelessWidget {
               reservedSize: 45,
               getTitlesWidget: (value, meta) {
                 return SideTitleWidget(
-                  axisSide: meta.axisSide,
+                  meta: meta,
                   child: Text(
                     '$valuePrefix${value.toInt()}$valueSuffix',
                     style: TextStyle(
@@ -238,7 +238,7 @@ class DashboardChart extends StatelessWidget {
                 final index = value.toInt();
                 if (index < 0 || index >= items.length) return const SizedBox.shrink();
                 return SideTitleWidget(
-                  axisSide: meta.axisSide,
+                  meta: meta,
                   child: Text(
                     items[index].label,
                     style: TextStyle(
@@ -257,7 +257,7 @@ class DashboardChart extends StatelessWidget {
               reservedSize: 45,
               getTitlesWidget: (value, meta) {
                 return SideTitleWidget(
-                  axisSide: meta.axisSide,
+                  meta: meta,
                   child: Text(
                     '$valuePrefix${value.toInt()}$valueSuffix',
                     style: TextStyle(
