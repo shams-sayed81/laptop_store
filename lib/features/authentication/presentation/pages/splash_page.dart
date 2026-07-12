@@ -6,6 +6,7 @@ import '../../../../core/widgets/custom_scaffold.dart';
 import '../../../../l10n/app_localizations.dart';
 import '../cubit/auth_cubit.dart';
 import '../cubit/auth_state.dart';
+import '../../domain/entities/user.dart';
 
 class SplashPage extends StatefulWidget {
   const SplashPage({super.key});
@@ -53,7 +54,14 @@ class _SplashPageState extends State<SplashPage> with SingleTickerProviderStateM
         if (state is AuthOnboardingRequired) {
           context.go('/onboarding');
         } else if (state is AuthenticatedState) {
-          context.go('/');
+          final user = state.user;
+          if (user.role == UserRole.admin) {
+            context.go('/admin');
+          } else if (user.role == UserRole.seller) {
+            context.go('/seller');
+          } else {
+            context.go('/');
+          }
         } else if (state is UnauthenticatedState) {
           context.go('/login');
         }

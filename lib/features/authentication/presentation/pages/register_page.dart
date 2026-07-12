@@ -7,6 +7,7 @@ import '../../../../core/widgets/glow_container.dart';
 import '../../../../l10n/app_localizations.dart';
 import '../cubit/auth_cubit.dart';
 import '../cubit/auth_state.dart';
+import '../../domain/entities/user.dart';
 
 class RegisterPage extends StatefulWidget {
   const RegisterPage({super.key});
@@ -48,7 +49,14 @@ class _RegisterPageState extends State<RegisterPage> {
     return BlocListener<AuthCubit, AuthState>(
       listener: (context, state) {
         if (state is AuthenticatedState) {
-          context.go('/');
+          final user = state.user;
+          if (user.role == UserRole.admin) {
+            context.go('/admin');
+          } else if (user.role == UserRole.seller) {
+            context.go('/seller');
+          } else {
+            context.go('/');
+          }
         } else if (state is AuthError) {
           ScaffoldMessenger.of(context).showSnackBar(
             SnackBar(

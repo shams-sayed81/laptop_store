@@ -4,6 +4,7 @@ import 'package:go_router/go_router.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import '../../features/authentication/presentation/cubit/auth_cubit.dart';
 import '../../features/authentication/presentation/cubit/auth_state.dart';
+import '../../features/authentication/domain/entities/user.dart';
 import '../../features/authentication/presentation/pages/splash_page.dart';
 import '../../features/authentication/presentation/pages/onboarding_page.dart';
 import '../../features/authentication/presentation/pages/login_page.dart';
@@ -79,7 +80,14 @@ class AppRouter {
 
         if (authState is AuthenticatedState) {
           if (goingToSplash || isAuthGateRoute || goingToOnboarding) {
-            return '/';
+            final user = authState.user;
+            if (user.role == UserRole.admin) {
+              return '/admin';
+            } else if (user.role == UserRole.seller) {
+              return '/seller';
+            } else {
+              return '/';
+            }
           }
         }
 
