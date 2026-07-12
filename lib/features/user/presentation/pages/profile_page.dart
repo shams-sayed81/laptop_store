@@ -150,52 +150,7 @@ class _ProfilePageState extends State<ProfilePage> {
                     ],
                   ),
                 ),
-                const SizedBox(height: 20),
-
-                // Interactive Role Switcher Card
-                GlowContainer(
-                  blurRadius: 10,
-                  glowColor: isDark ? DesignSystem.darkPrimary.withOpacity(0.04) : Colors.black.withOpacity(0.01),
-                  padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 12),
-                  borderRadius: DesignSystem.borderL,
-                  child: Row(
-                    mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                    children: [
-                      Row(
-                        children: [
-                          Icon(Icons.supervised_user_circle_outlined, color: isDark ? DesignSystem.darkPrimary : DesignSystem.lightAccent),
-                          const SizedBox(width: 12),
-                          Text(
-                            'Switch Account Role',
-                            style: theme.textTheme.bodyMedium?.copyWith(fontWeight: FontWeight.bold),
-                          ),
-                        ],
-                      ),
-                      DropdownButton<UserRole>(
-                        value: user.role,
-                        dropdownColor: isDark ? DesignSystem.darkCard : Colors.white,
-                        underline: const SizedBox(),
-                        icon: Icon(Icons.keyboard_arrow_down_rounded, color: isDark ? DesignSystem.darkPrimary : DesignSystem.lightAccent),
-                        style: TextStyle(
-                          color: isDark ? Colors.white : Colors.black,
-                          fontWeight: FontWeight.w600,
-                        ),
-                        items: UserRole.values.map((UserRole r) {
-                          return DropdownMenuItem<UserRole>(
-                            value: r,
-                            child: Text(r.name.substring(0, 1).toUpperCase() + r.name.substring(1)),
-                          );
-                        }).toList(),
-                        onChanged: (newRole) {
-                          if (newRole != null) {
-                            context.read<UserCubit>().updateRole(newRole);
-                          }
-                        },
-                      ),
-                    ],
-                  ),
-                ),
-                const SizedBox(height: 24),
+                const SizedBox(height: 28),
 
                 // Pending Reviews Section
                 const PendingReviewsSection(),

@@ -22,7 +22,35 @@ class AuthCubit extends Cubit<AuthState> {
     }
 
     final token = _prefs.getString('auth_token');
+    final email = _prefs.getString('auth_email') ?? 'laura.dev@voltluxe.com';
     if (token != null && token.isNotEmpty) {
+      final resolvedRole = email.toLowerCase().contains('admin')
+          ? UserRole.admin
+          : email.toLowerCase().contains('seller')
+              ? UserRole.seller
+              : UserRole.customer;
+
+      MockDatabase.currentUser = UserProfile(
+        id: resolvedRole == UserRole.admin 
+            ? 'user_admin' 
+            : resolvedRole == UserRole.seller 
+                ? 'user_seller' 
+                : 'user_laura',
+        email: email,
+        name: resolvedRole == UserRole.admin
+            ? 'Administrator'
+            : resolvedRole == UserRole.seller
+                ? 'Nexus Seller Owner'
+                : 'Laura Croft',
+        avatarUrl: resolvedRole == UserRole.admin
+            ? 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150'
+            : resolvedRole == UserRole.seller
+                ? 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150'
+                : 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150',
+        phoneNumber: '+1 (555) 902-3921',
+        address: '42 Wallaby Way, Sydney, Australia',
+        role: resolvedRole,
+      );
       emit(AuthenticatedState(MockDatabase.currentUser));
     } else {
       emit(UnauthenticatedState());
@@ -48,8 +76,37 @@ class AuthCubit extends Cubit<AuthState> {
       return;
     }
 
-    // Mock Login
-    await _prefs.setString('auth_token', 'mock_user_token_12345');
+    // Mock Login role resolution
+    final resolvedRole = email.toLowerCase().contains('admin')
+        ? UserRole.admin
+        : email.toLowerCase().contains('seller')
+            ? UserRole.seller
+            : UserRole.customer;
+
+    MockDatabase.currentUser = UserProfile(
+      id: resolvedRole == UserRole.admin 
+          ? 'user_admin' 
+          : resolvedRole == UserRole.seller 
+              ? 'user_seller' 
+              : 'user_laura',
+      email: email,
+      name: resolvedRole == UserRole.admin
+          ? 'Administrator'
+          : resolvedRole == UserRole.seller
+              ? 'Nexus Seller Owner'
+              : 'Laura Croft',
+      avatarUrl: resolvedRole == UserRole.admin
+          ? 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150'
+          : resolvedRole == UserRole.seller
+              ? 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150'
+              : 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150',
+      phoneNumber: '+1 (555) 902-3921',
+      address: '42 Wallaby Way, Sydney, Australia',
+      role: resolvedRole,
+    );
+
+    await _prefs.setString('auth_email', email);
+    await _prefs.setString('auth_token', 'mock_user_token_${resolvedRole.name}');
     emit(AuthenticatedState(MockDatabase.currentUser));
   }
 
@@ -77,6 +134,7 @@ class AuthCubit extends Cubit<AuthState> {
       address: '10 Main Street, San Francisco, CA',
       role: UserRole.customer,
     );
+    await _prefs.setString('auth_email', email);
     await _prefs.setString('auth_token', 'mock_user_token_new');
     emit(AuthenticatedState(MockDatabase.currentUser));
   }
@@ -125,6 +183,7 @@ class AuthCubit extends Cubit<AuthState> {
   Future<void> logout() async {
     emit(AuthLoading());
     await _prefs.remove('auth_token');
+    await _prefs.remove('auth_email');
     await Future.delayed(const Duration(milliseconds: 500));
     emit(UnauthenticatedState());
   }
